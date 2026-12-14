@@ -28,15 +28,19 @@ jobs:
         run: python scripts/export_global.py
       - name: Baseline and test
         run: python scripts/null_model.py | tee outputs/run_global.log
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: mascon-inputs
-          path: data/
-          retention-days: 30
       - name: Save
         run: |
           git config user.name "Inesgas"
           git config user.email "gasmi-ines@hotmail.fr"
           git add outputs/
           git commit -m "Global baseline test" && git push || echo "nothing to save"
+      - name: Keep mascon inputs
+        if: always()
+        run: |
+          mkdir -p /tmp/inp && cp data/*.parquet data/unit_grid.npy /tmp/inp/ || exit 0
+          git checkout -q --orphan inputs
+          git rm -rfq .
+          cp /tmp/inp/* .
+          git add -f ./*.parquet unit_grid.npy
+          git commit -qm "Mascon-level inputs"
+          git push -qf origin inputs

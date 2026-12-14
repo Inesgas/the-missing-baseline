@@ -145,6 +145,17 @@ def main():
                                                       [f"{i[:4]}-{i[4:6]}"], CLIM), "ERA5-Land")
     pd.concat(parts, ignore_index=True).to_parquet(f"{OUT}/units_climate.parquet")
 
+    # 4. TerraClimate (Abatzoglou et al., 2018): a second, independent forcing. Its monthly anomalies are
+    # anchored to station-based climatologies and its potential evaporation is Penman-Monteith, so it
+    # tests whether a failure comes from the baseline or from drift in one rainfall product.
+    tc = ee.ImageCollection("IDAHO_EPSCOR/TERRACLIMATE").filterDate("1981-01-01", "2030-01-01")
+    tb = ["pr", "pet", "swe"]
+    ids = tc.aggregate_array("system:index").getInfo()
+    parts = monthly(tc, ids, lambda im, i: u.series(pixels(mean_to_grid(im.select(tb).toFloat()), tb)[None],
+                                                     [f"{i[:4]}-{i[4:6]}"], ["p_tc", "pet_tc", "swe_tc"]),
+                    "TerraClimate")
+    pd.concat(parts, ignore_index=True).to_parquet(f"{OUT}/units_climate_tc.parquet")
+
 
 if __name__ == "__main__":
     main()
