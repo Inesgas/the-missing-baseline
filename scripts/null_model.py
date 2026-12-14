@@ -41,7 +41,13 @@ def ra_mm_day(lat, month):
     return 0.408 * ra
 
 
-def design():
+def forcings():
+    return ["era5"] + (["tc"] if os.path.exists(f"{D}/units_climate_tc.parquet") else [])
+
+
+def design(forcing="era5"):
+    """forcing: 'era5' (ERA5-Land rainfall and snow, Hargreaves evaporation) or 'tc' (TerraClimate
+    rainfall, Penman-Monteith evaporation and snow). Mean temperature comes from ERA5-Land in both."""
     U = pd.read_parquet(f"{D}/units.parquet")
     C = pd.read_parquet(f"{D}/units_climate.parquet"); T = pd.read_parquet(f"{D}/units_tws.parquet")
     C["m"] = C.ym.str[5:7].astype(int)
@@ -51,6 +57,10 @@ def design():
     C["pet"] = 0.0023 * ra_mm_day(C.lat, C.m) * (tmean + 17.8) * np.sqrt(np.clip(tmax - tmin, 0, None)) * days
     C["p"] = C.p * 1000 * days          # ERA5-Land monthly means are daily totals in metres
     C["swe"] = C.swe * 1000
+    if forcing == "tc":
+        tc = pd.read_parquet(f"{D}/units_climate_tc.parquet")
+        C = C.drop(columns=["p", "pet", "swe"]).merge(tc, on=["unit", "ym"], how="inner")
+        C["p"], C["pet"], C["swe"] = C.p_tc, C.pet_tc * 0.1, C.swe_tc     # TerraClimate pet is stored x10
     C = C.sort_values(["unit", "ym"])
     feats = []
     for v in ["p", "pet"]:
@@ -71,12 +81,19 @@ def design():
     X = X[X.ym >= "2002-01"]
     # near-natural selection
     U = U.join(S)
-    irr_eff = U.irrigated_fp + U.cropland_fp * (U.P < 250)
+    # Cropland where rain cannot sustain a crop (under 300 mm a year, or aridity index under 0.2) is taken
+    # to be irrigated, since GFSAD misses many groundwater-fed fields in drylands.
+    dry = (U.P < 300) | (U.arid < 0.2)
+    irr_eff = U.irrigated_fp + U.cropland_fp * dry
     far = np.ones(len(U), bool)
     for la, lo, r in QUAKES + REBOUND:
         far &= gc_km(U.lat.values, U.lon.values, la, lo) > r
-    U["natural"] = (irr_eff < 0.01) & (U.cropland_fp < 0.05) & (U.water_fp < 0.02) & (U.ice_fp < 0.01) & \
-                   (U.pop_fp < 25) & far & (U.lat.abs() < 70)
+    # glaciers lose mass fast enough to leak into GRACE several hundred km away: ice is screened at 500 km
+    d = gc_km(U.lat.values[:, None], U.lon.values[:, None], U.lat.values[None], U.lon.values[None])
+    W = (d <= 500) * (U.cells * U.land).values[None]
+    U["ice_500"] = (W * U.ice.values[None]).sum(1) / W.sum(1)
+    U["natural"] = (irr_eff < 0.01) & (U.cropland_fp < 0.05) & (U.water_fp < 0.02) & (U.ice_500 < 0.005) & \
+                   (U.pop_fp < 25) & far & (U.lat.abs() < 70) & (U.land >= 0.5)
     U["block"] = (np.floor(U.lat / 10)).astype(int).astype(str) + "_" + (np.floor(U.lon / 10)).astype(int).astype(str)
     X = X.merge(U[["natural", "block", "lon"]], left_on="unit", right_index=True)
     return X, U, feats
@@ -150,28 +167,51 @@ def metrics(x):
                 trend=np.polyfit(t, x.values, 1)[0], recovery=rec)
 
 
-def evaluate(test, model, gains, scale, pool, feats, n=200):
-    rows = []
-    for u, g in test.groupby("unit"):
-        g = g.sort_values("ym"); obs = g.y.values; mask = np.isfinite(obs)
-        if mask.sum() < 150: continue
+class Baseline:
+    """One forcing's baseline: a climate model with its gains, error size and error shape, all estimated
+    out of fold on the training places."""
+    def __init__(self, train, feats):
+        self.feats = feats
+        R, self.gains = oof_residuals(train, feats)
+        tr = train.dropna(subset=["y"])
+        self.model = gbm().fit(tr[feats], tr.y)
+        self.scale, self.pool = ScaleModel(R), surrogate_pool(R)
+
+    def members(self, g, n):
+        """n ensemble series for one place (rows of g in time order)."""
         cls = int(cls_of(g.arid.iloc[0]))
-        f = model.predict(g[feats])
-        G = gains.get(cls); G = G if G is not None and len(G) >= 10 else np.concatenate(list(gains.values()))
-        gk = RNG.choice(G, n); pred = np.median(G) * f
-        sds = scale.draw(g.iloc[[0]], n)
-        P = pool.get(cls) or sum(pool.values(), [])
-        mem = []
-        for k in range(n):
-            s = np.resize(P[RNG.integers(len(P))], len(pred))
-            mem.append(metrics(np.where(mask, gk[k] * f + sds[k] * s, np.nan)))
-        mem = pd.DataFrame(mem); mo = metrics(np.where(mask, obs, np.nan))
+        f = self.model.predict(g[self.feats])
+        G = self.gains.get(cls); G = G if G is not None and len(G) >= 10 else np.concatenate(list(self.gains.values()))
+        P = self.pool.get(cls) or sum(self.pool.values(), [])
+        gk, sds = RNG.choice(G, n), self.scale.draw(g.iloc[[0]], n)
+        return [gk[k] * f + sds[k] * np.resize(P[RNG.integers(len(P))], len(f)) for k in range(n)], np.median(G) * f
+
+
+def evaluate(tests, baselines, n=200):
+    """tests: {forcing: rows to test}; baselines: {forcing: Baseline}. Members are shared equally between
+    forcings, so disagreement between rainfall products widens the natural range."""
+    rows = []
+    first = next(iter(tests))
+    for u, g0 in tests[first].groupby("unit"):
+        g0 = g0.sort_values("ym"); months = g0.ym.values; obs = g0.y.values; mask = np.isfinite(obs)
+        if mask.sum() < 150: continue
+        mem, centre = [], []
+        k = len(baselines)
+        for fc, b in baselines.items():
+            g = tests[fc][tests[fc].unit == u].set_index("ym").reindex(months)
+            if g[b.feats].isna().any().any(): continue
+            m, c = b.members(g.reset_index(), n // k)
+            mem += m; centre.append(c)
+        if not mem: continue
+        M = pd.DataFrame([metrics(np.where(mask, x, np.nan)) for x in mem])
+        mo = metrics(np.where(mask, obs, np.nan)); pred = np.mean(centre, axis=0)
         r = np.corrcoef(obs[mask], pred[mask])[0, 1]
-        for k, v in mo.items():
-            if not np.isfinite(v) or mem[k].notna().sum() < 0.8 * n: continue
-            lo, hi = mem[k].quantile([0.05, 0.95])
-            rows.append(dict(unit=u, metric=k, obs=v, lo=lo, hi=hi, inside=bool(lo <= v <= hi),
-                             pit=float((mem[k].dropna() < v).mean()), r=r, var_ratio=pred[mask].std() / obs[mask].std()))
+        for key, v in mo.items():
+            if not np.isfinite(v) or M[key].notna().sum() < 0.8 * len(M): continue
+            lo, hi = M[key].quantile([0.05, 0.95])
+            rows.append(dict(unit=u, metric=key, obs=v, lo=lo, hi=hi, inside=bool(lo <= v <= hi),
+                             pit=float((M[key].dropna() < v).mean()), r=r,
+                             var_ratio=pred[mask].std() / obs[mask].std()))
     return pd.DataFrame(rows)
 
 
@@ -195,38 +235,44 @@ class ScaleModel:
         return np.exp(self.m.predict(row[["P", "arid"]])[0] + self.sigma * RNG.standard_normal(n))
 
 
+def summarise(E):
+    S = E.groupby("metric").agg(inside=("inside", "mean"), below=("pit", lambda p: (p < .05).mean()),
+                                above=("pit", lambda p: (p > .95).mean()))
+    S.loc["all seven", "inside"] = E.groupby("unit").inside.all().mean()
+    return S
+
+
 def main():
     os.makedirs(O, exist_ok=True)
-    X, U, feats = design()
-    N = X[X.natural]
-    print("mascons:", len(U), "near-natural:", int(U.natural.sum()), "with data:", N.unit.nunique())
+    FC = forcings()
+    DS = {fc: design(fc) for fc in FC}
+    X, U, _ = DS[FC[0]]
+    N = {fc: d[0][d[0].natural] for fc, d in DS.items()}
+    units = sorted(set.intersection(*[set(n.unit) for n in N.values()]))
+    N = {fc: n[n.unit.isin(units)] for fc, n in N.items()}
+    print("forcings:", FC, "| mascons:", len(U), "near-natural:", int(U.natural.sum()), "with data:", len(units))
+    blocks = U.loc[units, "block"]
     res = []
-    for f, (a, b) in enumerate(GroupKFold(n_splits=5).split(N, groups=N.block)):
-        tr, te = N.iloc[a], N.iloc[b]
-        R, gains = oof_residuals(tr, feats)
-        model = gbm().fit(tr.dropna(subset=["y"])[feats], tr.dropna(subset=["y"]).y)
-        res.append(evaluate(te, model, gains, ScaleModel(R), surrogate_pool(R), feats).assign(fold=f))
-        print("fold", f, "median gain", {k: round(float(np.median(v)), 2) for k, v in gains.items() if len(v)}, flush=True)
+    for f, (a, b) in enumerate(GroupKFold(n_splits=5).split(units, groups=blocks)):
+        tr_u, te_u = set(np.array(units)[a]), set(np.array(units)[b])
+        B = {fc: Baseline(N[fc][N[fc].unit.isin(tr_u)], DS[fc][2]) for fc in FC}
+        T = {fc: N[fc][N[fc].unit.isin(te_u)] for fc in FC}
+        res.append(evaluate(T, B).assign(fold=f))
         print("fold", f, "done", flush=True)
     E = pd.concat(res); E.to_csv(f"{O}/baseline_test.csv", index=False)
-    summary = E.groupby("metric").agg(inside=("inside", "mean"), below=("pit", lambda p: (p < .05).mean()),
-                                      above=("pit", lambda p: (p > .95).mean()))
-    summary.loc["all seven", "inside"] = E.groupby("unit").inside.all().mean()
+    summary = summarise(E); summary.round(3).to_csv(f"{O}/baseline_test_summary.csv")
     skill = E.drop_duplicates("unit")[["r", "var_ratio"]].median()
-    summary.round(3).to_csv(f"{O}/baseline_test_summary.csv")
-    json.dump({"units_tested": int(E.unit.nunique()), "median_r": round(float(skill.r), 3),
+    json.dump({"forcings": FC, "units_tested": int(E.unit.nunique()), "median_r": round(float(skill.r), 3),
                "median_variance_ratio": round(float(skill.var_ratio), 3)}, open(f"{O}/baseline_skill.json", "w"), indent=1)
     U.to_parquet(f"{O}/units_selection.parquet")
     # Baseline from all near-natural places, applied to places with substantial irrigation in the footprint.
-    R, gains = oof_residuals(N, feats)
-    model = gbm().fit(N.dropna(subset=["y"])[feats], N.dropna(subset=["y"]).y)
-    H = X[(~X.natural) & X.unit.isin(U.index[(U.irrigated_fp >= 0.10)])]
-    if H.unit.nunique():
-        EH = evaluate(H, model, gains, ScaleModel(R), surrogate_pool(R), feats)
+    B = {fc: Baseline(N[fc], DS[fc][2]) for fc in FC}
+    hu = U.index[(~U.natural) & (U.irrigated_fp >= 0.10) & (U.land >= 0.5)]
+    T = {fc: DS[fc][0][DS[fc][0].unit.isin(hu)] for fc in FC}
+    EH = evaluate(T, B)
+    if len(EH):
         EH.to_csv(f"{O}/baseline_irrigated.csv", index=False)
-        print("irrigated places:", EH.unit.nunique())
-        print(EH.groupby("metric").agg(inside=("inside", "mean"), below=("pit", lambda p: (p < .05).mean()),
-                                       above=("pit", lambda p: (p > .95).mean())).round(2))
+        print("irrigated places:", EH.unit.nunique()); print(summarise(EH).round(2))
     print(summary.round(2)); print(skill.round(2))
 
 

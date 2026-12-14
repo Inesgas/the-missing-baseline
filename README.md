@@ -50,34 +50,60 @@ every property is contained at least 85% of the time.
 
 ## Where the method stands
 
-The full chain was first run on a synthetic world in which storage follows a known water balance and
-pumping in dry years is added in some places. This checks that the test can pass when it should and fail
-when it should.
+**Synthetic check.** The full chain was first run on a synthetic world in which storage follows a known
+water balance and pumping in dry years is added in some places. This checks that the test can pass when it
+should and fail when it should.
 
 | Property | Natural places held out: inside 5–95% | Pumped places: below the range |
 |---|---|---|
-| Amplitude | 0.93 | 0.00 (0.92 above) |
-| Deepest one-year anomaly | 0.86 | 0.87 |
-| Highest one-year anomaly | 0.90 | 0.00 |
-| Persistence | 0.86 | 0.06 (0.90 above) |
-| Low-frequency share | 0.87 | 0.09 (0.66 above) |
-| Trend | 0.92 | 0.99 |
-| Share regained after two years | 0.87 | 0.42 |
+| Amplitude | 0.92 | 0.01 (0.85 above) |
+| Deepest one-year anomaly | 0.83 | 0.81 |
+| Highest one-year anomaly | 0.90 | 0.01 |
+| Persistence | 0.86 | 0.06 (0.83 above) |
+| Low-frequency share | 0.89 | 0.08 (0.61 above) |
+| Trend | 0.92 | 0.92 |
+| Share regained after two years | 0.87 | 0.36 |
 
 Three earlier versions failed this check, and each failure pointed to a specific fault:
 - Residuals were added back as if independent of the prediction, which understated slow variability.
 - The Fourier surrogates lost long-period power at the ends of the record.
 - A single error size per place ignored how uncertain that size is.
 
-The same faults are the likely reason a first regional version over the Middle East and North Africa contained the
-observed persistence in only 13% of cases.
+**Observed GRACE, global.** The baseline was then built from 2,407 land mascons, of which 198 meet the
+near-natural criteria and have both climate records. Each was tested from a model that had not seen its
+10° block. The ensemble combines two independent climate records: ERA5-Land and TerraClimate (Abatzoglou
+et al., 2018).
 
-The global test on observed GRACE data follows. Results are in `outputs/`.
+| Property | Inside 5–95% | Below | Above |
+|---|---|---|---|
+| Amplitude | 0.86 | 0.06 | 0.07 |
+| Deepest one-year anomaly | 0.89 | 0.06 | 0.05 |
+| Highest one-year anomaly | 0.88 | 0.03 | 0.08 |
+| Share regained after two years | 0.83 | 0.08 | 0.02 |
+| Low-frequency share | 0.73 | 0.02 | 0.23 |
+| Persistence | 0.70 | 0.01 | 0.28 |
+| Trend | 0.56 | 0.20 | 0.23 |
+
+Median correlation with the observed record is 0.67.
+
+The baseline reproduces the size of droughts and wet spells. It does not yet reproduce slow change.
+Observed records are more persistent than the baseline allows, and their trends fall outside its range
+on both sides. Near-natural storage therefore varies over years and decades in ways that climate alone,
+as these records describe it, does not explain at an unseen place. By the decision rule set in advance,
+no attribution is made yet.
+
+The first global run also showed that land-use maps alone do not identify near-natural land:
+- Central Iran and New Mexico passed the original criteria despite well-documented groundwater depletion.
+- Coastal mascons carried ocean signal.
+- Mascons within 500 km of glaciers carried ice loss.
+
+The criteria were tightened accordingly: dryland cropland counts as irrigated, mascons must be at least
+half land, and glaciers are screened at 500 km.
 
 ## Data
 
 GRACE and GRACE-FO JPL mascons RL06.3Mv04, CRI filtered (Wiese et al., 2023); ERA5-Land monthly means
-(Muñoz-Sabater et al., 2021); GFSAD 1 km crop extent and irrigation (Teluguntla et al., 2016); JRC Global
+(Muñoz-Sabater et al., 2021); TerraClimate (Abatzoglou et al., 2018); GFSAD 1 km crop extent and irrigation (Teluguntla et al., 2016); JRC Global
 Surface Water (Pekel et al., 2016); GPW v4.11 population density (CIESIN, 2018); ESA WorldCover 2021
 (Zanaga et al., 2022). All are read through Google Earth Engine.
 
@@ -90,6 +116,8 @@ Climate Change Service information.
 - Hargreaves, G. H. and Samani, Z. A. (1985). Reference crop evapotranspiration from temperature.
   *Applied Engineering in Agriculture* 1, 96–99.
 - Hauswirth, S. M. et al. (2026). *Environmental Research: Water* 2, 045002.
+- Abatzoglou, J. T. et al. (2018). TerraClimate, a high-resolution global dataset of monthly climate and
+  climatic water balance from 1958–2015. *Scientific Data* 5, 170191.
 - Humphrey, V. and Gudmundsson, L. (2019). GRACE-REC: a reconstruction of climate-driven water storage
   changes over the last century. *Earth System Science Data* 11, 1153–1170.
 - Muñoz-Sabater, J. et al. (2021). ERA5-Land: a state-of-the-art global reanalysis dataset for land
