@@ -59,7 +59,10 @@ def grace_months():
 
 
 def main():
-    ee.Initialize(project=PROJECT)
+    import google.auth
+    creds, _ = google.auth.default(scopes=["https://www.googleapis.com/auth/earthengine",
+                                           "https://www.googleapis.com/auth/cloud-platform"])
+    ee.Initialize(creds, project=PROJECT)
     os.makedirs(OUT, exist_ok=True)
 
     # 1. GRACE, one image per month (duplicate months averaged)
