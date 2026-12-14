@@ -24,11 +24,11 @@ GRID = {"dimensions": {"width": 720, "height": 330},           # 84N to 81S, Ant
         "crsCode": "EPSG:4326"}
 
 
-def pixels(img, bands):
+def pixels(img, bands, grid=None):
     for k in range(8):
         try:
             a = ee.data.computePixels({"expression": img.select(bands).unmask(-9999).toFloat(),
-                                       "fileFormat": "NUMPY_NDARRAY", "grid": GRID})
+                                       "fileFormat": "NUMPY_NDARRAY", "grid": grid or GRID})
             out = np.stack([a[b] for b in bands]).astype("float32")
             out[out == -9999] = np.nan
             return out
@@ -37,6 +37,22 @@ def pixels(img, bands):
             print(f"retry in {wait}s: {str(e)[:120]}", flush=True)
             time.sleep(wait)
     raise RuntimeError("Earth Engine request failed eight times")
+
+
+def pixels_tiled(img, bands, rows=30, cols=180):
+    """Same as pixels(), requested in tiles of rows x cols grid cells (15 x 90 degrees by default), for
+    layers whose computation reads fine source data and would exceed per-request memory globally."""
+    ny, nx = GRID["dimensions"]["height"], GRID["dimensions"]["width"]
+    out = np.full((len(bands), ny, nx), np.nan, "float32")
+    for r0 in range(0, ny, rows):
+        for c0 in range(0, nx, cols):
+            h, w = min(rows, ny - r0), min(cols, nx - c0)
+            g = {"dimensions": {"width": w, "height": h},
+                 "affineTransform": {**GRID["affineTransform"], "translateX": -180 + c0 * SCALE,
+                                     "translateY": 84 - r0 * SCALE},
+                 "crsCode": "EPSG:4326"}
+            out[:, r0:r0 + h, c0:c0 + w] = pixels(img, bands, grid=g)
+    return out
 
 
 def mean_to_grid(img, fine=False):
@@ -76,7 +92,7 @@ def static_layers():
     names = ["irrigated", "cropland", "water", "pop", "ice", "land"]
     out = {}
     for n, im in zip(names, [irr, crop, water, pop, ice, land]):   # one layer per request keeps each small
-        out[n] = pixels(im, [n])[0]
+        out[n] = pixels_tiled(im, [n])[0]
         print("static", n, flush=True)
     return names, np.stack([out[n] for n in names])
 
