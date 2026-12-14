@@ -1,9 +1,9 @@
 metric,inside,below,above
-amplitude,0.849,0.063,0.088
+amplitude,0.854,0.067,0.079
 depth,0.904,0.067,0.025
-height,0.883,0.021,0.088
-lowfreq,0.728,0.021,0.218
-persistence,0.653,0.017,0.326
-recovery,0.805,0.127,0.059
-trend,0.54,0.201,0.238
-all seven,0.326,,
+height,0.879,0.017,0.092
+lowfreq,0.72,0.021,0.234
+persistence,0.649,0.021,0.326
+recovery,0.824,0.126,0.042
+trend,0.556,0.197,0.234
+all seven,0.356,,

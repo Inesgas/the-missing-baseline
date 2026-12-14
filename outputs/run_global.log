@@ -1,34 +1,34 @@
 mascons: 2407 near-natural: 239 with data: 239
-fold 0 median gain {0: 0.72, 1: 0.71, 2: 0.56, 3: 0.65}
+fold 0 median gain {0: 0.73, 1: 0.68, 2: 0.57, 3: 0.62}
 fold 0 done
-fold 1 median gain {0: 0.79, 1: 0.66, 2: 0.63, 3: 0.69}
+fold 1 median gain {0: 0.71, 1: 0.56, 2: 0.61, 3: 0.72}
 fold 1 done
-fold 2 median gain {0: 0.52, 1: 0.44, 2: 0.5, 3: 0.77}
+fold 2 median gain {0: 0.41, 1: 0.24, 2: 0.75, 3: 0.75}
 fold 2 done
-fold 3 median gain {0: 0.52, 1: 0.52, 2: 0.63, 3: 0.75}
+fold 3 median gain {0: 0.5, 1: 0.5, 2: 0.6, 3: 0.78}
 fold 3 done
-fold 4 median gain {0: 0.46, 1: 0.63, 2: 0.44, 3: 0.79}
+fold 4 median gain {0: 0.41, 1: 0.71, 2: 0.42, 3: 0.8}
 fold 4 done
 irrigated places: 252
              inside  below  above
 metric                           
 amplitude      0.74   0.13   0.11
-depth          0.75   0.15   0.09
-height         0.78   0.10   0.10
-lowfreq        0.65   0.03   0.31
+depth          0.74   0.14   0.09
+height         0.80   0.10   0.10
+lowfreq        0.64   0.03   0.31
 persistence    0.55   0.02   0.42
-recovery       0.88   0.10   0.01
-trend          0.39   0.27   0.32
+recovery       0.87   0.12   0.01
+trend          0.38   0.28   0.34
              inside  below  above
 metric                           
-amplitude      0.85   0.06   0.09
+amplitude      0.85   0.07   0.08
 depth          0.90   0.07   0.03
 height         0.88   0.02   0.09
-lowfreq        0.73   0.02   0.22
+lowfreq        0.72   0.02   0.23
 persistence    0.65   0.02   0.33
-recovery       0.81   0.13   0.06
-trend          0.54   0.20   0.24
-all seven      0.33    NaN    NaN
-r            0.62
-var_ratio    0.46
+recovery       0.82   0.13   0.04
+trend          0.56   0.20   0.23
+all seven      0.36    NaN    NaN
+r            0.63
+var_ratio    0.45
 dtype: float64
