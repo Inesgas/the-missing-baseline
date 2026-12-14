@@ -1,0 +1,42 @@
+name: Global baseline
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  baseline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: google-github-actions/auth@v3
+        with:
+          workload_identity_provider: projects/1048539666205/locations/global/workloadIdentityPools/github/providers/github-provider
+          service_account: drought-monthly-update@mena-drought-risk-mapping.iam.gserviceaccount.com
+      - run: pip install earthengine-api numpy pandas pyarrow scikit-learn
+      - name: Inputs
+        env:
+          EE_PROJECT: mena-drought-risk-mapping
+          PYTHONPATH: scripts
+        run: python scripts/export_global.py
+      - name: Baseline and test
+        run: python scripts/null_model.py | tee outputs/run_global.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mascon-inputs
+          path: data/
+          retention-days: 30
+      - name: Save
+        run: |
+          git config user.name "Inesgas"
+          git config user.email "gasmi-ines@hotmail.fr"
+          git add outputs/
+          git commit -m "Global baseline test" && git push || echo "nothing to save"

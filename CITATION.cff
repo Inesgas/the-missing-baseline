@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The Missing Baseline: attributing drought water losses with satellite gravity"
+authors:
+  - family-names: Gasmi
+    given-names: Ines
+license: MIT
+date-released: 2026-12-14
