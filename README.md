@@ -81,8 +81,8 @@ as the literature search found, this is the first natural reference for stored w
 
 - **Drought plans can separate the hazard from its management.** A drought's water loss is split into the
   part the weather explains and the part it does not, place by place, from observations.
-- **Drought-stage rules should follow storage, not rainfall alone.** The human share of loss is largest in
-  the dry years when pumping replaces failed surface water.
+- **Groundwater drawn during drought needs managing as a quantity.** Where water use is detected, it
+  causes about two-thirds of the storage a drought removes, more than the weather itself.
 - **Adaptation reporting gains an observational input.** The baseline measures water stress "accounting
   for relevant climate hazard intensity", the wording of Belém Adaptation Indicator 9a(a) under the global
   goal on adaptation.
