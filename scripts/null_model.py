@@ -20,7 +20,7 @@ import numpy as np, pandas as pd, json, os
 from sklearn.ensemble import HistGradientBoostingRegressor
 from sklearn.model_selection import GroupKFold
 
-D, O = "data", "outputs"
+D, O = os.environ.get("DATA", "data"), "outputs"
 RNG = np.random.default_rng(2026)
 QUAKES = [(3.3, 95.9, 1500), (-36.1, -72.9, 1200), (38.3, 142.4, 1200)]   # 2004 Sumatra, 2010 Maule, 2011 Tohoku
 REBOUND = [(60.0, -85.0, 1500), (63.0, 18.0, 1200)]                       # Hudson Bay, Fennoscandia
@@ -45,7 +45,7 @@ def forcings():
     return ["era5"] + (["tc"] if os.path.exists(f"{D}/units_climate_tc.parquet") else [])
 
 
-def design(forcing="era5"):
+def design(forcing="era5", start="2002-01"):
     """forcing: 'era5' (ERA5-Land rainfall and snow, Hargreaves evaporation) or 'tc' (TerraClimate
     rainfall, Penman-Monteith evaporation and snow). Mean temperature comes from ERA5-Land in both."""
     U = pd.read_parquet(f"{D}/units.parquet")
@@ -78,7 +78,7 @@ def design(forcing="era5"):
     T["m"] = T.ym.str[5:7].astype(int)
     T["y"] = T.tws - T.groupby(["unit", "m"]).tws.transform("mean")
     X = C.merge(T[["unit", "ym", "y"]], on=["unit", "ym"], how="left").dropna(subset=feats)
-    X = X[X.ym >= "2002-01"]
+    X = X[X.ym >= start]
     # near-natural selection
     U = U.join(S)
     # Cropland where rain cannot sustain a crop (under 300 mm a year, or aridity index under 0.2) is taken

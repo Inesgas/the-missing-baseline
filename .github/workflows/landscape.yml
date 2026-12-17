@@ -1,0 +1,42 @@
+name: Landscape descriptors
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  landscape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: google-github-actions/auth@v3
+        with:
+          workload_identity_provider: projects/1048539666205/locations/global/workloadIdentityPools/github/providers/github-provider
+          service_account: drought-monthly-update@mena-drought-risk-mapping.iam.gserviceaccount.com
+      - run: pip install earthengine-api numpy pandas pyarrow
+      - name: Descriptors
+        env:
+          EE_PROJECT: mena-drought-risk-mapping
+          PYTHONPATH: scripts
+        run: |
+          mkdir -p data && git show origin/inputs:unit_grid.npy > data/unit_grid.npy
+          python scripts/export_landscape.py
+      - name: Keep with the inputs
+        run: |
+          cp data/units_landscape.parquet /tmp/
+          git config user.name "Inesgas"
+          git config user.email "gasmi-ines@hotmail.fr"
+          git checkout -q inputs
+          cp /tmp/units_landscape.parquet .
+          git add -f units_landscape.parquet
+          git commit -qm "Landscape descriptors per mascon"
+          git push -q origin inputs
