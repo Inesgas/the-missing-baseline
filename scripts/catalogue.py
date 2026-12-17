@@ -12,7 +12,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import null_model as nm
 from review_stats import REGIONS
 
-SRC = os.environ.get("OUT", "outputs/v4")
+SRC = os.environ.get("OUT", "outputs/results")
 CAT = os.path.join(SRC, "catalogue"); os.makedirs(CAT, exist_ok=True)
 CELL_KM2 = (111.32 * 0.5) ** 2          # a 0.5 degree cell at the equator
 

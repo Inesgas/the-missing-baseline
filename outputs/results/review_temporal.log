@@ -1,0 +1,45 @@
+157 human-affected droughts in 68 regions; 114 placebo droughts in 46 regions
+
+significantly deeper: human 0.108, placebo 0.026; difference +0.081 (90% block-bootstrap range +0.035 to +0.130); share of resamples <= 0: 0.002
+significantly less regained: human 0.032, placebo 0.009; difference +0.022 (90% block-bootstrap range -0.005 to +0.054); share of resamples <= 0: 0.102
+
+by climate (share significantly deeper):
+                             human  human n  placebo  placebo n
+climate                                                        
+hyper-arid and arid          0.087       46    0.017         58
+semi-arid and dry sub-humid  0.148       54    0.000          2
+humid                        0.088       57    0.037         54
+human rate re-weighted to the placebo's climate mix: 0.088
+
+regions (non-overlapping boxes):
+                        region  places  droughts  deeper  share   range90  less_regained  median_extra_cm
+Tigris–Euphrates (Iraq, Syria)       2         2       1   0.50 0.12–0.88              0             -6.5
+                          Iran       7         7       3   0.43 0.19–0.71              1             -4.2
+             Arabian Peninsula       3         3       0   0.00 0.00–0.47              0              3.3
+  Northwest India and Pakistan       5         5       0   0.00 0.00–0.35              0             -1.5
+    Indo-Gangetic plain (east)       1         1       0   0.00 0.00–0.73              0            -11.6
+             North China Plain       2         2       1   0.50 0.12–0.88              0             -3.1
+     Central Asia (Aral basin)       7         7       0   0.00 0.00–0.28              0             -1.4
+        High Plains (Ogallala)       2         2       0   0.00 0.00–0.58              1             -2.1
+     California Central Valley       1         1       0   0.00 0.00–0.73              0             -4.9
+                Murray–Darling       2         2       0   0.00 0.00–0.58              0             -0.3
+                        Mexico       2         2       0   0.00 0.00–0.58              0              1.2
+         Nile Valley and Delta       0         0       0    NaN                        0              NaN
+                       Maghreb       1         1       0   0.00 0.00–0.73              0              1.4
+
+three-year window: deeper human 0.080 (100 droughts), placebo 0.013 (77); less regained human 0.020, placebo 0.000
+
+by share of the footprint irrigated or in dry cropland:
+  >= 5%: 157 droughts at 152 places, deeper 0.108, median extra fall over all droughts -0.90 cm
+  >= 10%: 87 droughts at 87 places, deeper 0.126, median extra fall over all droughts -1.09 cm
+  >= 20%: 37 droughts at 37 places, deeper 0.216, median extra fall over all droughts -1.27 cm
+
+median human contribution to the fall, all human-affected droughts: -0.90 cm (placebo +0.15); significant ones only: -6.16 cm
+
+placebo, median observed minus natural (cm) by half of the ensemble:
+                             human_drop_lstm  human_drop_analogue  human_regained_lstm  human_regained_analogue
+climate                                                                                                        
+hyper-arid and arid                     0.05                 0.16                -0.32                     0.02
+semi-arid and dry sub-humid             2.78                 4.40                 3.29                     3.22
+humid                                   0.34                -0.62                 0.29                     2.66
+  all: {'human_drop_lstm': 0.11, 'human_drop_analogue': 0.14, 'human_regained_lstm': -0.22, 'human_regained_analogue': 0.39}

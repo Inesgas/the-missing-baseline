@@ -6,7 +6,7 @@ import numpy as np, pandas as pd
 sys.path.insert(0, os.path.dirname(__file__))
 import null_model as nm
 
-SRC = os.environ.get("OUT", "outputs/v4")
+SRC = os.environ.get("OUT", "outputs/results")
 CAT = os.path.join(SRC, "catalogue")
 DST = os.path.join(SRC, "dashboard"); os.makedirs(DST, exist_ok=True)
 
@@ -54,6 +54,15 @@ def main():
     html = TEMPLATE.replace("/*DATA*/", json.dumps(data, separators=(",", ":")))
     with open(f"{DST}/index.html", "w") as f:
         f.write(html)
+    # web copy (GitHub Pages serves the docs folder), with the catalogue beside it
+    import shutil
+    web = os.environ.get("WEB")
+    if web:
+        os.makedirs(f"{web}/catalogue", exist_ok=True)
+        with open(f"{web}/index.html", "w") as f:
+            f.write(html.replace("../catalogue/", "catalogue/"))
+        for n in ("human_deepened_droughts.csv", "current_state.csv"):
+            shutil.copy(f"{CAT}/{n}", f"{web}/catalogue/{n}")
     print("dashboard:", f"{DST}/index.html", round(len(html) / 1e6, 2), "MB")
 
 

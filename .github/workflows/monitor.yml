@@ -38,7 +38,7 @@ jobs:
         env: {DATA: data, OUT: outputs/monitor}
         run: python scripts/attribute.py monitor > outputs/monitor.log 2>&1 || (cat outputs/monitor.log; exit 1)
       - name: Catalogue and dashboard
-        env: {DATA: data, OUT: outputs/monitor}
+        env: {DATA: data, OUT: outputs/monitor, WEB: docs}
         run: |
           python scripts/catalogue.py > outputs/monitor/catalogue.log 2>&1
           python scripts/dashboard.py >> outputs/monitor/catalogue.log 2>&1
@@ -47,5 +47,5 @@ jobs:
         run: |
           git config user.name "Inesgas"
           git config user.email "gasmi-ines@hotmail.fr"
-          git add outputs/monitor
+          git add outputs/monitor docs
           git commit -qm "Monthly catalogue update" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done || echo "nothing to save"

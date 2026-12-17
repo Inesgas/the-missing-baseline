@@ -17,7 +17,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import null_model as nm
 from review_stats import wilson, REGIONS
 
-SRC = os.environ.get("OUT", "outputs/v4")
+SRC = os.environ.get("OUT", "outputs/results")
 FIG = os.path.join(SRC, "figures"); os.makedirs(FIG, exist_ok=True)
 INK, INK2, GRID, LAND = "#191919", "#666666", "#e6e6e6", "#dcdcdc"
 NATURAL, HUMAN = "#257de0", "#f47230"

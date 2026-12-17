@@ -1,9 +1,0 @@
-{
- "forcings": [
-  "era5",
-  "tc"
- ],
- "units_tested": 198,
- "median_r": 0.667,
- "median_variance_ratio": 0.519
-}
