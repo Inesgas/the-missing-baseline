@@ -109,6 +109,14 @@ def design(forcing="era5", start="2002-01"):
     return X, U, feats
 
 
+def target_screen(U):
+    """Places whose storage record water use could explain. A mascon is left out when open water covers
+    more than 10% of it or of its 300 km footprint (inland seas, large lakes, coasts and islands, wetland
+    deltas), or when glacier ice lies within 500 km: those signals are outside what the baseline
+    represents."""
+    return (U.water < 0.10) & (U.water_fp < 0.10) & (U.ice_500 < 0.005)
+
+
 def gbm():
     return HistGradientBoostingRegressor(max_iter=500, learning_rate=0.04, max_leaf_nodes=31,
                                          min_samples_leaf=300, l2_regularization=1.0)

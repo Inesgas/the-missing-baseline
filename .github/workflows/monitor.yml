@@ -1,0 +1,51 @@
+name: Monthly catalogue update
+
+on:
+  schedule:
+    - cron: "41 3 22 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: google-github-actions/auth@v3
+        with:
+          workload_identity_provider: projects/1048539666205/locations/global/workloadIdentityPools/github/providers/github-provider
+          service_account: drought-monthly-update@mena-drought-risk-mapping.iam.gserviceaccount.com
+      - run: |
+          pip install earthengine-api numpy pandas pyarrow scikit-learn scipy matplotlib
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - name: Latest inputs from Earth Engine
+        env:
+          EE_PROJECT: mena-drought-risk-mapping
+          PYTHONPATH: scripts
+        run: |
+          python scripts/export_global.py
+          git show origin/inputs:units_pretrain.parquet > data/units_pretrain.parquet
+      - name: Baseline and attribution at human-affected places
+        env: {DATA: data, OUT: outputs/monitor}
+        run: python scripts/attribute.py monitor > outputs/monitor.log 2>&1 || (cat outputs/monitor.log; exit 1)
+      - name: Catalogue and dashboard
+        env: {DATA: data, OUT: outputs/monitor}
+        run: |
+          python scripts/catalogue.py > outputs/monitor/catalogue.log 2>&1
+          python scripts/dashboard.py >> outputs/monitor/catalogue.log 2>&1
+          mv outputs/monitor.log outputs/monitor/
+      - name: Save
+        run: |
+          git config user.name "Inesgas"
+          git config user.email "gasmi-ines@hotmail.fr"
+          git add outputs/monitor
+          git commit -qm "Monthly catalogue update" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done || echo "nothing to save"

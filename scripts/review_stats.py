@@ -58,6 +58,8 @@ def main(src, prefix=""):
     H0 = pd.read_csv(f"{src}/{prefix}human_events.csv"); P0 = pd.read_csv(f"{src}/{prefix}placebo_events.csv")
     if "window" not in H0: H0["window"] = 24; P0["window"] = 24
     H, P = H0[H0.window == 24].copy(), P0[P0.window == 24].copy()
+    _, Us, _ = nm.design("era5"); keep = set(Us.index[nm.target_screen(Us)])
+    H0 = H0[H0.unit.isin(keep)]; H = H[H.unit.isin(keep)]
     U = pd.read_parquet(f"{nm.D}/units.parquet")
     C = pd.read_parquet(f"{nm.D}/units_climate.parquet")
     for d in (H, P):

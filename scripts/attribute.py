@@ -108,7 +108,9 @@ def attribute(u, months, obs, M, after=None, source=None):
 
 def envelope(u, months, obs, M):
     q = np.nanquantile(M, [0.05, 0.5, 0.95], axis=0)
-    return pd.DataFrame({"unit": u, "ym": months, "obs": obs, "q05": q[0], "q50": q[1], "q95": q[2]})
+    q12 = np.nanquantile(np.array([roll12(m) for m in M]), [0.05, 0.5, 0.95], axis=0)
+    return pd.DataFrame({"unit": u, "ym": months, "obs": obs, "q05": q[0], "q50": q[1], "q95": q[2],
+                         "q05_12": q12[0], "q50_12": q12[1], "q95_12": q12[2]})
 
 
 def main():
@@ -130,7 +132,8 @@ def main():
     dry = (U2.P < 300) | (U2.arid < 0.2)
     U2["use"] = U2.irrigated_fp + U2.cropland_fp * dry
     target = [u for u in S[FC[0]] if not U2.loc[u, "natural"] and U2.loc[u, "use"] >= 0.05
-              and U2.loc[u, "land"] >= 0.5 and all(u in S[fc] for fc in FC)]
+              and U2.loc[u, "land"] >= 0.5 and nm.target_screen(U2).loc[u]
+              and all(u in S[fc] for fc in FC)]
     H = Hybrid(nat, FC, DS, S, U, D, PRE)
     rows, env = [], []
     for u in target:
@@ -164,7 +167,8 @@ def temporal(cutoff="2016-12"):
     P = pd.DataFrame(rows); P.to_csv(f"{out}/temporal_placebo_events.csv", index=False)
     U2 = U.copy(); U2["use"] = U2.irrigated_fp + U2.cropland_fp * ((U2.P < 300) | (U2.arid < 0.2))
     target = [u for u in S[FC[0]] if not U2.loc[u, "natural"] and U2.loc[u, "use"] >= 0.05
-              and U2.loc[u, "land"] >= 0.5 and all(u in S[fc] for fc in FC)]
+              and U2.loc[u, "land"] >= 0.5 and nm.target_screen(U2).loc[u]
+              and all(u in S[fc] for fc in FC)]
     H = Hybrid(nat, FC, DSm, Sm, U, D, PRE); H.S = S
     rows = []
     for u in target:
@@ -177,5 +181,27 @@ def temporal(cutoff="2016-12"):
               f"{(d.human_drop_hi < 0).mean():.3f} | 90% range contains zero {cover(d, 'human_drop_lo', 'human_drop_hi'):.2f}")
 
 
+def monitor():
+    """Monthly update: baseline from every near-natural place, applied to human-affected places only."""
+    out = os.environ.get("OUT", "outputs/monitor"); os.makedirs(out, exist_ok=True)
+    FC, DS, S, U, D, PRE = hybrid.load(pre=True)
+    nat = sorted(set.intersection(*[set(u for u in s if U.loc[u, "natural"]) for s in S.values()]))
+    U2 = U.copy(); U2["use"] = U2.irrigated_fp + U2.cropland_fp * ((U2.P < 300) | (U2.arid < 0.2))
+    target = [u for u in S[FC[0]] if not U2.loc[u, "natural"] and U2.loc[u, "use"] >= 0.05
+              and U2.loc[u, "land"] >= 0.5 and nm.target_screen(U2).loc[u]
+              and all(u in S[fc] for fc in FC)]
+    H = Hybrid(nat, FC, DS, S, U, D, PRE)
+    rows, env = [], []
+    for u in target:
+        months, obs, M = H.members(u)
+        if np.isfinite(obs).sum() >= 150:
+            rows += attribute(u, months, obs, M, source=H.source); env.append(envelope(u, months, obs, M))
+    pd.DataFrame(rows).merge(U2[["lat", "lon", "use"]], left_on="unit", right_index=True).to_csv(
+        f"{out}/human_events.csv", index=False)
+    pd.concat(env).to_parquet(f"{out}/human_envelopes.parquet")
+    print("monitor:", len(target), "places", flush=True)
+
+
 if __name__ == "__main__":
-    temporal() if len(sys.argv) > 1 and sys.argv[1] == "temporal" else main()
+    mode = sys.argv[1] if len(sys.argv) > 1 else ""
+    temporal() if mode == "temporal" else monitor() if mode == "monitor" else main()

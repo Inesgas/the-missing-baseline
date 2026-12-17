@@ -90,7 +90,8 @@ def fig_events(H, env):
         ax.set_title(f"{region}: drought minimum {tm:%B %Y}; water use added {-ev.human_drop:.1f} cm to a natural "
                      f"fall of {-ev.drop_nat:.1f} cm", loc="left", fontsize=9, color=INK)
         ax.set_ylabel("Storage anomaly, cm\n(12-month mean)"); ax.grid(axis="y", color=GRID, lw=0.8)
-    axes[0].legend(loc="lower left", frameon=False, ncol=3)
+    h, l = axes[0].get_legend_handles_labels()
+    fig.legend(h, l, loc="upper center", ncol=3, frameon=False, bbox_to_anchor=(0.5, 1.03))
     fig.savefig(f"{FIG}/droughts.png", dpi=200, bbox_inches="tight"); plt.close(fig)
 
 
@@ -123,6 +124,7 @@ def main():
     X, Uf, _ = nm.design("era5")
     U = U.join(Uf[["natural", "arid"]])
     H = pd.read_csv(f"{SRC}/human_events.csv"); P = pd.read_csv(f"{SRC}/placebo_events.csv")
+    H = H[H.unit.isin(Uf.index[nm.target_screen(Uf)])]
     for d in (H, P):
         if "window" not in d: d["window"] = 24
         if "lat" not in d: d[["lat", "lon"]] = U.loc[d.unit, ["lat", "lon"]].values
