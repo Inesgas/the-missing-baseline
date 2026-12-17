@@ -72,6 +72,16 @@ def design(forcing="era5", start="2002-01"):
     C["swe_a"] = C.swe - C.groupby(["unit", "m"]).swe.transform("mean"); feats.append("swe_a")
     S = C.groupby("unit").agg(P=("p", "mean"), PET=("pet", "mean"), Tm=("t2m", "mean"), SW=("swe", "mean"))
     S["P"] *= 12; S["PET"] *= 12; S["arid"] = S.P / S.PET
+    # Climate descriptors follow the standard aridity index (UNEP): annual rainfall over Penman-Monteith
+    # potential evaporation, both from TerraClimate where available. The Hargreaves estimate above, from
+    # ERA5-Land monthly temperature extremes, runs about 30% high and is used only as a model input.
+    tcp = f"{D}/units_climate_tc.parquet"
+    if os.path.exists(tcp):
+        tc = pd.read_parquet(tcp).groupby("unit").agg(P_tc=("p_tc", "mean"), PET_tc=("pet_tc", "mean"))
+        tc = tc.reindex(S.index)
+        ok = tc.P_tc.notna() & tc.PET_tc.gt(0)
+        S.loc[ok, "P"] = tc.P_tc[ok] * 12
+        S.loc[ok, "arid"] = (tc.P_tc / (tc.PET_tc * 0.1))[ok]
     C = C.merge(S[["P", "arid", "Tm", "SW"]], left_on="unit", right_index=True)
     C["ms"], C["mc"] = np.sin(2 * np.pi * C.m / 12), np.cos(2 * np.pi * C.m / 12)
     feats += ["P", "arid", "Tm", "SW", "ms", "mc"]

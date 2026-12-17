@@ -65,7 +65,8 @@ def main(src, prefix=""):
     # aridity class from ERA5-Land rainfall and Hargreaves evaporation, as in the baseline
     X, Uf, _ = nm.design("era5")
     ar = Uf.arid
-    cls = lambda s: pd.cut(s, [0, 0.2, 0.5, 1.0, 100], labels=["hyper-arid/arid", "semi-arid", "dry sub-humid", "humid"])
+    # UNEP aridity classes (rainfall over Penman-Monteith potential evaporation)
+    cls = lambda s: pd.cut(s, [0, 0.2, 0.5, 0.65, 100], labels=["hyper-arid and arid", "semi-arid", "dry sub-humid", "humid"])
     H["climate"] = cls(ar.reindex(H.unit).values); P["climate"] = cls(ar.reindex(P.unit).values)
     print(f"{len(H)} human-affected droughts in {H.block.nunique()} regions; {len(P)} placebo droughts in {P.block.nunique()} regions\n")
     for col, name in [("deeper", "significantly deeper"), ("less_back", "significantly less regained")]:
