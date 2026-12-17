@@ -63,19 +63,50 @@ class Scaler:
         return torch.tensor(xd), torch.tensor(xs), torch.tensor(y)
 
 
-def train(seqs, units, seed, epochs=400, lr=3e-3):
+def train(seqs, units, seed, epochs=400, lr=3e-3, init=None, batch=None):
+    """Train on GRACE (seqs[u][2]). With init=(net, scaler) from pre-training, the network starts from those
+    weights and keeps that input scaling (fine-tuning); only the target scale is taken from GRACE."""
     torch.manual_seed(seed)
+    import copy
     sc = Scaler({u: seqs[u] for u in units})
+    if init is not None:
+        net0, sc0 = init
+        sc.dm, sc.ds, sc.sm, sc.ss = sc0.dm, sc0.ds, sc0.sm, sc0.ss
+        net = copy.deepcopy(net0)
     xd, xs, y = sc.batch(seqs, units)
     m = torch.isfinite(y); y = torch.nan_to_num(y)
-    net = Net(xd.shape[-1], xs.shape[-1]); opt = torch.optim.Adam(net.parameters(), lr=lr, weight_decay=1e-4)
+    if init is None:
+        net = Net(xd.shape[-1], xs.shape[-1])
+    opt = torch.optim.Adam(net.parameters(), lr=lr, weight_decay=1e-4)
+    bs = batch or max(16, len(units) // 2)
     for ep in range(epochs):
         net.train(); opt.zero_grad()
-        idx = torch.randperm(len(units))[: max(16, len(units) // 2)]          # mini-batch of places
+        idx = torch.randperm(len(units))[:bs]                                # mini-batch of places
         p = net(xd[idx], xs[idx]); loss = ((p - y[idx]) ** 2)[m[idx]].mean()
         loss.backward(); torch.nn.utils.clip_grad_norm_(net.parameters(), 1.0); opt.step()
     net.eval()
     return net, sc
+
+
+def pretrain_targets(seqs):
+    """Replace each sequence's target with the land-model storage anomaly (soil water + snow, cm)."""
+    P = pd.read_parquet(f"{nm.D}/units_pretrain.parquet")
+    P["st"] = (P.soil_mm + P.snow_mm) / 10.0
+    P["m"] = P.ym.str[5:7]
+    P["st"] = P.st - P.groupby(["unit", "m"]).st.transform("mean")
+    P = P.set_index(["unit", "ym"]).st
+    out = {}
+    for u, (d, st, y, ym) in seqs.items():
+        t = P.reindex(pd.MultiIndex.from_arrays([np.full(len(ym), u), ym])).values.astype("float32")
+        if np.isfinite(t).sum() > 0.8 * len(t):
+            out[u] = (d, st, t, ym)
+    return out
+
+
+def pretrain(seqs, seed=0, epochs=1500):
+    """One network per climate record, trained on natural land-model storage at every land mascon."""
+    pre = pretrain_targets(seqs)
+    return train(pre, sorted(pre), seed=seed, epochs=epochs, batch=128)
 
 
 def predict(model, seqs, units):
@@ -86,13 +117,14 @@ def predict(model, seqs, units):
 
 
 class DeepBaseline:
-    def __init__(self, seqs, units, blocks, n_nets=3, inner=3):
-        self.models = [train(seqs, units, seed=s) for s in range(n_nets)]
+    def __init__(self, seqs, units, blocks, n_nets=3, inner=3, init=None):
+        kw = dict(init=init, epochs=200, lr=1e-3) if init is not None else {}
+        self.models = [train(seqs, units, seed=s, **kw) for s in range(n_nets)]
         # out-of-sample residuals at training places, from an inner split by block
         self.res = {}
         units = np.array(units)
         for a, b in GroupKFold(n_splits=inner).split(units, groups=blocks.loc[units].values):
-            P = predict(train(seqs, list(units[a]), seed=100), seqs, list(units[b]))
+            P = predict(train(seqs, list(units[a]), seed=100, **kw), seqs, list(units[b]))
             for u in units[b]:
                 r = pd.Series(seqs[u][2] - P[u]).interpolate(limit_direction="both").values
                 self.res[u] = r - np.nanmean(r)
@@ -148,7 +180,12 @@ def load():
 if __name__ == "__main__":
     import time
     mode = sys.argv[1] if len(sys.argv) > 1 else "dev"
+    use_pre = len(sys.argv) > 2 and sys.argv[2] == "pretrained"
     FC, S, U = load()
+    PRE = {}
+    if use_pre:
+        for fc in FC:
+            t0 = time.time(); PRE[fc] = pretrain(S[fc]); print("pretrained", fc, round(time.time() - t0), "s", flush=True)
     nat = sorted(set.intersection(*[set(u for u in s if U.loc[u, "natural"]) for s in S.values()]))
     L = an.locked_blocks()
     dev = [u for u in nat if U.loc[u, "block"] not in L] if mode != "synthetic" else nat
@@ -157,12 +194,12 @@ if __name__ == "__main__":
     for f, (a, b) in enumerate(GroupKFold(n_splits=5).split(dev, groups=U.loc[dev, "block"])):
         t0 = time.time()
         tr = [dev[i] for i in a]; te = [dev[i] for i in b]
-        B = {fc: DeepBaseline(S[fc], tr, U.block) for fc in FC}
+        B = {fc: DeepBaseline(S[fc], tr, U.block, init=PRE.get(fc)) for fc in FC}
         res.append(evaluate(S, B, te, D.loc[tr], D, "2002-01").assign(fold=f))
         print("fold", f, round(time.time() - t0), "s", flush=True)
     E = pd.concat(res); Sm = nm.summarise(E)
-    print(mode, "LSTM | places tested:", E.unit.nunique()); print(Sm.round(2))
+    print(mode, "LSTM", "pre-trained" if use_pre else "", "| places tested:", E.unit.nunique()); print(Sm.round(2))
     print("median r", round(E.drop_duplicates("unit").r.median(), 2))
     out = os.environ.get("OUT")
     if out:
-        os.makedirs(out, exist_ok=True); E.to_csv(f"{out}/deep_{mode}.csv", index=False)
+        os.makedirs(out, exist_ok=True); E.to_csv(f"{out}/deep_{mode}{'_pre' if use_pre else ''}.csv", index=False)
