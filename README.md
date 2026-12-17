@@ -391,8 +391,13 @@ decline across the Indus (Arshad et al., 2024).
 **Human amplification of drought** has been shown in a global hydrological model for streamflow (Wada et
 al., 2013), across US aquifers (Scanlon et al., 2021), for a single event in the Po Plain (EGUsphere
 preprint, 2026), with GRACE and a land-cover counterfactual for 12 Middle Eastern basins (Alruzuq,
-preprint), and as a trend in Asian closed basins (Li et al., 2026). Herbert and Döll (2025) set out how
-groundwater drought should be assessed where aquifers are being depleted.
+preprint), as a trend in Asian closed basins (Li et al., 2026), and across North Africa, where
+Tunisia's groundwater fell sharply after 2010 while rainfall stayed stable (Rahimpour et al., 2026).
+Herbert and Döll (2025) set out how groundwater drought should be assessed where aquifers are being
+depleted, using storage from a model run without water use. The nearest use of GRACE against such a
+natural model run is a preregistered study of when vegetation losses occur on groundwater-irrigated
+cropland (Shahbazi, 2026), which takes its natural reference from a land-surface model rather than
+learning it from observations.
 
 **Methods borrowed and credited:** the regional LSTM for places without observations (Kratzert et al.,
 2019); transfer of responses between similar catchments (Oudin et al., 2008); pre-training on land-model
@@ -401,8 +406,9 @@ output before fitting to observations; and calibration tests on drought-relevant
 
 The contribution of this project relative to this work is set out under [Contribution](#contribution).
 
-The literature search covered Google Scholar, publisher sites and preprint servers (December 2026).
-Scopus and Web of Science were not accessible.
+The literature search (December 2026) covered Google Scholar, publisher sites and preprint servers,
+and a title-and-abstract search of OpenAlex, which indexes most records held in Scopus and Web of
+Science; those two databases were not searched directly.
 
 ## Limits
 
@@ -477,6 +483,9 @@ modified Copernicus Climate Change Service information.
   anomalies with recurrent neural networks. *Scientific Data* 12, 146.
 - Pekel, J.-F. et al. (2016). High-resolution mapping of global surface water and its long-term changes.
   *Nature* 540, 418–422.
+- Rahimpour, M., Ouarda, T. B. M. J., Gargouri-Ellouze, E. et al. (2026). Spatiotemporal variations in
+  hydrometeorological drought across North Africa and indications of anthropogenic amplification.
+  *Communications Earth & Environment*. doi:10.1038/s43247-026-03807-2.
 - Rangecroft, S. et al. (2019). An observation-based method to quantify the human influence on
   hydrological drought: upstream–downstream comparison. *Hydrological Sciences Journal*.
 - Rateb, A., Scanlon, B. R. and Buzzanga, B. (2026). Structural deficits in large ensembles limit
@@ -488,6 +497,9 @@ modified Copernicus Climate Change Service information.
   storage changes in major US aquifers. *Environmental Research Letters*, doi:10.1088/1748-9326/ac16ff.
 - Schreiber, T. and Schmitz, A. (1996). Improved surrogate data for nonlinearity tests.
   *Physical Review Letters* 77, 635–638.
+- Shahbazi, A. (2026). GRACE–CLSM storage residual trends and the timing of drought-related vegetation
+  losses on groundwater-irrigated cropland: a global preregistered analysis. OSF Preprints,
+  doi:10.17605/osf.io/m652w.
 - Shamsudduha, M. et al. (2022). The Bengal Water Machine: quantified freshwater capture in Bangladesh.
   *Science* 377, 1315–1319.
 - Sun, A. Y. et al. (2019). Combining physically based modeling and deep learning for fusing GRACE
