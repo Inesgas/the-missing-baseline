@@ -4,6 +4,8 @@
 
 Dr. Ines Gasmi · د. إيناس القاسمي
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25345027.svg)](https://doi.org/10.5281/zenodo.25345027)
+
 When a drought ends, some regions get their water back and others do not. GRACE and GRACE-FO have measured
 these losses since 2002, but a measured loss cannot be split between the drought and the pumping that
 continued through it without knowing how storage would have behaved in the same weather with no water
@@ -532,7 +534,10 @@ Climate Change Service information.
 
 ## Licence and citation
 
-Text and figures: CC BY 4.0. Code: MIT. Please cite as given in `CITATION.cff`.
+Text and figures: CC BY 4.0. Code: MIT.
+
+Gasmi, I. (2026). *The Missing Baseline: a tested natural reference for attributing drought water losses with
+satellite gravity* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25345027
 
 Dr. Ines Gasmi works on climate adaptation and resilience, drought management and agricultural science,
 and on turning satellite and climate data into evidence for policy.

@@ -5,4 +5,8 @@ authors:
   - family-names: Gasmi
     given-names: Ines
 license: MIT
+doi: 10.5281/zenodo.25345027
+version: 1.0.0
+repository-code: "https://github.com/Inesgas/the-missing-baseline"
+url: "https://inesgas.github.io/the-missing-baseline/"
 date-released: 2026-12-17
