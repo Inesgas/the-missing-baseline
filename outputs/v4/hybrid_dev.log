@@ -1,0 +1,41 @@
+fold 0 137 s
+fold 1 125 s
+fold 2 130 s
+fold 3 129 s
+fold 4 140 s
+
+hybrid (dev, pre-trained LSTM) | places tested: 145
+             inside  below  above
+metric                           
+amplitude      0.82   0.15   0.01
+depth          0.86   0.01   0.11
+height         0.86   0.10   0.01
+lowfreq        0.83   0.10   0.06
+persistence    0.86   0.04   0.10
+recovery       0.81   0.03   0.14
+trend          0.97   0.01   0.01
+all seven      0.56    NaN    NaN
+
+lstm (dev, pre-trained LSTM) | places tested: 145
+             inside  below  above
+metric                           
+amplitude      0.70   0.25   0.03
+depth          0.77   0.02   0.19
+height         0.73   0.21   0.06
+lowfreq        0.74   0.08   0.17
+persistence    0.64   0.03   0.32
+recovery       0.82   0.05   0.13
+trend          0.76   0.08   0.15
+all seven      0.23    NaN    NaN
+
+analogue (dev, pre-trained LSTM) | places tested: 145
+             inside  below  above
+metric                           
+amplitude      0.85   0.14   0.01
+depth          0.88   0.01   0.09
+height         0.94   0.04   0.01
+lowfreq        0.83   0.12   0.04
+persistence    0.85   0.07   0.08
+recovery       0.83   0.03   0.14
+trend          0.99   0.01   0.00
+all seven      0.60    NaN    NaN

@@ -1,0 +1,1593 @@
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+placebo fold 0 143 s
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+placebo fold 1 132 s
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+placebo fold 2 140 s
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+placebo fold 3 132 s
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+placebo fold 4 134 s
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:78: RuntimeWarning: Mean of empty slice
+  pre = np.nanmean(x12[t - w:t - w + 12])
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+/home/runner/work/the-missing-baseline/the-missing-baseline/scripts/attribute.py:86: RuntimeWarning: All-NaN slice encountered
+  o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+
+placebo: 258 events at 169 near-natural places
+  extra drop: median -0.07 cm, 90% range contains zero 0.96
+  regained:   median +0.55 cm, 90% range contains zero 0.92
+
+human-affected: 679 events at 382 places
