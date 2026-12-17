@@ -50,62 +50,90 @@ every property is contained at least 85% of the time.
 
 ## Where the method stands
 
-**Synthetic check.** The full chain was first run on a synthetic world in which storage follows a known
-water balance and pumping in dry years is added in some places. This checks that the test can pass when it
-should and fail when it should.
+**The baseline now passes six of seven tests on regions it was never tuned on.** It fails on one: the
+share of variance at periods beyond two years. By the rule set in advance, that is not yet a full pass.
 
-| Property | Natural places held out: inside 5–95% | Pumped places: below the range |
+### How the baseline reached this point
+
+1. **Climate-only model (version 1).** Gradient-boosted trees from climate memory, with uncertainty from
+   out-of-fold error.
+   - On a synthetic world with a known water balance, every property was calibrated (0.83–0.92).
+   - On observed GRACE at 198 near-natural mascons, the size of droughts passed (0.86–0.89).
+   - Slow change did not: persistence 0.70, low-frequency share 0.73, trend 0.56.
+   - A second climate record (TerraClimate) and stricter near-natural criteria changed little.
+2. **Analogue responses.** Each near-natural place has its own linear response to climate, with memories
+   from 1 to 120 months.
+   - At an unseen place, each member borrows the response of a similar place.
+   - It adds a measured transfer error: how far a training place departs from what a look-alike's
+     response predicts there.
+   - This captured slow change (trend 0.98, persistence 0.88) but overstated amplitude.
+   - Choosing analogues by relief, slope and soil texture did not improve on climate alone.
+3. **Regional LSTM.** One network across all near-natural places, after Kratzert et al. (2019).
+   - It was pre-trained on natural soil water and snow from the ERA5-Land land model at every land mascon,
+     1981–2026: 1.3 million place-months, with no irrigation or pumping in the model.
+   - It was then fine-tuned on GRACE at near-natural places.
+   - It captured drought depth and recovery (0.95, 0.94) but not slow change.
+   - Pre-training alone made little difference.
+4. **Hybrid.** Half the ensemble members come from the LSTM, half from the analogue responses. Each
+   covers the other's failures.
+
+### Test design
+
+- 30% of 10° regions were fixed by a hash of their names, and committed, before versions 2–4 existed.
+- All development used the other 70%, with five-fold cross-validation by region.
+- The hybrid was then scored once on the locked regions.
+
+### Results
+
+| Property | Development (145 places) | Locked test (53 places) |
 |---|---|---|
-| Amplitude | 0.92 | 0.01 (0.85 above) |
-| Deepest one-year anomaly | 0.83 | 0.81 |
-| Highest one-year anomaly | 0.90 | 0.01 |
-| Persistence | 0.86 | 0.06 (0.83 above) |
-| Low-frequency share | 0.89 | 0.08 (0.61 above) |
-| Trend | 0.92 | 0.92 |
-| Share regained after two years | 0.87 | 0.36 |
+| Amplitude | 0.95 | 0.91 |
+| Deepest one-year anomaly | 0.97 | 0.94 |
+| Highest one-year anomaly | 0.98 | 0.96 |
+| Persistence | 0.88 | 0.92 |
+| Share regained after two years | 0.88 | 0.94 |
+| Trend | 0.94 | 0.94 |
+| Low-frequency share | 0.88 | **0.79** |
+| All seven at once | 0.76 | 0.70 |
 
-Three earlier versions failed this check, and each failure pointed to a specific fault:
-- Residuals were added back as if independent of the prediction, which understated slow variability.
-- The Fourier surrogates lost long-period power at the ends of the record.
-- A single error size per place ignored how uncertain that size is.
+Share of places whose observed record falls inside the baseline's 5–95% range. A calibrated
+baseline gives about 0.90 for each property.
 
-**Observed GRACE, global.** The baseline was then built from 2,407 land mascons, of which 198 meet the
-near-natural criteria and have both climate records. Each was tested from a model that had not seen its
-10° block. The ensemble combines two independent climate records: ERA5-Land and TerraClimate (Abatzoglou
-et al., 2018).
+### Detection at known depletion hotspots
 
-| Property | Inside 5–95% | Below | Above |
+The same baseline, trained on every development place, was applied to mascons with heavy irrigation in
+their footprint.
+
+| Region | Observed trend | Natural range centre | Trend below natural range |
 |---|---|---|---|
-| Amplitude | 0.86 | 0.06 | 0.07 |
-| Deepest one-year anomaly | 0.89 | 0.06 | 0.05 |
-| Highest one-year anomaly | 0.88 | 0.03 | 0.08 |
-| Share regained after two years | 0.83 | 0.08 | 0.02 |
-| Low-frequency share | 0.73 | 0.02 | 0.23 |
-| Persistence | 0.70 | 0.01 | 0.28 |
-| Trend | 0.56 | 0.20 | 0.23 |
+| Northwest India | −48.7 cm per decade | +2.5 | 3 of 3 mascons |
+| North China Plain | −16.6 cm per decade | −0.9 | 4 of 4 |
+| High Plains | −5.4 cm per decade | −2.1 | 1 of 4 |
+| Nile Delta | −2.1 cm per decade | −1.8 | 0 of 1 |
+| Bangladesh | −2.4 cm per decade | −4.5 | 0 of 2 |
 
-Median correlation with the observed record is 0.67.
+These agree with independent studies:
+- Northwest India and the North China Plain are among the best-documented cases of groundwater depletion.
+- In Bangladesh, monsoon recharge largely replaces what is pumped.
 
-The baseline reproduces the size of droughts and wet spells. It does not yet reproduce slow change.
-Observed records are more persistent than the baseline allows, and their trends fall outside its range
-on both sides. Near-natural storage therefore varies over years and decades in ways that climate alone,
-as these records describe it, does not explain at an unseen place. By the decision rule set in advance,
-no attribution is made yet.
+In Northwest India, droughts are also deeper than the natural range allows.
+
+### First global version: what failed and why
 
 The first global run also showed that land-use maps alone do not identify near-natural land:
-- Central Iran and New Mexico passed the original criteria despite well-documented groundwater depletion.
+- Central Iran and New Mexico passed the original criteria despite documented groundwater depletion.
 - Coastal mascons carried ocean signal.
 - Mascons within 500 km of glaciers carried ice loss.
 
-The criteria were tightened accordingly: dryland cropland counts as irrigated, mascons must be at least
-half land, and glaciers are screened at 500 km.
+Dryland cropland now counts as irrigated, mascons must be at least half land, and glaciers are screened
+at 500 km.
 
 ## Data
 
 GRACE and GRACE-FO JPL mascons RL06.3Mv04, CRI filtered (Wiese et al., 2023); ERA5-Land monthly means
 (Muñoz-Sabater et al., 2021); TerraClimate (Abatzoglou et al., 2018); GFSAD 1 km crop extent and irrigation (Teluguntla et al., 2016); JRC Global
 Surface Water (Pekel et al., 2016); GPW v4.11 population density (CIESIN, 2018); ESA WorldCover 2021
-(Zanaga et al., 2022). All are read through Google Earth Engine.
+(Zanaga et al., 2022); MERIT DEM (Yamazaki et al., 2017); OpenLandMap soil texture (Hengl, 2018). All are read through Google Earth Engine.
 
 GRACE data are provided by NASA JPL through the MEaSUREs program. ERA5-Land contains modified Copernicus
 Climate Change Service information.
@@ -113,6 +141,7 @@ Climate Change Service information.
 ## References
 
 - CIESIN (2018). Gridded Population of the World, Version 4.11. NASA SEDAC.
+- Hengl, T. (2018). Sand and clay content in % (kg/kg) at 6 standard depths. OpenLandMap, Zenodo.
 - Hargreaves, G. H. and Samani, Z. A. (1985). Reference crop evapotranspiration from temperature.
   *Applied Engineering in Agriculture* 1, 96–99.
 - Hauswirth, S. M. et al. (2026). *Environmental Research: Water* 2, 045002.
@@ -120,11 +149,15 @@ Climate Change Service information.
   climatic water balance from 1958–2015. *Scientific Data* 5, 170191.
 - Humphrey, V. and Gudmundsson, L. (2019). GRACE-REC: a reconstruction of climate-driven water storage
   changes over the last century. *Earth System Science Data* 11, 1153–1170.
+- Kratzert, F. et al. (2019). Toward improved predictions in ungauged basins: exploiting the power of
+  machine learning. *Water Resources Research* 55, 11344–11354.
 - Muñoz-Sabater, J. et al. (2021). ERA5-Land: a state-of-the-art global reanalysis dataset for land
   applications. *Earth System Science Data* 13, 4349–4383.
 - Pekel, J.-F. et al. (2016). High-resolution mapping of global surface water and its long-term changes.
   *Nature* 540, 418–422.
 - Rateb, A., Scanlon, B. R. and Buzzanga, B. (2026). *Communications Earth & Environment*.
+- Rodell, M., Velicogna, I. and Famiglietti, J. S. (2009). Satellite-based estimates of groundwater
+  depletion in India. *Nature* 460, 999–1002.
 - Schreiber, T. and Schmitz, A. (1996). Improved surrogate data for nonlinearity tests.
   *Physical Review Letters* 77, 635–638.
 - Teluguntla, P. et al. (2016). Global Food Security-support Analysis Data at 1 km (GFSAD1KCM). NASA
@@ -132,6 +165,8 @@ Climate Change Service information.
 - Wiese, D. N. et al. (2023). JPL GRACE and GRACE-FO Mascon Ocean, Ice, and Hydrology Equivalent Water
   Height RL06.3Mv04. PO.DAAC.
 - Xu et al. (2026). *National Science Review*, nwag624.
+- Yamazaki, D. et al. (2017). A high-accuracy map of global terrain elevations. *Geophysical Research
+  Letters* 44, 5844–5853.
 - Zanaga, D. et al. (2022). ESA WorldCover 10 m 2021 v200.
 
 ## Licence and citation
