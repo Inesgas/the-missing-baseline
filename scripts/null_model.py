@@ -55,7 +55,7 @@ def design(forcing="era5", start="2002-01"):
     days = pd.to_datetime(C.ym + "-01").dt.days_in_month
     tmean, tmin, tmax = C.t2m - 273.15, C.tmin - 273.15, C.tmax - 273.15
     C["pet"] = 0.0023 * ra_mm_day(C.lat, C.m) * (tmean + 17.8) * np.sqrt(np.clip(tmax - tmin, 0, None)) * days
-    C["p"] = C.p * 1000 * days          # ERA5-Land monthly means are daily totals in metres
+    C["p"] = C.p * 1000                 # ERA5-Land MONTHLY_AGGR total_precipitation_sum: monthly total, metres
     C["swe"] = C.swe * 1000
     if forcing == "tc":
         tc = pd.read_parquet(f"{D}/units_climate_tc.parquet")
