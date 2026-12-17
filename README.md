@@ -9,38 +9,80 @@ Dr. Ines Gasmi · د. إيناس القاسمي
 &nbsp;·&nbsp;[Drought catalogue](outputs/results/catalogue/human_deepened_droughts.csv)
 &nbsp;·&nbsp;[How to cite](#citation)
 
-Satellite gravity shows where land has lost water during drought, but not how much of that loss was
-caused by people. Answering that needs a baseline: how storage would have behaved in the same weather
-with no water taken out. This project builds that baseline from GRACE and GRACE-FO observations on
-near-natural land worldwide, tests it on regions locked away before development, and uses it to measure,
-drought by drought, how much deeper water use made each drought between 2002 and 2024.
+Satellite gravity measures how much water the land has lost. It cannot say how much of that loss people
+caused. This project turns GRACE and GRACE-FO from a record of loss into a measure of human
+responsibility for it: drought by drought, across the world's irrigated regions, with a measured false-positive
+rate, from observations alone, and updated every month.
 
-Across 492 droughts at 277 human-affected places, **water use made 9.8% significantly deeper**. A
-placebo on near-natural land, where nothing should be found, flags 3.1%. The difference, +6.7 percentage
-points (90% range +2.9 to +10.5), holds within climate classes and on years the models never saw. The 48
-deepened droughts removed **about 366 km³ of water beyond the natural fall**, concentrated where
-dry-climate irrigation draws on groundwater: Iraq, Iran and northwest India.
+The method learns how terrestrial water storage behaves without human water use, from near-natural land
+worldwide, and predicts that natural behaviour for the same weather at places it has never seen. It is
+accepted only after passing calibration tests on regions locked away before any method existed, and only
+after a placebo on near-natural land shows that it finds human effects at or below the rate expected by
+chance.
 
 ![Storage against its natural range: near-natural places that train the baseline, and the share of droughts deepened by water use at human-affected places](outputs/results/figures/map.png)
 
-## Key results
+## Principal results
 
-| Finding | Evidence |
-|---|---|
-| Water use deepens drought where irrigation relies on groundwater in dry climates | 9.8% of droughts significantly deeper at human-affected places, against 3.1% in the placebo |
-| The effect is not an artefact of climate | Within aridity classes: arid 10.5% against 0.8%; semi-arid 10.5% against 0%; humid 8.7% against 5.3% |
-| It holds out of sample | Baselines trained to 2016 and scored after it: 10.8% against 2.6% (+8.1 points, 90% range +3.5 to +13.0) |
-| It is regional, not universal | Tigris–Euphrates 3 of 4 droughts, Iran 4 of 9, northwest India 5 of 18; Murray–Darling 1 of 18, Mexico and the Nile none |
-| It is large where it occurs | Median 7.0 cm of water added to the fall in deepened droughts; about 366 km³ in total (90% range 101–646) |
-| Some regions are still below their natural range | 21 places in August 2024, including about 72 km³ in Iran and 65 km³ in northwest India and Pakistan |
+1. **Water use is detected in drought at three times the rate found on natural land.** Of 492 droughts at 277
+   human-affected places (2002–2024), 9.8% fell significantly deeper than any natural outcome for the same
+   weather. On near-natural land the same test flags 3.1%, below its nominal 5% false-positive rate. The
+   difference is +6.7 percentage points (90% range +2.9 to +10.5), with whole 10° regions resampled.
+2. **Where water use deepens a drought, it causes most of the loss.** In those 48 droughts, observed
+   storage fell by a median 10.5 cm against 3.3 cm expected from the weather. Water use accounts for a
+   median 67% of the water lost (interquartile range 59–75%), about 366 km³ in total (90% range 101–646). These figures
+   are conditional on detection; over all 492 droughts the median human contribution is −1.47 cm, against
+   −0.07 cm in the placebo.
+3. **The result is not an artefact of climate or of fitting.** It holds within every aridity class (arid
+   10.5% against 0.8%; semi-arid 10.5% against 0%; humid 8.7% against 5.3%) and out of sample: baselines
+   that never saw GRACE after 2016 flag 10.8% of later droughts, against 2.6% in the placebo (+8.1 points,
+   90% range +3.5 to +13.0).
+4. **Hydrogeology, not irrigated area, decides the outcome.** Deepening concentrates where dry-climate
+   irrigation draws on slowly recharging aquifers: the Tigris–Euphrates (3 of 4 droughts), Iran (4 of 9)
+   and northwest India (5 of 18). Where recharge replaces what is pumped, it is absent: the eastern
+   Indo-Gangetic plain, the Nile, Mexico. The rate barely changes between 5% and 20% irrigated cover.
+5. **The deficit persists.** In August 2024, 21 places were still below their natural range for the
+   weather they received, including about 72 km³ in Iran and 65 km³ in northwest India and Pakistan.
 
-## Why it matters
+## What is estimated
+
+For a drought at place *i*, the human contribution is the difference between the observed fall in
+12-month mean storage and the fall the same place would have shown in the same weather without water use:
+
+$$\Delta S^{\mathrm{human}}_{i} = \Delta S^{\mathrm{obs}}_{i} - \Delta S^{\mathrm{nat}}_{i}, \qquad \Delta S^{\mathrm{nat}}_{i} \sim \{\Delta S^{(k)}_{i}\}_{k=1}^{200}$$
+
+where each of the 200 members is a natural history for that place, driven by its observed climate. A
+drought counts as deepened by water use when the observed fall exceeds 95% of the natural falls, a
+one-sided test with a nominal false-positive rate of 5%. Droughts are dated from the natural ensemble,
+not from the observations, so a deep observed loss cannot select its own event.
+
+## A detector with a measured error rate
+
+| Property | How it is measured | Result |
+|---|---|---|
+| False-positive rate | Placebo on 258 droughts at near-natural places, each scored by a baseline trained without its region and without places within 500 km | 3.1% (nominal 5%) |
+| False-positive rate on unseen years | Placebo with baselines trained to 2016, scored after | 2.6% |
+| Power | Synthetic world with known pumping and spatially correlated errors | Pumped places fall below the natural trend in 100% of cases and below the natural drought depth in 79% |
+| Calibration | Seven drought-relevant properties on 53 places in regions locked before development | Five of seven within the 85% rule; the two misses widen the natural range, which lowers power and does not raise false positives |
+
+## Contribution
+
+Near-natural references are established for river-flow drought at catchment scale, and human signals have
+been read from GRACE against climate reconstructions trained on all land, irrigated land included. As far
+as the literature search found, this is the first natural reference for stored water that is:
+- learned only from near-natural land, worldwide, and transferred to unseen places with the uncertainty
+  of that transfer built into the ensemble;
+- accepted only after passing calibration tests on regions locked in advance;
+- used to attribute water loss drought by drought, globally, with a placebo that fixes its false-positive
+  rate;
+- published as an open catalogue of every drought, updated monthly.
+
+## Implications
 
 - **Drought plans can separate the hazard from its management.** A drought's water loss is split into the
   part the weather explains and the part it does not, place by place, from observations.
-- **Aquifer type matters more than irrigated area.** Where monsoon recharge replaces what is pumped, as in
-  the eastern Indo-Gangetic plain, droughts are not deepened. Dry-climate irrigation over slowly
-  recharging aquifers is where they are.
+- **Drought-stage rules should follow storage, not rainfall alone.** The human share of loss is largest in
+  the dry years when pumping replaces failed surface water.
 - **Adaptation reporting gains an observational input.** The baseline measures water stress "accounting
   for relevant climate hazard intensity", the wording of Belém Adaptation Indicator 9a(a) under the global
   goal on adaptation.
@@ -186,6 +228,7 @@ with the 90% range containing zero in 96% of droughts.
 | Significantly less regained | 2.6% | 1.2% |
 | Median human contribution to the fall, all droughts | −1.47 cm | −0.07 cm |
 | Median human contribution, deepened droughts | −7.0 cm | |
+| Median share of the observed fall caused by water use, deepened droughts | 67% (interquartile 59–75%) | |
 
 **Spatial dependence.** Neighbouring mascons share one GRACE signal, so differences are tested by
 resampling whole 10° regions: +6.7 points for deeper droughts (90% range +2.9 to +10.5), and +1.5 points
@@ -356,16 +399,7 @@ groundwater drought should be assessed where aquifers are being depleted.
 output before fitting to observations; and calibration tests on drought-relevant properties (Rateb et al.,
 2026).
 
-**What this project adds.** It takes the near-natural reference established for river flow at catchment
-scale and builds it for stored water, worldwide:
-1. **A natural baseline learned from near-natural land across the globe, not from one basin,** transferred
-   to places it has never seen with the uncertainty of that transfer measured.
-2. **Uncertainty about how an unseen landscape stores and releases water, built into the ensemble,**
-   through borrowed responses with measured transfer errors combined with a pre-trained regional LSTM.
-3. **A baseline that must pass calibration tests on regions locked before development,** with a 500 km
-   buffer around every tested place, before any attribution.
-4. **Attribution drought by drought, across the globe, from observations,** with drought dates taken from
-   the baseline and a placebo showing that the method finds no effect where there should be none.
+The contribution of this project relative to this work is set out under [Contribution](#contribution).
 
 The literature search covered Google Scholar, publisher sites and preprint servers (December 2026).
 Scopus and Web of Science were not accessible.
