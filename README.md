@@ -118,6 +118,83 @@ These agree with independent studies:
 
 In Northwest India, droughts are also deeper than the natural range allows.
 
+## Attribution: how much deeper droughts went because of water use
+
+**Water use made 11% of droughts in irrigated regions significantly deeper, against 4% in the placebo.
+Where it did, it more than doubled the natural fall in storage.** Evidence that water use slowed recovery
+is weaker and limited to a few dry regions.
+
+### Method
+
+The hybrid baseline, trained on every near-natural place, was applied to 380 mascons where irrigation,
+or cropland in places too dry for rain-fed farming, covers at least 5% of the GRACE footprint.
+
+Droughts were dated from the natural baseline, not from the observations: the driest climate-driven
+episodes, up to three per place and at least three years apart. For each one, two quantities were
+compared between the observed record and all 200 natural histories:
+- the fall in storage from the pre-drought level to the minimum;
+- the storage regained in the two years after it.
+
+The human contribution is the difference, with a 90% range from the spread of natural histories.
+
+### Placebo
+
+The same procedure at 167 near-natural places, each scored by a baseline trained without its region,
+found no human effect: 263 droughts, median −0.2 cm on the fall and +0.3 cm on recovery. The 90% ranges
+contained zero 94% and 92% of the time.
+
+### Results
+
+| | Human-affected (671 droughts, 380 places) | Placebo (263 droughts, 167 places) |
+|---|---|---|
+| Drought significantly deeper | 11.3% | 3.8% |
+| Drought significantly shallower | 1.8% | 2.3% |
+| Significantly less regained | 5.1% | 0.8% |
+| Significantly more regained | 6.0% | 6.8% |
+
+Deeper droughts occur far more often than chance allows (76 of 671; p < 10⁻¹⁰ against 5%). Where the
+effect is significant, water use added a median 7.5 cm to a natural fall of 3.2 cm.
+
+| Region | Places | Droughts | Significantly deeper | Significantly less regained |
+|---|---|---|---|---|
+| Tigris–Euphrates | 4 | 6 | 50% | 33% |
+| Iran | 8 | 10 | 50% | 30% |
+| Northwest India | 11 | 20 | 40% | 20% |
+| North China Plain | 5 | 9 | 22% | 0% |
+| Central Asia (Aral basin) | 8 | 14 | 21% | 0% |
+| Arabian Peninsula | 4 | 5 | 20% | 40% |
+| High Plains (Ogallala) | 6 | 12 | 8% | 17% |
+| Indo-Gangetic plain (east) | 7 | 13 | 8% | 8% |
+| Murray–Darling | 8 | 11 | 0% | 0% |
+| Mexico | 9 | 15 | 0% | 0% |
+| Nile Valley and Delta | 3 | 3 | 0% | 0% |
+
+### Interpretation
+
+Human deepening of drought is concentrated where irrigation draws on groundwater in dry climates:
+Iraq, Iran, northwest India, the North China Plain and Central Asia.
+
+It is not explained by the extent of irrigation alone:
+- The share of deeper droughts barely rises with irrigated area.
+- Surface-water and recharge-dominated systems show no deepening: the Nile, the eastern Indo-Gangetic
+  plain, the Murray–Darling.
+
+What matters is how much water is drawn from storage during drought, not how much land is irrigated.
+
+The recovery test is less symmetric in the placebo:
+- Natural places regain more than the baseline in 6.8% of droughts.
+- They regain less in only 0.8%.
+
+The 5.1% of droughts with less regained is therefore clearly above the placebo, but below a nominal 5%
+expectation. It is reported for the dry regions where it concentrates (Arabian Peninsula, Tigris–Euphrates,
+Iran), not as a general finding.
+
+### Limits
+
+- **Slow variability.** The baseline's low-frequency share failed the locked test (0.79). Attribution
+  therefore uses within-drought changes over two to four years, not decadal trends.
+- **Resolution.** At about 300 km, GRACE cannot separate neighbouring basins.
+
 ### First global version: what failed and why
 
 The first global run also showed that land-use maps alone do not identify near-natural land:
