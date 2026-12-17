@@ -18,7 +18,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import null_model as nm
 import analogue as an
 
-torch.set_num_threads(2)
+torch.set_num_threads(os.cpu_count() or 2)
 RNG = np.random.default_rng(2026)
 DYN = ["p_a", "pet_a", "t_a", "swe_a", "ms", "mc"]
 

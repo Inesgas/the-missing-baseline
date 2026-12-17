@@ -1,0 +1,47 @@
+name: Baseline, attribution and checks
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          pip install numpy pandas pyarrow scikit-learn scipy
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - name: Inputs
+        run: |
+          mkdir -p data
+          for f in unit_grid.npy units.parquet units_climate.parquet units_climate_tc.parquet units_tws.parquet units_pretrain.parquet units_landscape.parquet; do
+            git show origin/inputs:$f > data/$f
+          done
+      - name: Development, locked test, attribution, unseen years, robustness
+        env:
+          DATA: data
+          OUT: outputs/v3
+        run: |
+          mkdir -p outputs/v3
+          python scripts/hybrid.py dev pretrained > outputs/v3/hybrid_dev.log 2>&1
+          python scripts/hybrid.py final pretrained > outputs/v3/hybrid_final.log 2>&1
+          python scripts/attribute.py > outputs/v3/attr.log 2>&1
+          python scripts/attribute.py temporal > outputs/v3/temporal.log 2>&1
+          python scripts/review_stats.py outputs/v3 > outputs/v3/review.log 2>&1
+          python scripts/review_stats.py outputs/v3 temporal_ > outputs/v3/review_temporal.log 2>&1
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "Inesgas"
+          git config user.email "gasmi-ines@hotmail.fr"
+          git add outputs/v3
+          git commit -qm "Results after the units and aridity fixes" && git pull -q --rebase && git push -q || echo "nothing to save"
