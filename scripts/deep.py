@@ -126,8 +126,9 @@ class DeepBaseline:
         for a, b in GroupKFold(n_splits=inner).split(units, groups=blocks.loc[units].values):
             P = predict(train(seqs, list(units[a]), seed=100, **kw), seqs, list(units[b]))
             for u in units[b]:
-                r = pd.Series(seqs[u][2] - P[u]).interpolate(limit_direction="both").values
-                self.res[u] = r - np.nanmean(r)
+                r = pd.Series(seqs[u][2] - P[u]).interpolate(limit_area="inside").values
+                r = r[np.isfinite(r)]                  # only months with observations
+                self.res[u] = r - r.mean()
 
     def members(self, seqs, u, cand, n):
         preds = [predict(m, seqs, [u])[u] for m in self.models]

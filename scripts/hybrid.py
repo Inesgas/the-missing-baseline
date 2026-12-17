@@ -88,6 +88,7 @@ if __name__ == "__main__":
     L = an.locked_blocks()
     dev = [u for u in nat if U.loc[u, "block"] not in L]
     fin = [u for u in nat if U.loc[u, "block"] in L]
+    os.makedirs(os.environ.get("OUT", "outputs"), exist_ok=True)
     res = {"hybrid": [], "lstm": [], "analogue": []}
     if mode == "dev":
         for f, (a, b) in enumerate(GroupKFold(n_splits=5).split(dev, groups=U.loc[dev, "block"])):

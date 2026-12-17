@@ -19,6 +19,49 @@ observed record for each property that matters in a drought, about nine times in
 passes is used to measure how much deeper a drought went, and how much less water came back, where
 irrigation and pumping are heavy.
 
+## Related work and what this project adds
+
+**Climate-driven reconstructions of GRACE.** These reconstructions learn storage from climate and are
+trained on GRACE everywhere, irrigated land included:
+- GRACE-REC (Humphrey and Gudmundsson, 2019);
+- GTWS-MLrec (Yin et al., 2023);
+- GRAiCE, an LSTM (Palazzoli, Ceola and Gentine, 2025);
+- DeepRec (Gentner et al., 2026).
+
+Their authors note that they overestimate storage where water is pumped. Part of the human signal is
+therefore learned as climate.
+
+**Human signals as the gap between GRACE and a climate reconstruction.** Several regional studies have
+done this, mainly for river basins in China. Rodell's group attributes global storage trends to human
+and climate drivers (O'Neill, Rodell and Loomis, 2026).
+
+**Human amplification of drought:**
+- shown in a global hydrological model for streamflow (Wada et al., 2013);
+- across US aquifers (Scanlon et al., 2021);
+- for a single event in the Po Plain (preprint egusphere-2026-4113);
+- indicated qualitatively for North Africa (Communications Earth & Environment, 2026).
+
+**The baseline problem.** Rateb, Scanlon and Buzzanga (2026) showed that climate-model large ensembles
+fail as a natural reference in about four basins of five.
+
+**Methods borrowed and credited:**
+- the regional LSTM for places without observations (Kratzert et al., 2019);
+- transfer of responses between similar catchments (Oudin et al., 2008);
+- pre-training on model output before fitting to observations, here on ERA5-Land soil water and snow;
+- calibration tests on properties that matter in a drought, following Rateb et al. (2026).
+
+**What is new here:**
+1. **A natural baseline learned only on near-natural land, worldwide.** The human signal at irrigated
+   places cannot leak into it.
+2. **Uncertainty about how an unseen landscape stores and releases water, built into the ensemble.**
+   Members borrow the responses of similar places, together with measured transfer errors, and are
+   combined with a pre-trained regional LSTM.
+3. **A baseline that must pass calibration tests on regions locked before development.** This happens
+   before any attribution, with the test regions committed in advance.
+4. **Observation-based, event-by-event attribution of drought depth and recovery across the globe.**
+   Drought dates come from the baseline, not from the observations, and a placebo on natural land shows
+   that the method finds no effect where there should be none.
+
 ## Design
 
 **Unit of analysis.** JPL RL06.3 mascons (Wiese et al., 2023), the scale GRACE resolves, rather than the
@@ -189,6 +232,25 @@ The 5.1% of droughts with less regained is therefore clearly above the placebo, 
 expectation. It is reported for the dry regions where it concentrates (Arabian Peninsula, Tigris–Euphrates,
 Iran), not as a general finding.
 
+### Check on unseen years
+
+The whole procedure was repeated with baselines that learned GRACE only to December 2016. They were then
+scored on droughts whose minimum fell after it, years the baseline never saw.
+
+| | Human-affected (226 droughts, 216 places) | Placebo (116 droughts, 109 places) |
+|---|---|---|
+| Drought significantly deeper | 8.4% | 2.6% |
+| 90% range contains zero | 0.90 | 0.95 |
+
+The placebo stays calibrated on unseen years. Human-affected places still show deeper droughts about
+three times as often (one-sided Fisher test, p = 0.027). Where the effect is significant, water use added
+a median 6.3 cm to a natural fall of 3.3 cm.
+
+By region, on unseen years:
+- **Iraq and Iran:** the 2021–2022 drought was made deeper (4 of 8 and 3 of 8 events).
+- **North China Plain:** no deepening after 2016, consistent with the reduction of groundwater pumping
+  after the South-to-North Water Diversion began deliveries.
+
 ### Limits
 
 - **Slow variability.** The baseline's low-frequency share failed the locked test (0.79). Attribution
@@ -217,33 +279,49 @@ Climate Change Service information.
 
 ## References
 
+- Abatzoglou, J. T. et al. (2018). TerraClimate, a high-resolution global dataset of monthly climate and
+  climatic water balance from 1958–2015. *Scientific Data* 5, 170191.
 - CIESIN (2018). Gridded Population of the World, Version 4.11. NASA SEDAC.
-- Hengl, T. (2018). Sand and clay content in % (kg/kg) at 6 standard depths. OpenLandMap, Zenodo.
+- Gentner, L. et al. (2026). DeepRec: global terrestrial water storage reconstruction since 1941 using a
+  spatiotemporal-aware deep learning model. *Journal of Geophysical Research: Machine Learning and
+  Computation*.
 - Hargreaves, G. H. and Samani, Z. A. (1985). Reference crop evapotranspiration from temperature.
   *Applied Engineering in Agriculture* 1, 96–99.
 - Hauswirth, S. M. et al. (2026). *Environmental Research: Water* 2, 045002.
-- Abatzoglou, J. T. et al. (2018). TerraClimate, a high-resolution global dataset of monthly climate and
-  climatic water balance from 1958–2015. *Scientific Data* 5, 170191.
+- Hengl, T. (2018). Sand and clay content in % (kg/kg) at 6 standard depths. OpenLandMap, Zenodo.
 - Humphrey, V. and Gudmundsson, L. (2019). GRACE-REC: a reconstruction of climate-driven water storage
   changes over the last century. *Earth System Science Data* 11, 1153–1170.
 - Kratzert, F. et al. (2019). Toward improved predictions in ungauged basins: exploiting the power of
   machine learning. *Water Resources Research* 55, 11344–11354.
 - Muñoz-Sabater, J. et al. (2021). ERA5-Land: a state-of-the-art global reanalysis dataset for land
   applications. *Earth System Science Data* 13, 4349–4383.
+- O'Neill, M. M., Rodell, M. and Loomis, B. D. (2026). Spatially refined satellite gravimetry captures
+  human signatures in global terrestrial water storage trends. *Proceedings of the National Academy of
+  Sciences*.
+- Oudin, L. et al. (2008). Spatial proximity, physical similarity, regression and ungaged catchments: a
+  comparison of regionalization approaches. *Water Resources Research* 44, W03413.
+- Palazzoli, I., Ceola, S. and Gentine, P. (2025). GRAiCE: reconstructing terrestrial water storage
+  anomalies with recurrent neural networks. *Scientific Data* 12, 146.
 - Pekel, J.-F. et al. (2016). High-resolution mapping of global surface water and its long-term changes.
   *Nature* 540, 418–422.
 - Rateb, A., Scanlon, B. R. and Buzzanga, B. (2026). *Communications Earth & Environment*.
 - Rodell, M., Velicogna, I. and Famiglietti, J. S. (2009). Satellite-based estimates of groundwater
   depletion in India. *Nature* 460, 999–1002.
+- Scanlon, B. R. et al. (2021). Effects of climate and irrigation on GRACE-based estimates of water
+  storage changes in major US aquifers. *Environmental Research Letters*, doi:10.1088/1748-9326/ac16ff.
 - Schreiber, T. and Schmitz, A. (1996). Improved surrogate data for nonlinearity tests.
   *Physical Review Letters* 77, 635–638.
 - Teluguntla, P. et al. (2016). Global Food Security-support Analysis Data at 1 km (GFSAD1KCM). NASA
   LP DAAC.
+- Wada, Y. et al. (2013). Human water consumption intensifies hydrological drought worldwide.
+  *Environmental Research Letters* 8, 034036.
 - Wiese, D. N. et al. (2023). JPL GRACE and GRACE-FO Mascon Ocean, Ice, and Hydrology Equivalent Water
   Height RL06.3Mv04. PO.DAAC.
 - Xu et al. (2026). *National Science Review*, nwag624.
 - Yamazaki, D. et al. (2017). A high-accuracy map of global terrain elevations. *Geophysical Research
   Letters* 44, 5844–5853.
+- Yin, J. et al. (2023). GTWS-MLrec: global terrestrial water storage reconstruction by machine learning.
+  *Earth System Science Data*.
 - Zanaga, D. et al. (2022). ESA WorldCover 10 m 2021 v200.
 
 ## Licence and citation

@@ -55,13 +55,15 @@ class Responses:
             Z = ((g[lin] - self.mu) / self.sd).values
             m = Ridge(alpha=alpha).fit(Z[ok.values], g.y[ok].values)
             self.coef[u], self.icpt[u] = m.coef_, m.intercept_
-            self.Z[u], self.y[u] = Z, pd.Series(g.y.values).interpolate(limit_direction="both").values
+            # interpolate only across gaps inside the record; months after the last observation stay NaN
+            self.Z[u], self.y[u] = Z, pd.Series(g.y.values).interpolate(limit_area="inside").values
             r = pd.Series(g.y.values - (Z @ m.coef_ + m.intercept_)).interpolate(limit_direction="both").values
             self.res[u] = r - r.mean()
 
     def transfer_error(self, j, i):
         """Error at training place j when place i's response stands in for j's own."""
         e = self.y[j] - (self.Z[j] @ self.coef[i] + self.icpt[i])
+        e = e[np.isfinite(e)]                       # only months with observations
         return e - e.mean()
 
     def predict(self, u, g):
