@@ -247,7 +247,7 @@ three times as often (one-sided Fisher test, p = 0.027). Where the effect is sig
 a median 6.3 cm to a natural fall of 3.3 cm.
 
 By region, on unseen years:
-- **Iraq and Iran:** the 2021–2022 drought was made deeper (4 of 8 and 3 of 8 events).
+- **Iraq and Iran:** the 2021–2022 drought was made deeper (2 of 4 events in the Tigris–Euphrates, 3 of 8 in Iran).
 - **North China Plain:** no deepening after 2016, consistent with the reduction of groundwater pumping
   after the South-to-North Water Diversion began deliveries.
 
