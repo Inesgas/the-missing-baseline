@@ -1,0 +1,9 @@
+{
+  "title": "The Missing Baseline: a tested natural reference for attributing drought water losses with satellite gravity",
+  "upload_type": "software",
+  "description": "<p>A natural baseline for GRACE/GRACE-FO terrestrial water storage, learned only on near-natural land and tested on regions locked before the methods were built. It separates the storage a drought would have removed under the same weather from the extra storage removed by people through pumping, diversions and reservoir operation.</p><p>Across 492 droughts at 277 human-affected places, water use made 9.8% significantly deeper, against 3.1% at near-natural places in a placebo test (difference +6.7 points, 90% range +2.9 to +10.5, resampling whole 10° regions). The result holds on years the models never saw. The release includes the code, results, a global catalogue of 48 droughts deepened by water use (about 366 km³) and a monthly-updated dashboard.</p><p>Content is licensed CC BY 4.0; code is licensed MIT.</p>",
+  "creators": [{"name": "Gasmi, Ines"}],
+  "license": "cc-by-4.0",
+  "keywords": ["GRACE", "GRACE-FO", "terrestrial water storage", "drought", "groundwater", "attribution", "water use", "climate adaptation", "drought management"],
+  "related_identifiers": [{"identifier": "https://inesgas.github.io/the-missing-baseline/", "relation": "isSupplementedBy", "resource_type": "other"}]
+}
