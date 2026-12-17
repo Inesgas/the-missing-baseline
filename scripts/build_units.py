@@ -64,7 +64,13 @@ def main(D="data"):
     u.series(g["tws"], g["months"], ["tws"]).to_parquet(f"{D}/units_tws.parquet")
     u.series(e["data"], e["months"], CLIM).to_parquet(f"{D}/units_climate.parquet")
     np.save(f"{D}/unit_grid.npy", u.unit)
+    import os
+    if os.path.exists(f"{D}/pretrain_grid.npz"):          # synthetic world only
+        pg = np.load(f"{D}/pretrain_grid.npz")
+        pt = u.series(pg["store"], pg["months"], ["soil_mm"]); pt["snow_mm"] = 0.0
+        pt.to_parquet(f"{D}/units_pretrain.parquet")
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    main(sys.argv[1] if len(sys.argv) > 1 else "data")

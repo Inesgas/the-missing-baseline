@@ -93,15 +93,27 @@ if __name__ == "__main__":
     if mode == "dev":
         for f, (a, b) in enumerate(GroupKFold(n_splits=5).split(dev, groups=U.loc[dev, "block"])):
             t0 = time.time()
-            r = run([dev[i] for i in a], [dev[i] for i in b], FC, DS, S, U, D, PRE)
+            te = [dev[i] for i in b]
+            r = run(an.buffered([dev[i] for i in a], te, U), te, FC, DS, S, U, D, PRE)
             for k in res: res[k].append(r[k].assign(fold=f))
             print("fold", f, round(time.time() - t0), "s", flush=True)
+    elif mode == "synthetic":
+        # synthetic world: every near-natural place tested by region with the buffer; power on pumped places
+        for f, (a, b) in enumerate(GroupKFold(n_splits=5).split(nat, groups=U.loc[nat, "block"])):
+            te = [nat[i] for i in b]
+            r = run(an.buffered([nat[i] for i in a], te, U), te, FC, DS, S, U, D, PRE)
+            for k in res: res[k].append(r[k].assign(fold=f))
+            print("fold", f, flush=True)
+        pumped = [u for u in S[FC[0]] if not U.loc[u, "natural"] and U.loc[u, "irrigated"] > 0]
+        r = run(nat, pumped, FC, DS, S, U, D, PRE)
+        H = r["hybrid"]; H.to_csv(f"{os.environ.get('OUT', 'outputs')}/hybrid_synthetic_pumped.csv", index=False)
+        print("\npumped places (hybrid):", H.unit.nunique()); print(nm.summarise(H).round(2))
     elif mode == "final":
         # one run: trained on every development place, scored once on the locked regions; the same
         # baseline is applied to places with heavy irrigation within the GRACE footprint (power)
         irr = [u for u in S[FC[0]] if not U.loc[u, "natural"] and U.loc[u, "irrigated_fp"] >= 0.10
                and U.loc[u, "land"] >= 0.5 and all(u in S[fc] for fc in FC)]
-        r = run(dev, fin + irr, FC, DS, S, U, D, PRE)
+        r = run(an.buffered(dev, fin, U), fin + irr, FC, DS, S, U, D, PRE)
         for k in res: res[k].append(r[k][r[k].unit.isin(fin)])
         for k, v in r.items():
             v[v.unit.isin(irr)].to_csv(f"{os.environ.get('OUT', 'outputs')}/{k}_irrigated.csv", index=False)

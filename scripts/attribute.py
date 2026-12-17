@@ -51,6 +51,7 @@ class Hybrid:
         ana = hybrid.analogue_members(self.DS, self.resp, self.Dtr, self.D, u, months, n=n)
         mix = [lstm[i] for i in RNG.choice(len(lstm), n // 2, replace=False)] + \
               [ana[i] for i in RNG.choice(len(ana), n // 2, replace=False)]
+        self.source = np.array([0] * (n // 2) + [1] * (n // 2))          # 0 = LSTM, 1 = analogue
         return months, obs, np.array(mix)
 
 
@@ -71,27 +72,43 @@ def events(centre12, k=3, gap=36, q=0.2):
     return sorted(chosen)
 
 
-def event_stats(x12, t):
-    pre = np.nanmean(x12[t - 24:t - 12])
-    return x12[t] - pre, x12[t + 24] - x12[t]
+def event_stats(x12, t, w=24):
+    """Fall from the 12-month level that begins w months before the minimum, and storage regained w months
+    after it."""
+    pre = np.nanmean(x12[t - w:t - w + 12])
+    return x12[t] - pre, x12[t + w] - x12[t]
 
 
-def attribute(u, months, obs, M, after=None):
+WINDOWS = (24, 36)
+
+
+def attribute(u, months, obs, M, after=None, source=None):
     o12 = roll12(obs); m12 = np.array([roll12(m) for m in M]); c12 = np.nanmedian(m12, 0)
+    tt = events(c12) if after is None else events(np.where(months > after, c12, np.nan), q=0.2)
     rows = []
-    tt = events(c12) if after is None else \
-        events(np.where(months > after, c12, np.nan), q=0.2)
     for t in tt:
-        do, ro = event_stats(o12, t)
-        if not (np.isfinite(do) and np.isfinite(ro)): continue
-        dm, rm = np.array([event_stats(m, t) for m in m12]).T
-        hd, hr = do - dm, ro - rm
-        rows.append(dict(unit=u, event_min=months[t], drop_obs=do, drop_nat=np.nanmedian(dm),
-                         human_drop=np.nanmedian(hd), human_drop_lo=np.nanquantile(hd, .05),
-                         human_drop_hi=np.nanquantile(hd, .95),
-                         regained_obs=ro, regained_nat=np.nanmedian(rm), human_regained=np.nanmedian(hr),
-                         human_regained_lo=np.nanquantile(hr, .05), human_regained_hi=np.nanquantile(hr, .95)))
+        for w in WINDOWS:
+            if t - w < 0 or t + w >= len(o12): continue
+            do, ro = event_stats(o12, t, w)
+            if not (np.isfinite(do) and np.isfinite(ro)): continue
+            dm, rm = np.array([event_stats(m, t, w) for m in m12]).T
+            hd, hr = do - dm, ro - rm
+            row = dict(unit=u, event_min=months[t], window=w, drop_obs=do, drop_nat=np.nanmedian(dm),
+                       human_drop=np.nanmedian(hd), human_drop_lo=np.nanquantile(hd, .05),
+                       human_drop_hi=np.nanquantile(hd, .95),
+                       regained_obs=ro, regained_nat=np.nanmedian(rm), human_regained=np.nanmedian(hr),
+                       human_regained_lo=np.nanquantile(hr, .05), human_regained_hi=np.nanquantile(hr, .95))
+            if source is not None:      # bias diagnosis by half of the ensemble
+                for k, name in [(0, "lstm"), (1, "analogue")]:
+                    row[f"human_drop_{name}"] = np.nanmedian(hd[source == k])
+                    row[f"human_regained_{name}"] = np.nanmedian(hr[source == k])
+            rows.append(row)
     return rows
+
+
+def envelope(u, months, obs, M):
+    q = np.nanquantile(M, [0.05, 0.5, 0.95], axis=0)
+    return pd.DataFrame({"unit": u, "ym": months, "obs": obs, "q05": q[0], "q50": q[1], "q95": q[2]})
 
 
 def main():
@@ -102,10 +119,10 @@ def main():
     rows = []
     for f, (a, b) in enumerate(GroupKFold(n_splits=5).split(nat, groups=U.loc[nat, "block"])):
         t0 = time.time()
-        H = Hybrid([nat[i] for i in a], FC, DS, S, U, D, PRE)
+        H = Hybrid(an.buffered([nat[i] for i in a], [nat[i] for i in b], U), FC, DS, S, U, D, PRE)
         for i in b:
             u = nat[i]; months, obs, M = H.members(u)
-            if np.isfinite(obs).sum() >= 150: rows += attribute(u, months, obs, M)
+            if np.isfinite(obs).sum() >= 150: rows += attribute(u, months, obs, M, source=H.source)
         print("placebo fold", f, round(time.time() - t0), "s", flush=True)
     P = pd.DataFrame(rows); P.to_csv(f"{out}/placebo_events.csv", index=False)
     # 2. human-affected places: baseline from every near-natural place
@@ -115,13 +132,16 @@ def main():
     target = [u for u in S[FC[0]] if not U2.loc[u, "natural"] and U2.loc[u, "use"] >= 0.05
               and U2.loc[u, "land"] >= 0.5 and all(u in S[fc] for fc in FC)]
     H = Hybrid(nat, FC, DS, S, U, D, PRE)
-    rows = []
+    rows, env = [], []
     for u in target:
         months, obs, M = H.members(u)
-        if np.isfinite(obs).sum() >= 150: rows += attribute(u, months, obs, M)
+        if np.isfinite(obs).sum() >= 150:
+            rows += attribute(u, months, obs, M, source=H.source); env.append(envelope(u, months, obs, M))
+    pd.concat(env).to_parquet(f"{out}/human_envelopes.parquet")
     A = pd.DataFrame(rows).merge(U2[["lat", "lon", "use", "irrigated_fp"]], left_on="unit", right_index=True)
     A.to_csv(f"{out}/human_events.csv", index=False)
     cover = lambda d, lo, hi: float(((d[lo] <= 0) & (d[hi] >= 0)).mean())
+    P, A = P[P.window == 24], A[A.window == 24]
     print(f"\nplacebo: {len(P)} events at {P.unit.nunique()} near-natural places")
     print(f"  extra drop: median {P.human_drop.median():+.2f} cm, 90% range contains zero {cover(P, 'human_drop_lo', 'human_drop_hi'):.2f}")
     print(f"  regained:   median {P.human_regained.median():+.2f} cm, 90% range contains zero {cover(P, 'human_regained_lo', 'human_regained_hi'):.2f}")
@@ -136,10 +156,10 @@ def temporal(cutoff="2016-12"):
     nat = sorted(set.intersection(*[set(u for u in s if U.loc[u, "natural"]) for s in S.values()]))
     rows = []
     for f, (a, b) in enumerate(GroupKFold(n_splits=5).split(nat, groups=U.loc[nat, "block"])):
-        H = Hybrid([nat[i] for i in a], FC, DSm, Sm, U, D, PRE); H.S = S
+        H = Hybrid(an.buffered([nat[i] for i in a], [nat[i] for i in b], U), FC, DSm, Sm, U, D, PRE); H.S = S
         for i in b:
             u = nat[i]; months, obs, M = H.members(u)
-            rows += attribute(u, months, obs, M, after=cutoff)
+            rows += attribute(u, months, obs, M, after=cutoff, source=H.source)
         print("temporal placebo fold", f, flush=True)
     P = pd.DataFrame(rows); P.to_csv(f"{out}/temporal_placebo_events.csv", index=False)
     U2 = U.copy(); U2["use"] = U2.irrigated_fp + U2.cropland_fp * ((U2.P < 300) | (U2.arid < 0.2))
@@ -148,11 +168,11 @@ def temporal(cutoff="2016-12"):
     H = Hybrid(nat, FC, DSm, Sm, U, D, PRE); H.S = S
     rows = []
     for u in target:
-        months, obs, M = H.members(u); rows += attribute(u, months, obs, M, after=cutoff)
+        months, obs, M = H.members(u); rows += attribute(u, months, obs, M, after=cutoff, source=H.source)
     A = pd.DataFrame(rows).merge(U2[["lat", "lon", "use"]], left_on="unit", right_index=True)
     A.to_csv(f"{out}/temporal_human_events.csv", index=False)
     cover = lambda d, lo, hi: float(((d[lo] <= 0) & (d[hi] >= 0)).mean())
-    for name, d in [("placebo", P), ("human-affected", A)]:
+    for name, d in [("placebo", P[P.window == 24]), ("human-affected", A[A.window == 24])]:
         print(f"{name}: {len(d)} droughts after {cutoff} at {d.unit.nunique()} places | deeper "
               f"{(d.human_drop_hi < 0).mean():.3f} | 90% range contains zero {cover(d, 'human_drop_lo', 'human_drop_hi'):.2f}")
 

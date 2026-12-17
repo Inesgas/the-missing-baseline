@@ -140,6 +140,16 @@ def holdout(train_u, test_u, FC, DS, U, lin, extra=(), k=30):
     return evaluate(T, resp, D.loc[sorted(train_u)], D, k=k)
 
 
+def buffered(train_u, test_u, U, km=500.0):
+    """Training places farther than `km` from every tested place. GRACE spreads a signal over about 300 km,
+    so a training place closer than this shares part of the tested place's record."""
+    tr = np.array(sorted(train_u)); te = np.array(sorted(test_u))
+    if len(te) == 0: return list(tr)
+    d = nm.gc_km(U.loc[tr, "lat"].values[:, None], U.loc[tr, "lon"].values[:, None],
+                 U.loc[te, "lat"].values[None], U.loc[te, "lon"].values[None])
+    return list(tr[d.min(1) > km])
+
+
 def natural_units(DS, U):
     sets = [set(d[0][d[0].natural].unit) for d in DS.values()]
     return sorted(set.intersection(*sets))

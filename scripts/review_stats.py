@@ -55,7 +55,9 @@ def boot_diff(H, P, col, n=4000):
 
 
 def main(src, prefix=""):
-    H = pd.read_csv(f"{src}/{prefix}human_events.csv"); P = pd.read_csv(f"{src}/{prefix}placebo_events.csv")
+    H0 = pd.read_csv(f"{src}/{prefix}human_events.csv"); P0 = pd.read_csv(f"{src}/{prefix}placebo_events.csv")
+    if "window" not in H0: H0["window"] = 24; P0["window"] = 24
+    H, P = H0[H0.window == 24].copy(), P0[P0.window == 24].copy()
     U = pd.read_parquet(f"{nm.D}/units.parquet")
     C = pd.read_parquet(f"{nm.D}/units_climate.parquet")
     for d in (H, P):
@@ -66,7 +68,7 @@ def main(src, prefix=""):
     X, Uf, _ = nm.design("era5")
     ar = Uf.arid
     # UNEP aridity classes (rainfall over Penman-Monteith potential evaporation)
-    cls = lambda s: pd.cut(s, [0, 0.2, 0.5, 0.65, 100], labels=["hyper-arid and arid", "semi-arid", "dry sub-humid", "humid"])
+    cls = lambda s: pd.cut(s, [0, 0.2, 0.65, 100], labels=["hyper-arid and arid", "semi-arid and dry sub-humid", "humid"])
     H["climate"] = cls(ar.reindex(H.unit).values); P["climate"] = cls(ar.reindex(P.unit).values)
     print(f"{len(H)} human-affected droughts in {H.block.nunique()} regions; {len(P)} placebo droughts in {P.block.nunique()} regions\n")
     for col, name in [("deeper", "significantly deeper"), ("less_back", "significantly less regained")]:
@@ -92,6 +94,29 @@ def main(src, prefix=""):
                          share=round(kd / n, 2) if n else np.nan, range90=f"{lo:.2f}–{hi:.2f}" if n else "",
                          less_regained=kr, median_extra_cm=round(h.human_drop.median(), 1) if n else np.nan))
     R = pd.DataFrame(rows); print(R.to_string(index=False))
+    # sensitivity: three-year windows
+    H3, P3 = H0[H0.window == 36], P0[P0.window == 36]
+    if len(H3) and len(P3):
+        print(f"\nthree-year window: deeper human {(H3.human_drop_hi < 0).mean():.3f} ({len(H3)} droughts), "
+              f"placebo {(P3.human_drop_hi < 0).mean():.3f} ({len(P3)}); less regained human "
+              f"{(H3.human_regained_hi < 0).mean():.3f}, placebo {(P3.human_regained_hi < 0).mean():.3f}")
+    # sensitivity: intensity of water use
+    if "use" in H:
+        print("\nby share of the footprint irrigated or in dry cropland:")
+        for th in (0.05, 0.10, 0.20):
+            h = H[H.use >= th]
+            print(f"  >= {th:.0%}: {len(h)} droughts at {h.unit.nunique()} places, deeper {h.deeper.mean():.3f}, "
+                  f"median extra fall over all droughts {h.human_drop.median():+.2f} cm")
+    # effect over all droughts, not only significant ones
+    print(f"\nmedian human contribution to the fall, all human-affected droughts: {H.human_drop.median():+.2f} cm "
+          f"(placebo {P.human_drop.median():+.2f}); significant ones only: {H[H.deeper].human_drop.median():+.2f} cm")
+    # recovery: which half of the ensemble is biased
+    if "human_regained_lstm" in P:
+        print("\nplacebo, median observed minus natural (cm) by half of the ensemble:")
+        print(P.groupby("climate", observed=False)[["human_drop_lstm", "human_drop_analogue",
+              "human_regained_lstm", "human_regained_analogue"]].median().round(2).to_string())
+        print("  all:", P[["human_drop_lstm", "human_drop_analogue", "human_regained_lstm",
+                         "human_regained_analogue"]].median().round(2).to_dict())
     out = os.environ.get("OUT")
     if out: R.to_csv(f"{out}/{prefix}regions.csv", index=False); t.to_csv(f"{out}/{prefix}by_climate.csv")
 

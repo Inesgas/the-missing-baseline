@@ -7,9 +7,9 @@ permissions:
   contents: write
 
 jobs:
-  run:
+  observed:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 345
     steps:
       - uses: actions/checkout@v4
         with:
@@ -18,7 +18,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: |
-          pip install numpy pandas pyarrow scikit-learn scipy
+          pip install numpy pandas pyarrow scikit-learn scipy matplotlib
           pip install torch --index-url https://download.pytorch.org/whl/cpu
       - name: Inputs
         run: |
@@ -26,22 +26,54 @@ jobs:
           for f in unit_grid.npy units.parquet units_climate.parquet units_climate_tc.parquet units_tws.parquet units_pretrain.parquet units_landscape.parquet; do
             git show origin/inputs:$f > data/$f
           done
-      - name: Development, locked test, attribution, unseen years, robustness
-        env:
-          DATA: data
-          OUT: outputs/v3
+      - name: Development and locked test
+        env: {DATA: data, OUT: outputs/v4}
         run: |
-          mkdir -p outputs/v3
-          python scripts/hybrid.py dev pretrained > outputs/v3/hybrid_dev.log 2>&1
-          python scripts/hybrid.py final pretrained > outputs/v3/hybrid_final.log 2>&1
-          python scripts/attribute.py > outputs/v3/attr.log 2>&1
-          python scripts/attribute.py temporal > outputs/v3/temporal.log 2>&1
-          python scripts/review_stats.py outputs/v3 > outputs/v3/review.log 2>&1
-          python scripts/review_stats.py outputs/v3 temporal_ > outputs/v3/review_temporal.log 2>&1
+          mkdir -p outputs/v4
+          python scripts/hybrid.py dev pretrained > outputs/v4/hybrid_dev.log 2>&1
+          python scripts/hybrid.py final pretrained > outputs/v4/hybrid_final.log 2>&1
+      - name: Attribution and placebo
+        env: {DATA: data, OUT: outputs/v4}
+        run: python scripts/attribute.py > outputs/v4/attr.log 2>&1
+      - name: Unseen years
+        env: {DATA: data, OUT: outputs/v4}
+        run: python scripts/attribute.py temporal > outputs/v4/temporal.log 2>&1
+      - name: Robustness statistics and figures
+        env: {DATA: data, OUT: outputs/v4}
+        run: |
+          python scripts/review_stats.py outputs/v4 > outputs/v4/review.log 2>&1
+          python scripts/review_stats.py outputs/v4 temporal_ > outputs/v4/review_temporal.log 2>&1
+          python scripts/figures.py > outputs/v4/figures.log 2>&1
       - name: Save
         if: always()
         run: |
           git config user.name "Inesgas"
           git config user.email "gasmi-ines@hotmail.fr"
-          git add outputs/v3
-          git commit -qm "Results after the units and aridity fixes" && git pull -q --rebase && git push -q || echo "nothing to save"
+          git add outputs/v4
+          git commit -qm "Results on observed data" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done || echo "nothing to save"
+
+  synthetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          pip install numpy pandas pyarrow scikit-learn scipy
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - name: Synthetic world and hybrid check
+        env: {DATA: synth, OUT: outputs/v4/synthetic}
+        run: |
+          mkdir -p synth outputs/v4/synthetic
+          python tests/make_synthetic.py synth
+          python scripts/build_units.py synth
+          python scripts/hybrid.py synthetic pretrained > outputs/v4/synthetic/hybrid_synthetic.log 2>&1
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "Inesgas"
+          git config user.email "gasmi-ines@hotmail.fr"
+          git add outputs/v4/synthetic
+          git commit -qm "Hybrid on the synthetic world" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done || echo "nothing to save"
