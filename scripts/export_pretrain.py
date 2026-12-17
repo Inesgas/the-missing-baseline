@@ -24,7 +24,9 @@ def main():
     ids = era.aggregate_array("system:index").getInfo()
 
     def storage(im, i):
-        sw = sum(im.select(b).multiply(1000 * d) for b, d in LAYERS)          # mm of water in 2.89 m
+        sw = im.select(LAYERS[0][0]).multiply(1000 * LAYERS[0][1])            # mm of water in 2.89 m
+        for b, d in LAYERS[1:]:
+            sw = sw.add(im.select(b).multiply(1000 * d))
         img = sw.rename("soil").addBands(im.select("snow_depth_water_equivalent").multiply(1000).rename("snow"))
         a = pixels(mean_to_grid(img), ["soil", "snow"])
         out = {"unit": np.arange(n), "ym": f"{i[:4]}-{i[4:6]}"}
