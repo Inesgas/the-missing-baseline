@@ -39,4 +39,4 @@ jobs:
           cp /tmp/units_landscape.parquet .
           git add -f units_landscape.parquet
           git commit -qm "Landscape descriptors per mascon"
-          git push -q origin inputs
+          git pull -q --rebase origin inputs && git push -q origin inputs

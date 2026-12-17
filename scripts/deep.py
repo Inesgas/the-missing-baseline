@@ -133,10 +133,15 @@ def evaluate(seqs_by_fc, base_by_fc, test_u, Dtr, D, gr_start, k=30, n=200):
 
 def load():
     FC = nm.forcings()
-    S, U = {}, None
+    Xs, U = {}, None
     for fc in FC:
-        X, U, _ = nm.design(fc, start="1981-01")
-        S[fc] = sequences(X, U)
+        Xs[fc], U, _ = nm.design(fc, start="1981-01")
+    # the climate records cover slightly different months; keep the months every record has, per place
+    common = set.intersection(*[set(zip(X.unit, X.ym)) for X in Xs.values()])
+    S = {}
+    for fc, X in Xs.items():
+        keep = pd.Series([k in common for k in zip(X.unit, X.ym)], index=X.index)
+        S[fc] = sequences(X[keep], U)
     return FC, S, U
 
 
