@@ -43,6 +43,10 @@ chance.
    Indo-Gangetic plain, the Nile, Mexico. The rate barely changes between 5% and 20% irrigated cover.
 5. **The deficit persists.** In August 2024, 21 places were still below their natural range for the
    weather they received, including about 72 km³ in Iran and 65 km³ in northwest India and Pakistan.
+6. **Verifying a groundwater policy from space takes most places one to two decades.** Measured against
+   the same natural range, ending depletion would become detectable after a median of 17.5 years of
+   observation at the 154 places where water use is depleting storage, and within ten years at only 28 of
+   them. Over the five-year windows typical of policy reviews, it would be detectable at two.
 
 ## What is estimated
 
@@ -75,7 +79,9 @@ as the literature search found, this is the first natural reference for stored w
 - accepted only after passing calibration tests on regions locked in advance;
 - used to attribute water loss drought by drought, globally, with a placebo that fixes its false-positive
   rate;
-- published as an open catalogue of every drought, updated monthly.
+- published as an open catalogue of every drought, updated monthly;
+- used to estimate, for every human-affected place, how long a policy must be observed before its effect
+  on storage can be detected.
 
 ## Implications
 
@@ -83,6 +89,9 @@ as the literature search found, this is the first natural reference for stored w
   part the weather explains and the part it does not, place by place, from observations.
 - **Groundwater drawn during drought needs managing as a quantity.** Where water use is detected, it
   causes about two-thirds of the storage a drought removes, more than the weather itself.
+- **Satellite verification of groundwater policy needs planning in decades.** At most places the effect of
+  ending depletion would take one to two decades of observation to confirm; verification commitments
+  should be set by place, before a programme starts.
 - **Adaptation reporting gains an observational input.** The baseline measures water stress "accounting
   for relevant climate hazard intensity", the wording of Belém Adaptation Indicator 9a(a) under the global
   goal on adaptation.
@@ -315,6 +324,53 @@ neither surface water nor human water use (Herbert and Döll, 2025).
 Volumes are the human contribution in cm multiplied by each mascon's land area. Because GRACE spreads
 signal between neighbouring mascons, regional sums are indications, not exact budgets.
 
+## How long before a policy shows from space
+
+**A satellite can confirm that a groundwater policy worked only once its effect rises above the natural
+variability of storage, and at most places that takes far longer than a policy cycle.** The departure of
+observed storage from its natural range for the same weather is the noise any policy effect must exceed.
+It is measured here at the 308 human-affected places that pass the attribution screen, in two ways:
+
+- **Five-year windows, from the data.** At every start month from 2005 to 2019, the effect is the change
+  in the departure's trend between the five years before and the five years after a one-year lag. A
+  trend change counts as detected if it exceeds 95% of the changes found at start dates more than two
+  years away, and the minimum detectable effect is the smallest change detected at 80% of start dates.
+- **Years of observation needed, for any change.** The trend-detection relation for autocorrelated noise
+  (Weatherhead et al., 1998), fitted to each place's monthly departure. At five years it ranks places as
+  the data do (rank correlation 0.76) and agrees in size (median ratio 1.11).
+
+![Years of observation needed before ending depletion becomes detectable](outputs/results/figures/detectability.png)
+
+| | Median | Middle half |
+|---|---|---|
+| Smallest trend change detectable in five-year windows | 2.9 cm per year | 1.8–5.2 |
+| Years needed to detect a change of 1 cm per year | 9.8 | 7.6–13.3 |
+| Years needed to detect the end of depletion, at the 154 depleting places | 17.5 | 11.6–30.7 |
+
+| Country (depleting places, where five or more) | Median years to detect the end of depletion | Fastest place |
+|---|---|---|
+| Iran (9) | 8.7 | 6.2 |
+| Kazakhstan (9) | 10.7 | 6.6 |
+| Mexico (5) | 13.4 | 10.5 |
+| India (8) | 13.8 | 4.7 |
+| China (17) | 15.4 | 6.9 |
+| Russia (12) | 22.9 | 14.7 |
+| United States (23) | 25.0 | 5.4 |
+| Argentina (6) | 26.3 | 18.5 |
+| Pakistan (5) | 32.9 | 10.6 |
+| Brazil (6) | 37.7 | 15.9 |
+
+Where depletion is fast and the natural range is narrow, as in Iran, northwest India and parts of
+northern China, a policy's effect could be confirmed within a decade. Where depletion is slow against a
+variable climate, as across much of the United States, Argentina and Brazil, it could not be confirmed within the 24 years the
+satellite record now spans. The end of depletion is the largest effect a policy can have short of
+recharge; smaller effects take longer, and halving the effect lengthens the time needed by about 60%.
+
+For monitoring, reporting and verification of groundwater programmes, this sets a condition that comes
+before any claim: the time needed to see the expected effect, at that place, should be computed when the
+programme is designed. Per-place values are in
+[`detectability.csv`](outputs/results/detectability.csv).
+
 ## Drought, groundwater and adaptation governance
 
 **Drought plans should treat groundwater drawn during drought as a managed quantity, not as a reserve
@@ -399,6 +455,12 @@ natural model run is a preregistered study of when vegetation losses occur on gr
 cropland (Shahbazi, 2026), which takes its natural reference from a land-surface model rather than
 learning it from observations.
 
+**Policy effects seen from GRACE** have been estimated with trend breaks, interrupted time series and
+difference-in-differences, most recently for Saudi Arabia's 2016–2018 agricultural reforms (Frontiers in
+Environmental Science, 2026), and the time of emergence of climate signals in water storage has been
+studied globally. No estimate was found of how long a policy must be observed before its effect, measured
+against a natural reference, becomes detectable.
+
 **Methods borrowed and credited:** the regional LSTM for places without observations (Kratzert et al.,
 2019); transfer of responses between similar catchments (Oudin et al., 2008); pre-training on land-model
 output before fitting to observations; and calibration tests on drought-relevant properties (Rateb et al.,
@@ -466,6 +528,9 @@ modified Copernicus Climate Change Service information.
   recommendations for large-scale drought early warning systems. *Water Resources Research*.
 - Humphrey, V. and Gudmundsson, L. (2019). GRACE-REC: a reconstruction of climate-driven water storage
   changes over the last century. *Earth System Science Data* 11, 1153–1170.
+- Hybrid hydroinformatic assessment of groundwater-storage depletion in Saudi Arabia (2002–2024):
+  integrating GRACE/GRACE-FO gravimetry, land-surface modeling, and dependence-aware machine learning
+  (2026). *Frontiers in Environmental Science*. doi:10.3389/fenvs.2026.1975725.
 - IISD (2026). Earth Negotiations Bulletin: summary of the seventeenth session of the UNCCD Conference of
   the Parties (COP17), Ulaanbaatar.
 - Kratzert, F. et al. (2019). Toward improved predictions in ungauged basins: exploiting the power of
@@ -524,6 +589,8 @@ modified Copernicus Climate Change Service information.
 - Xu, Z. et al. (2026). *National Science Review*, nwag624. doi:10.1093/nsr/nwag624.
 - Yamazaki, D. et al. (2017). A high-accuracy map of global terrain elevations. *Geophysical Research
   Letters* 44, 5844–5853.
+- Weatherhead, E. C. et al. (1998). Factors affecting the detection of trends: statistical considerations
+  and applications to environmental data. *Journal of Geophysical Research* 103(D14), 17149–17161.
 - Yin, J. et al. (2023). GTWS-MLrec: global terrestrial water storage reconstruction by machine learning.
   *Earth System Science Data*.
 - Zanaga, D. et al. (2022). ESA WorldCover 10 m 2021 v200.
