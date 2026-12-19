@@ -25,7 +25,7 @@ import os
 import numpy as np, pandas as pd
 
 D_ = os.environ.get("DATA", "data")
-RES = "outputs/results"
+RES = os.environ.get("OUT", "outputs/results")
 DELTAS = np.round(np.arange(0, 15.01, 0.1), 2)
 
 

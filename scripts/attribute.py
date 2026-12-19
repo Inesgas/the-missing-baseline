@@ -21,6 +21,9 @@ sys.path.insert(0, os.path.dirname(__file__))
 import null_model as nm, analogue as an, deep, hybrid
 
 RNG = np.random.default_rng(11)
+# SAVE_MEMBERS=1 keeps, for every two-year drought window, the human contribution under each of the 200
+# natural histories, so that totals over many droughts get their uncertainty from the histories themselves
+MEMBERS = [] if os.environ.get("SAVE_MEMBERS") == "1" else None
 
 
 def mask_after(FC, DS, S, cutoff):
@@ -93,6 +96,8 @@ def attribute(u, months, obs, M, after=None, source=None):
             if not (np.isfinite(do) and np.isfinite(ro)): continue
             dm, rm = np.array([event_stats(m, t, w) for m in m12]).T
             hd, hr = do - dm, ro - rm
+            if MEMBERS is not None and w == 24:
+                MEMBERS.append((u, months[t], hd.astype("float32")))
             row = dict(unit=u, event_min=months[t], window=w, drop_obs=do, drop_nat=np.nanmedian(dm),
                        human_drop=np.nanmedian(hd), human_drop_lo=np.nanquantile(hd, .05),
                        human_drop_hi=np.nanquantile(hd, .95),
@@ -104,6 +109,12 @@ def attribute(u, months, obs, M, after=None, source=None):
                     row[f"human_regained_{name}"] = np.nanmedian(hr[source == k])
             rows.append(row)
     return rows
+
+
+def save_members(path):
+    if MEMBERS:
+        np.savez_compressed(path, unit=np.array([m[0] for m in MEMBERS]), event_min=np.array([m[1] for m in MEMBERS]),
+                            human_drop=np.stack([m[2] for m in MEMBERS]))
 
 
 def envelope(u, months, obs, M):
@@ -143,12 +154,40 @@ def main():
     pd.concat(env).to_parquet(f"{out}/human_envelopes.parquet")
     A = pd.DataFrame(rows).merge(U2[["lat", "lon", "use", "irrigated_fp"]], left_on="unit", right_index=True)
     A.to_csv(f"{out}/human_events.csv", index=False)
+    save_members(f"{out}/human_members.npz")
     cover = lambda d, lo, hi: float(((d[lo] <= 0) & (d[hi] >= 0)).mean())
     P, A = P[P.window == 24], A[A.window == 24]
     print(f"\nplacebo: {len(P)} events at {P.unit.nunique()} near-natural places")
     print(f"  extra drop: median {P.human_drop.median():+.2f} cm, 90% range contains zero {cover(P, 'human_drop_lo', 'human_drop_hi'):.2f}")
     print(f"  regained:   median {P.human_regained.median():+.2f} cm, 90% range contains zero {cover(P, 'human_regained_lo', 'human_regained_hi'):.2f}")
     print(f"\nhuman-affected: {len(A)} events at {A.unit.nunique()} places")
+
+
+def buffered(km=500.0, folds=10):
+    """Human-affected places scored as the placebo is: by baselines trained without any near-natural place
+    within `km` of the places scored. Places are split into folds by 10° region; each fold's baseline
+    leaves out every near-natural place within `km` of any place in the fold."""
+    out = os.environ.get("OUT", "outputs/attribution"); os.makedirs(out, exist_ok=True)
+    FC, DS, S, U, D, PRE = hybrid.load(pre=True)
+    nat = sorted(set.intersection(*[set(u for u in s if U.loc[u, "natural"]) for s in S.values()]))
+    U2 = U.copy(); U2["use"] = U2.irrigated_fp + U2.cropland_fp * ((U2.P < 300) | (U2.arid < 0.2))
+    target = [u for u in S[FC[0]] if not U2.loc[u, "natural"] and U2.loc[u, "use"] >= 0.05
+              and U2.loc[u, "land"] >= 0.5 and nm.target_screen(U2).loc[u]
+              and all(u in S[fc] for fc in FC)]
+    rows = []
+    for f, (_, b) in enumerate(GroupKFold(n_splits=folds).split(target, groups=U.loc[target, "block"])):
+        te = [target[i] for i in b]; tr = an.buffered(nat, te, U, km)
+        H = Hybrid(tr, FC, DS, S, U, D, PRE)
+        for u in te:
+            months, obs, M = H.members(u)
+            if np.isfinite(obs).sum() >= 150: rows += attribute(u, months, obs, M, source=H.source)
+        print(f"fold {f}: {len(te)} places scored, {len(tr)} of {len(nat)} near-natural places in training", flush=True)
+    A = pd.DataFrame(rows).merge(U2[["lat", "lon", "use", "irrigated_fp"]], left_on="unit", right_index=True)
+    A.to_csv(f"{out}/buffered_human_events.csv", index=False)
+    save_members(f"{out}/buffered_human_members.npz")
+    a = A[A.window == 24]
+    print(f"human-affected, {km:.0f} km exclusion: {len(a)} droughts at {a.unit.nunique()} places | deeper "
+          f"{(a.human_drop_hi < 0).mean():.3f}")
 
 
 def temporal(cutoff="2016-12"):
@@ -204,4 +243,4 @@ def monitor():
 
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else ""
-    temporal() if mode == "temporal" else monitor() if mode == "monitor" else main()
+    {"temporal": temporal, "monitor": monitor, "buffered": buffered}.get(mode, main)()

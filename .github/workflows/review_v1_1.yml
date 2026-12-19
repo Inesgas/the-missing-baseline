@@ -1,0 +1,154 @@
+name: Version 1.1, baseline, attribution and checks
+
+# Version 1.1 inputs (NASA PO.DAAC GRACE/GRACE-FO, TerraClimate from its producer), kept on the inputs_v2
+# branch. Each job saves its outputs to a branch of its own, results-v1.1-<job>.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  locked:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env: {DATA: data, OUT: outputs/v1.1/locked, O: outputs/v1.1/locked}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          pip install numpy pandas pyarrow scikit-learn scipy matplotlib
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - name: Inputs, version 1.1
+        run: |
+          mkdir -p data $O
+          for f in unit_grid.npy units.parquet units_climate.parquet units_climate_tc.parquet units_tws.parquet units_pretrain.parquet units_landscape.parquet; do
+            git show origin/inputs_v2:$f > data/$f
+          done
+      - name: Development and locked test
+        run: |
+          python scripts/hybrid.py dev pretrained > $O/hybrid_dev.log 2>&1
+          python scripts/hybrid.py final pretrained > $O/hybrid_final.log 2>&1
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "Inesgas"
+          git config user.email "gasmi-ines@hotmail.fr"
+          git checkout -q --orphan results
+          git reset -q
+          git add -f outputs/v1.1/locked
+          git commit -qm "Version 1.1: development and locked test"
+          git push -qf origin HEAD:refs/heads/results-v1.1-locked
+
+  repeat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env: {DATA: data, OUT: outputs/v1.1/repeat, O: outputs/v1.1/repeat}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          pip install numpy pandas pyarrow scikit-learn scipy matplotlib
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - name: Inputs, version 1.1
+        run: |
+          mkdir -p data $O
+          for f in unit_grid.npy units.parquet units_climate.parquet units_climate_tc.parquet units_tws.parquet units_pretrain.parquet units_landscape.parquet; do
+            git show origin/inputs_v2:$f > data/$f
+          done
+      - name: Attribution and placebo, with the 200 natural histories of every drought kept
+        run: |
+          SAVE_MEMBERS=1 python scripts/attribute.py > $O/attr.log 2>&1
+          python scripts/review_stats.py $O > $O/review.log 2>&1
+          python scripts/volume_range.py $O > $O/volume_range.log 2>&1
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "Inesgas"
+          git config user.email "gasmi-ines@hotmail.fr"
+          git checkout -q --orphan results
+          git reset -q
+          git add -f outputs/v1.1/repeat
+          git commit -qm "Version 1.1: attribution and placebo, with the 200 natural histories of every drought kept"
+          git push -qf origin HEAD:refs/heads/results-v1.1-repeat
+
+  buffered:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env: {DATA: data, OUT: outputs/v1.1/buffered, O: outputs/v1.1/buffered}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          pip install numpy pandas pyarrow scikit-learn scipy matplotlib
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - name: Inputs, version 1.1
+        run: |
+          mkdir -p data $O
+          for f in unit_grid.npy units.parquet units_climate.parquet units_climate_tc.parquet units_tws.parquet units_pretrain.parquet units_landscape.parquet; do
+            git show origin/inputs_v2:$f > data/$f
+          done
+      - name: Human-affected places scored without near-natural places within 500 km
+        run: |
+          SAVE_MEMBERS=1 python scripts/attribute.py buffered > $O/buffered.log 2>&1
+          git show origin/main:outputs/results_v1.1/placebo_events.csv > $O/buffered_placebo_events.csv
+          python scripts/review_stats.py $O buffered_ > $O/review_buffered.log 2>&1
+          python scripts/volume_range.py $O buffered_ > $O/volume_range_buffered.log 2>&1
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "Inesgas"
+          git config user.email "gasmi-ines@hotmail.fr"
+          git checkout -q --orphan results
+          git reset -q
+          git add -f outputs/v1.1/buffered
+          git commit -qm "Version 1.1: human-affected places scored without near-natural places within 500 km"
+          git push -qf origin HEAD:refs/heads/results-v1.1-buffered
+
+  unseen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env: {DATA: data, OUT: outputs/v1.1/unseen, O: outputs/v1.1/unseen}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          pip install numpy pandas pyarrow scikit-learn scipy matplotlib
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - name: Inputs, version 1.1
+        run: |
+          mkdir -p data $O
+          for f in unit_grid.npy units.parquet units_climate.parquet units_climate_tc.parquet units_tws.parquet units_pretrain.parquet units_landscape.parquet; do
+            git show origin/inputs_v2:$f > data/$f
+          done
+      - name: "Unseen years: baselines that learn GRACE only to December 2016"
+        run: |
+          python scripts/attribute.py temporal > $O/temporal.log 2>&1
+          python scripts/review_stats.py $O temporal_ > $O/review_temporal.log 2>&1
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "Inesgas"
+          git config user.email "gasmi-ines@hotmail.fr"
+          git checkout -q --orphan results
+          git reset -q
+          git add -f outputs/v1.1/unseen
+          git commit -qm "Version 1.1: unseen years, baselines that learn GRACE only to December 2016"
+          git push -qf origin HEAD:refs/heads/results-v1.1-unseen
