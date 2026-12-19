@@ -18,6 +18,10 @@ def equal_earth(lon, lat):
     return x, y
 
 
+# names set by ISO 3166 numeric code; code 376 is part of Palestine
+BY_CODE = {"376": "Palestine", "275": "Palestine"}
+
+
 def decode(topo, name):
     from shapely.geometry import Polygon
     from shapely.ops import unary_union
@@ -45,7 +49,8 @@ def decode(topo, name):
             if len(rings[0]) >= 4:
                 shapes.append(Polygon(rings[0], [r for r in rings[1:] if len(r) >= 4]).buffer(0))
         if shapes:
-            feats.append(((g.get("properties") or {}).get("name", ""), unary_union(shapes)))
+            name = BY_CODE.get(str(g.get("id")), (g.get("properties") or {}).get("name", ""))
+            feats.append((name, unary_union(shapes)))
     return feats
 
 
@@ -79,7 +84,7 @@ def main(src):
     open(f"{here}/basemap_land.txt", "w").write(svg_path(land))
 
     countries = decode(json.load(open(f"{src}/countries-50m.json")), "countries")
-    rename = {"Israel": "Palestine", "W. Sahara": "Western Sahara", "Dem. Rep. Congo": "DR Congo",
+    rename = {"W. Sahara": "Western Sahara", "Dem. Rep. Congo": "DR Congo",
               "Central African Rep.": "Central African Republic", "Bosnia and Herz.": "Bosnia and Herzegovina",
               "S. Sudan": "South Sudan", "Dominican Rep.": "Dominican Republic", "Eq. Guinea": "Equatorial Guinea",
               "Solomon Is.": "Solomon Islands", "Falkland Is.": "Falkland Islands", "Fr. S. Antarctic Lands": "",
