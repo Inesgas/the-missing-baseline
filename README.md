@@ -599,7 +599,8 @@ Version 1.1 replaces two of these inputs and adds well records for the independe
 | Global Groundwater Monitoring Network dataset v1.0 (IGRAC, 2026), records of the Jordan Ministry of Water and Irrigation, CC BY 4.0 | doi:10.58154/6Z0Y-DA34 | Well records in Jordan |
 
 Mascon-level inputs derived from these are kept with the project, so every result can be recomputed
-without Earth Engine. GRACE data are provided by NASA JPL through the MEaSUREs program. ERA5-Land contains
+without Earth Engine. Those of version 1.1 are kept separately, with the comparisons against the Earth Engine
+copies. GRACE data are provided by NASA JPL through the MEaSUREs program. ERA5-Land contains
 modified Copernicus Climate Change Service information.
 
 ## References
