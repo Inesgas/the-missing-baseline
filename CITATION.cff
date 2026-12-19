@@ -4,9 +4,10 @@ title: "The Missing Baseline: a tested natural reference for attributing drought
 authors:
   - family-names: Gasmi
     given-names: Ines
+    orcid: "https://orcid.org/0000-0003-4095-4071"
 license: MIT
 doi: 10.5281/zenodo.25345027
-version: 1.0.0
+version: 1.1.0
 repository-code: "https://github.com/Inesgas/the-missing-baseline"
 url: "https://inesgas.github.io/the-missing-baseline/"
-date-released: 2026-12-17
+date-released: 2026-12-19

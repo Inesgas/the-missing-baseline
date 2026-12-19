@@ -47,6 +47,14 @@ chance.
    the same natural range, ending depletion would become detectable after a median of 17.5 years of
    observation at the 154 places where water use is depleting storage, and within ten years at only 28 of
    them. Over the five-year windows typical of policy reviews, it would be detectable at two.
+7. **The result holds on new data, and independent wells follow it.** Rebuilt on NASA's current GRACE
+   release and on TerraClimate read from its producer, with records to December 2025, the baseline again
+   passes five of seven calibration tests on the locked regions. Of 548 droughts at human-affected places,
+   10.6% fell significantly deeper, against 2.3% in the placebo (+8.2 points, 90% range +4.1 to +12.5).
+   Across 100 places with open well records (62,099 wells), water tables follow the human-caused storage
+   trend (Spearman 0.25, 90% range 0.10 to 0.42). In north-east Jordan, 34 wells of the Ministry of Water
+   and Irrigation fall by a median 0.41 m a year where the baseline attributes 0.54 cm a year of storage
+   loss to water use.
 
 ## What is estimated
 
@@ -371,6 +379,78 @@ before any claim: the time needed to see the expected effect, at that place, sho
 programme is designed. Per-place values are in
 [`detectability.csv`](outputs/results/detectability.csv).
 
+## Version 1.1: the result on new data to December 2025
+
+**The method was not changed. The inputs were: GRACE/GRACE-FO from NASA's archive instead of the Earth
+Engine copy, and TerraClimate rebuilt from its producer for 1981–2025.** The Earth Engine copies end in
+October 2024 (GRACE) and December 2024 (TerraClimate). NASA's release GRCTellus.JPL.200204_202610 differs
+from the Earth Engine copy by 0.26 cm on average, with the largest differences over glaciers and in recent
+months. TerraClimate from the producer is 11–19% wetter and has 6–8% lower potential evaporation than the
+Earth Engine copy in every year, so the whole record was rebuilt from one version rather than joined.
+Fifteen places without TerraClimate pixels and one ice-sheet place were removed.
+
+| Property, locked regions (53 places) | v1.0 | v1.1 |
+|---|---|---|
+| Amplitude | 0.77 | 0.75 |
+| Deepest one-year anomaly | 0.81 | **0.87** |
+| Highest one-year anomaly | 0.89 | **0.81** |
+| Low-frequency share | 0.89 | 0.85 |
+| Persistence | 0.89 | 0.87 |
+| Share regained after two years | 1.00 | 0.90 |
+| Trend | 0.89 | 0.87 |
+| All seven at once | 0.55 | 0.55 |
+
+Both versions pass five of seven properties. Drought depth, which v1.0 missed, now passes; the new miss
+is on wet extremes, where observed peaks fall below the natural range at 13% of places. That widens the
+range on the wet side and does not make droughts easier to flag. Development places: 148 (v1.0: 145).
+
+| Attribution, two-year windows | v1.0 (to 2024) | v1.1 (to 2025) |
+|---|---|---|
+| Human-affected droughts | 492 | 548 |
+| Significantly deeper | 9.8% | 10.6% |
+| Placebo, significantly deeper | 3.1% | 2.3% |
+| Difference, 90% range (10° regions resampled) | +6.7 (+2.9 to +10.5) | +8.2 (+4.1 to +12.5) |
+| Significantly less regained | 2.6% | 4.0% |
+| Median human contribution, all droughts | −1.47 cm | −1.24 cm |
+| Median human contribution, deepened droughts | −7.0 cm | −6.7 cm |
+| Three-year windows, deeper: human against placebo | 5.4% against 4.6% | 9.0% against 3.8% |
+
+The longer record adds 56 droughts. The detection rate rises slightly, the placebo rate falls, and the
+three-year windows now separate human-affected from near-natural droughts clearly, which v1.0 could not.
+Results: `outputs/results_v1.1/`. The figures and the monthly catalogue above remain those of v1.0.
+
+## Independent check against wells
+
+**If the baseline splits storage correctly, wells should follow its human-caused remainder.** This was
+tested against open well records under a plan written before any water level was opened
+(`docs/well_check_plan.md`): 2003–2024, wells with at least eight annual values, places with at least
+20 such wells, each well's Theil–Sen trend, and the median trend per place.
+
+| Test | Result | Verdict |
+|---|---|---|
+| W1: well trends follow the human-caused storage trend (100 places, 62,099 wells) | Spearman 0.25 (90% range 0.10 to 0.42) | Supported |
+| W2: they follow it more closely than raw storage | Raw storage 0.40; difference −0.15 (−0.21 to −0.08) | Not supported |
+| W3: droughts deepened by water use show larger well declines | −0.41 m against −0.30 m (17 against 137 droughts); p = 0.33 | Not supported |
+
+W1 holds in every registered variant: places with 10 or more wells (0.27), Pearson (0.39) and 2005–2020
+(0.41). W2 was a test a correct attribution could fail: wells respond to weather as well as to pumping,
+and their trends correlate 0.51 with the natural part of the storage trend. Holding the natural part
+fixed, the human-caused part still relates to the wells (partial Spearman 0.20, 90% range 0.02 to 0.38);
+this was computed after the registered tests and is reported as exploratory. One coding error, in the
+sign of wells recorded as levels above sea level, was found after the first run and corrected; that run
+gave the same verdicts (W1: 0.27) and is kept in `outputs/well_check/results_first_run.json`.
+
+**Jordan, reported separately.** At place 997, which covers north-east Jordan and extends into southern
+Syria, 34 wells of Jordan's Ministry of Water and Irrigation have at least eight annual values. The water
+table fell by a median 0.41 m a year (90% range 0.20 to 0.87, resampling wells), about 7 m from 2003 to
+2024. The baseline puts the human-caused storage trend at −0.54 cm a year and the raw trend at −1.02 cm a
+year: the place it marks as drawn down by water use is one where independent wells show a steady fall.
+
+![Annual well index, place 997, Jordan](outputs/well_check/jordan_997_well_index.png)
+
+Results: `outputs/well_check/`. Well records: GROW (Bäthge et al., 2026) and the Global Groundwater
+Monitoring Network dataset (IGRAC, 2026), both under CC BY 4.0.
+
 ## Drought, groundwater and adaptation governance
 
 **Drought plans should treat groundwater drawn during drought as a managed quantity, not as a reserve
@@ -481,6 +561,9 @@ Science; those two databases were not searched directly.
 - **No claim is made about recovery.** The baseline under-predicts natural recovery.
 - **"Water use" includes all water management:** pumping, diversions and reservoir operation.
 - **The irrigation map is static,** around 2010, so irrigation that started later is missed.
+- **Wells confirm the direction, not the precision.** Well trends follow the human-caused storage trend
+  across places, but not more closely than raw storage, and deepened droughts are not clearly visible in
+  well records.
 - **Resolution is coarse.** GRACE resolves about 300 km. Results describe regions, not wells or
   districts, are not a basis for licensing individual abstractions, and adding volumes over neighbouring
   mascons can count part of a signal twice.
@@ -501,6 +584,15 @@ All inputs were read through Google Earth Engine in December 2026.
 | MERIT DEM (Yamazaki et al., 2017) | `MERIT/DEM/v1_0_3` | Relief and slope, tested as analogue descriptors |
 | OpenLandMap sand and clay (Hengl, 2018) | `OpenLandMap/SOL/...v02` | Soil texture, tested as analogue descriptors |
 
+Version 1.1 replaces two of these inputs and adds well records for the independent check:
+
+| Dataset | Source | Use |
+|---|---|---|
+| GRACE/GRACE-FO JPL mascons RL06.3Mv04, CRI filtered, release GRCTellus.JPL.200204_202610 | NASA PO.DAAC (`TELLUS_GRAC-GRFO_MASCON_CRI_GRID_RL06.3_V4`) | Storage anomalies to October 2026 |
+| TerraClimate, 1981–2025 (Abatzoglou et al., 2018) | Producer's server (Northwest Knowledge Network) | Second climate record, rebuilt from one version |
+| GROW v1.0 (Bäthge et al., 2026), CC BY 4.0 | Zenodo, doi:10.5281/zenodo.15149480 | Well records outside Jordan |
+| Global Groundwater Monitoring Network dataset v1.0 (IGRAC, 2026), records of the Jordan Ministry of Water and Irrigation, CC BY 4.0 | doi:10.58154/6Z0Y-DA34 | Well records in Jordan |
+
 Mascon-level inputs derived from these are kept with the project, so every result can be recomputed
 without Earth Engine. GRACE data are provided by NASA JPL through the MEaSUREs program. ERA5-Land contains
 modified Copernicus Climate Change Service information.
@@ -515,6 +607,8 @@ modified Copernicus Climate Change Service information.
   egusphere-2026-4113.
 - Arshad, A. et al. (2024). Downscaled-GRACE data reveal anthropogenic and climate-induced water storage
   decline across the Indus Basin. *Water Resources Research*.
+- Bäthge, A., Ruz Vargas, C., Lischeid, G. et al. (2026). A global-scale time series dataset for groundwater
+  studies within the Earth system. *Scientific Data* 13, 401. doi:10.1038/s41597-026-06966-1.
 - CIESIN (2018). Gridded Population of the World, Version 4.11. NASA SEDAC.
 - Gentner, L. et al. (2026). DeepRec: global terrestrial water storage reconstruction since 1941 using a
   spatiotemporal-aware deep learning model. *Journal of Geophysical Research: Machine Learning and
@@ -531,6 +625,8 @@ modified Copernicus Climate Change Service information.
 - Hybrid hydroinformatic assessment of groundwater-storage depletion in Saudi Arabia (2002–2024):
   integrating GRACE/GRACE-FO gravimetry, land-surface modeling, and dependence-aware machine learning
   (2026). *Frontiers in Environmental Science*. doi:10.3389/fenvs.2026.1975725.
+- IGRAC (2026). Global Groundwater Monitoring Network (GGMN) dataset, version 1.0. International Groundwater
+  Resources Assessment Centre. doi:10.58154/6z0y-da34.
 - IISD (2026). Earth Negotiations Bulletin: summary of the seventeenth session of the UNCCD Conference of
   the Parties (COP17), Ulaanbaatar.
 - Kratzert, F. et al. (2019). Toward improved predictions in ungauged basins: exploiting the power of
@@ -574,12 +670,14 @@ modified Copernicus Climate Change Service information.
 - UNFCCC. Decision 2/CMA.5, Global goal on adaptation; Belém Adaptation Indicators (CMA 7, 2025).
 - Van Loon, A. F. and Van Lanen, H. A. J. (2013). Making the distinction between water scarcity and
   drought using an observation-modeling framework. *Water Resources Research*.
-- Van Loon, A. F. et al. (2019). Using paired catchments to quantify the human influence on hydrological
-  droughts. *Hydrology and Earth System Sciences*.
 - Van Loon, A. F. et al. (2022). Streamflow droughts aggravated by human activities despite management.
   *Environmental Research Letters*.
+- Van Loon, A. F. et al. (2019). Using paired catchments to quantify the human influence on hydrological
+  droughts. *Hydrology and Earth System Sciences*.
 - Wada, Y. et al. (2013). Human water consumption intensifies hydrological drought worldwide.
   *Environmental Research Letters* 8, 034036.
+- Weatherhead, E. C. et al. (1998). Factors affecting the detection of trends: statistical considerations
+  and applications to environmental data. *Journal of Geophysical Research* 103(D14), 17149–17161.
 - Wiese, D. N. et al. (2023). JPL GRACE and GRACE-FO Mascon Ocean, Ice, and Hydrology Equivalent Water
   Height RL06.3Mv04. PO.DAAC.
 - WMO and GWP. Integrated Drought Management Programme (IDMP): the three pillars of integrated drought
@@ -589,8 +687,6 @@ modified Copernicus Climate Change Service information.
 - Xu, Z. et al. (2026). *National Science Review*, nwag624. doi:10.1093/nsr/nwag624.
 - Yamazaki, D. et al. (2017). A high-accuracy map of global terrain elevations. *Geophysical Research
   Letters* 44, 5844–5853.
-- Weatherhead, E. C. et al. (1998). Factors affecting the detection of trends: statistical considerations
-  and applications to environmental data. *Journal of Geophysical Research* 103(D14), 17149–17161.
 - Yin, J. et al. (2023). GTWS-MLrec: global terrestrial water storage reconstruction by machine learning.
   *Earth System Science Data*.
 - Zanaga, D. et al. (2022). ESA WorldCover 10 m 2021 v200.
@@ -598,7 +694,9 @@ modified Copernicus Climate Change Service information.
 ## Citation
 
 Gasmi, I. (2026). *The Missing Baseline: a tested natural reference for attributing drought water losses
-with satellite gravity* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25345027
+with satellite gravity* (v1.1.0). Zenodo. https://doi.org/10.5281/zenodo.25345027
+
+The DOI above always resolves to the latest version. ORCID: [0000-0003-4095-4071](https://orcid.org/0000-0003-4095-4071)
 
 Text and figures: CC BY 4.0. Code: MIT.
 

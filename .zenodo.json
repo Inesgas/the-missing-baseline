@@ -1,9 +1,43 @@
 {
   "title": "The Missing Baseline: a tested natural reference for attributing drought water losses with satellite gravity",
   "upload_type": "software",
-  "description": "<p>A natural baseline for GRACE/GRACE-FO terrestrial water storage, learned only on near-natural land and tested on regions locked before the methods were built. It separates the storage a drought would have removed under the same weather from the extra storage removed by people through pumping, diversions and reservoir operation.</p><p>Across 492 droughts at 277 human-affected places, water use made 9.8% significantly deeper, against 3.1% at near-natural places in a placebo test (difference +6.7 points, 90% range +2.9 to +10.5, resampling whole 10° regions). The result holds on years the models never saw. The release includes the code, results, a global catalogue of 48 droughts deepened by water use (about 366 km³) and a monthly-updated dashboard.</p><p>Content is licensed CC BY 4.0; code is licensed MIT.</p>",
-  "creators": [{"name": "Gasmi, Ines"}],
+  "description": "<p>A natural baseline for GRACE/GRACE-FO terrestrial water storage, learned only on near-natural land and tested on regions locked before the methods were built. It separates the storage a drought would have removed under the same weather from the extra storage removed by people through pumping, diversions and reservoir operation.</p><p>Version 1.1 reruns the unchanged method on NASA's current GRACE release and on TerraClimate rebuilt from its producer, with records to December 2025. It again passes five of seven calibration tests on the locked regions. Of 548 droughts at human-affected places, 10.6% fell significantly deeper than any natural outcome for the same weather, against 2.3% at near-natural places in a placebo test (difference +8.2 points, 90% range +4.1 to +12.5, resampling whole 10° regions).</p><p>An independent check against open well records, run under a plan written before any water level was opened, finds that well trends at 100 places (62,099 wells) follow the human-caused storage trend (Spearman 0.25, 90% range 0.10 to 0.42). In north-east Jordan, 34 wells of the Ministry of Water and Irrigation fall by a median 0.41 m a year where the baseline attributes storage loss to water use.</p><p>The release includes the code, results, a global catalogue of droughts deepened by water use and a monthly-updated dashboard. Content is licensed CC BY 4.0; code is licensed MIT.</p>",
+  "creators": [
+    {
+      "name": "Gasmi, Ines",
+      "orcid": "0000-0003-4095-4071"
+    }
+  ],
   "license": "cc-by-4.0",
-  "keywords": ["GRACE", "GRACE-FO", "terrestrial water storage", "drought", "groundwater", "attribution", "water use", "climate adaptation", "drought management"],
-  "related_identifiers": [{"identifier": "https://inesgas.github.io/the-missing-baseline/", "relation": "isSupplementedBy", "resource_type": "other"}]
+  "keywords": [
+    "GRACE",
+    "GRACE-FO",
+    "terrestrial water storage",
+    "drought",
+    "groundwater",
+    "attribution",
+    "water use",
+    "climate adaptation",
+    "drought management"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://inesgas.github.io/the-missing-baseline/",
+      "relation": "isSupplementedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "10.1038/s41597-026-06966-1",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.58154/6z0y-da34",
+      "relation": "references",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    }
+  ],
+  "version": "v1.1.0"
 }
