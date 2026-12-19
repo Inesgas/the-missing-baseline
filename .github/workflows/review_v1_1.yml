@@ -5,12 +5,17 @@ name: Version 1.1, baseline, attribution and checks
 
 on:
   workflow_dispatch:
+    inputs:
+      jobs:
+        description: "Jobs to run, separated by spaces, or all"
+        default: all
 
 permissions:
   contents: write
 
 jobs:
   locked:
+    if: inputs.jobs == 'all' || contains(inputs.jobs, 'locked')
     runs-on: ubuntu-latest
     timeout-minutes: 345
     env: {DATA: data, OUT: outputs/v1.1/locked, O: outputs/v1.1/locked}
@@ -46,6 +51,7 @@ jobs:
           git push -qf origin HEAD:refs/heads/results-v1.1-locked
 
   repeat:
+    if: inputs.jobs == 'all' || contains(inputs.jobs, 'repeat')
     runs-on: ubuntu-latest
     timeout-minutes: 345
     env: {DATA: data, OUT: outputs/v1.1/repeat, O: outputs/v1.1/repeat}
@@ -82,6 +88,7 @@ jobs:
           git push -qf origin HEAD:refs/heads/results-v1.1-repeat
 
   buffered:
+    if: inputs.jobs == 'all' || contains(inputs.jobs, 'buffered')
     runs-on: ubuntu-latest
     timeout-minutes: 345
     env: {DATA: data, OUT: outputs/v1.1/buffered, O: outputs/v1.1/buffered}
@@ -119,6 +126,7 @@ jobs:
           git push -qf origin HEAD:refs/heads/results-v1.1-buffered
 
   unseen:
+    if: inputs.jobs == 'all' || contains(inputs.jobs, 'unseen')
     runs-on: ubuntu-latest
     timeout-minutes: 345
     env: {DATA: data, OUT: outputs/v1.1/unseen, O: outputs/v1.1/unseen}
@@ -152,3 +160,40 @@ jobs:
           git add -f outputs/v1.1/unseen
           git commit -qm "Version 1.1: unseen years, baselines that learn GRACE only to December 2016"
           git push -qf origin HEAD:refs/heads/results-v1.1-unseen
+
+  rainfed:
+    if: inputs.jobs == 'all' || contains(inputs.jobs, 'rainfed')
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env: {DATA: data, OUT: outputs/v1.1/rainfed, O: outputs/v1.1/rainfed}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          pip install numpy pandas pyarrow scikit-learn scipy matplotlib
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - name: Inputs, version 1.1
+        run: |
+          mkdir -p data $O
+          for f in unit_grid.npy units.parquet units_climate.parquet units_climate_tc.parquet units_tws.parquet units_pretrain.parquet units_landscape.parquet; do
+            git show origin/inputs_v2:$f > data/$f
+          done
+      - name: Second placebo, rain-fed cropland without irrigation
+        run: |
+          python scripts/attribute.py rainfed > $O/rainfed.log 2>&1
+          git show origin/main:outputs/results_v1.1/placebo_events.csv > $O/rainfed_placebo_events.csv
+          python scripts/review_stats.py $O rainfed_ > $O/review_rainfed.log 2>&1
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "Inesgas"
+          git config user.email "gasmi-ines@hotmail.fr"
+          git checkout -q --orphan results
+          git reset -q
+          git add -f outputs/v1.1/rainfed
+          git commit -qm "Version 1.1: second placebo, rain-fed cropland without irrigation"
+          git push -qf origin HEAD:refs/heads/results-v1.1-rainfed

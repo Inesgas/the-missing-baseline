@@ -190,6 +190,29 @@ def buffered(km=500.0, folds=10):
           f"{(a.human_drop_hi < 0).mean():.3f}")
 
 
+def rainfed(crop=0.3):
+    """Second placebo, on farmland without irrigation: places below the 5% threshold for irrigation or dry
+    cropland, with at least `crop` of the footprint under rain-fed cropland, scored exactly as human-affected
+    places are. The near-natural set excludes cropland, so a rate here close to the human-affected rate would
+    point to the land cover of farmland rather than to water taken from storage."""
+    out = os.environ.get("OUT", "outputs/attribution"); os.makedirs(out, exist_ok=True)
+    FC, DS, S, U, D, PRE = hybrid.load(pre=True)
+    nat = sorted(set.intersection(*[set(u for u in s if U.loc[u, "natural"]) for s in S.values()]))
+    U2 = U.copy(); U2["use"] = U2.irrigated_fp + U2.cropland_fp * ((U2.P < 300) | (U2.arid < 0.2))
+    target = [u for u in S[FC[0]] if not U2.loc[u, "natural"] and U2.loc[u, "use"] < 0.05
+              and U2.loc[u, "cropland_fp"] >= crop and U2.loc[u, "land"] >= 0.5 and nm.target_screen(U2).loc[u]
+              and all(u in S[fc] for fc in FC)]
+    H = Hybrid(nat, FC, DS, S, U, D, PRE)
+    rows = []
+    for u in target:
+        months, obs, M = H.members(u)
+        if np.isfinite(obs).sum() >= 150: rows += attribute(u, months, obs, M, source=H.source)
+    A = pd.DataFrame(rows).merge(U2[["lat", "lon", "use", "cropland_fp"]], left_on="unit", right_index=True)
+    A.to_csv(f"{out}/rainfed_human_events.csv", index=False)
+    a = A[A.window == 24]
+    print(f"rain-fed cropland: {len(a)} droughts at {a.unit.nunique()} places | deeper {(a.human_drop_hi < 0).mean():.3f}")
+
+
 def temporal(cutoff="2016-12"):
     """Baselines learn GRACE only up to `cutoff`; droughts whose minimum falls after it are scored."""
     out = os.environ.get("OUT", "outputs/attribution"); os.makedirs(out, exist_ok=True)
@@ -243,4 +266,4 @@ def monitor():
 
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else ""
-    {"temporal": temporal, "monitor": monitor, "buffered": buffered}.get(mode, main)()
+    {"temporal": temporal, "monitor": monitor, "buffered": buffered, "rainfed": rainfed}.get(mode, main)()
