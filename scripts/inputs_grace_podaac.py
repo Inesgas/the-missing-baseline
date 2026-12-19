@@ -7,9 +7,12 @@ export's grid (84N to 81S, -180 to 180), each solution is labelled by the month 
 observation window, solutions in the same month are averaged, and each place takes the mean of its cells.
 
 Check, printed and saved: for every month in both records, the difference from the Earth Engine values.
-The NASA values replace the Earth Engine ones only if the largest difference is below 0.01 cm.
+The NASA values replace the Earth Engine ones only if the largest difference is below 0.01 cm, unless
+NASA_RECORD=1: from version 1.1 on, the NASA archive is the GRACE record itself (the two copies differ by 0.26
+cm on average, most over glaciers and in recent months), and the check is kept as a record of the difference.
 
-Environment: EARTHDATA_USERNAME, EARTHDATA_PASSWORD, DATA (folder with unit_grid.npy and units_tws.parquet).
+Environment: EARTHDATA_USERNAME, EARTHDATA_PASSWORD, DATA (folder with unit_grid.npy and units_tws.parquet),
+NASA_RECORD.
 """
 import json, os
 import numpy as np, pandas as pd
@@ -60,7 +63,7 @@ def main():
     json.dump(check, open(os.path.join(DATA, "podaac_check.json"), "w"), indent=1)
     new.to_parquet(os.path.join(DATA, "units_tws_nasa.parquet"), index=False)
     both.assign(diff=both.tws_nasa - both.tws_ee).to_parquet(os.path.join(DATA, "podaac_vs_ee.parquet"), index=False)
-    if check["max_abs_diff_cm"] >= 0.01:
+    if check["max_abs_diff_cm"] >= 0.01 and os.environ.get("NASA_RECORD") != "1":
         print("NASA and Earth Engine values differ; units_tws.parquet left unchanged, NASA series saved apart")
         return
     new.to_parquet(os.path.join(DATA, "units_tws.parquet"), index=False)

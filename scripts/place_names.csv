@@ -1,0 +1,2408 @@
+mascon,country
+0,Canada
+1,Canada
+2,Greenland
+3,Greenland
+4,Greenland
+5,Greenland
+6,Canada
+7,Canada
+8,Canada
+9,Canada
+10,Greenland
+11,Greenland
+12,Greenland
+13,Greenland
+14,Greenland
+15,Greenland
+16,Russia
+17,Russia
+18,Russia
+19,Russia
+20,Norway
+21,Russia
+22,Norway
+23,Norway
+24,Norway
+25,Canada
+26,Russia
+27,Canada
+28,Canada
+29,Canada
+30,Canada
+31,Canada
+32,Greenland
+33,Greenland
+34,Greenland
+35,Greenland
+36,Greenland
+37,Greenland
+38,Norway
+39,Norway
+40,Norway
+41,Norway
+42,Russia
+43,Russia
+44,Canada
+45,Russia
+46,Russia
+47,Russia
+48,Canada
+49,Canada
+50,Russia
+51,Russia
+52,Russia
+53,Canada
+54,Canada
+55,Canada
+56,Canada
+57,Canada
+58,Canada
+59,Canada
+60,Canada
+61,Canada
+62,Canada
+63,Greenland
+64,Greenland
+65,Greenland
+66,Greenland
+67,Greenland
+68,Greenland
+69,Greenland
+70,Russia
+71,Russia
+72,Russia
+73,Russia
+74,Russia
+75,Russia
+76,Russia
+77,Russia
+78,Russia
+79,Russia
+80,Russia
+81,Russia
+82,Russia
+83,Russia
+84,Russia
+85,Greenland
+86,Norway
+87,Russia
+88,Russia
+89,Russia
+90,Canada
+91,Canada
+92,Canada
+93,Canada
+94,Canada
+95,Canada
+96,Canada
+97,Russia
+98,Canada
+99,Canada
+100,Russia
+101,Canada
+102,Russia
+103,Greenland
+104,Greenland
+105,Greenland
+106,Greenland
+107,Greenland
+108,Russia
+109,Russia
+110,Russia
+111,Russia
+112,Russia
+113,Russia
+114,Russia
+115,Russia
+116,Russia
+117,Russia
+118,Russia
+119,Russia
+120,Russia
+121,Russia
+122,Russia
+123,Russia
+124,Russia
+125,Russia
+126,Russia
+127,Russia
+128,Russia
+129,United States
+130,United States
+131,Russia
+132,Norway
+133,Russia
+134,Russia
+135,Russia
+136,United States
+137,Russia
+138,Norway
+139,Norway
+140,Norway
+141,Russia
+142,United States
+143,United States
+144,United States
+145,United States
+146,Canada
+147,Canada
+148,Canada
+149,Canada
+150,Canada
+151,Canada
+152,Canada
+153,Canada
+154,Canada
+155,Canada
+156,Canada
+157,Canada
+158,Canada
+159,Canada
+160,Canada
+161,Greenland
+162,Greenland
+163,Greenland
+164,Greenland
+165,Greenland
+166,Greenland
+167,Greenland
+168,Norway
+169,Finland
+170,Russia
+171,Russia
+172,Russia
+173,Russia
+174,Russia
+175,Russia
+176,Russia
+177,Russia
+178,Russia
+179,Russia
+180,Russia
+181,Russia
+182,Russia
+183,Russia
+184,Russia
+185,Russia
+186,Russia
+187,Russia
+188,Russia
+189,United States
+190,Canada
+191,Canada
+192,Russia
+193,Russia
+194,Russia
+195,Russia
+196,United States
+197,United States
+198,Canada
+199,Canada
+200,Greenland
+201,Norway
+202,Russia
+203,Russia
+204,Russia
+205,Russia
+206,Greenland
+207,Norway
+208,Russia
+209,Russia
+210,Russia
+211,Russia
+212,United States
+213,United States
+214,United States
+215,United States
+216,Canada
+217,Canada
+218,Canada
+219,Canada
+220,Canada
+221,Canada
+222,Canada
+223,Canada
+224,Canada
+225,Canada
+226,Canada
+227,Canada
+228,Canada
+229,Canada
+230,Canada
+231,Canada
+232,Greenland
+233,Greenland
+234,Greenland
+235,Greenland
+236,Greenland
+237,Norway
+238,Norway
+239,Sweden
+240,Finland
+241,Russia
+242,Russia
+243,Russia
+244,Russia
+245,Russia
+246,Russia
+247,Russia
+248,Russia
+249,Russia
+250,Russia
+251,Russia
+252,Russia
+253,Russia
+254,Russia
+255,Russia
+256,Russia
+257,Russia
+258,Russia
+259,Russia
+260,Russia
+261,Russia
+262,Russia
+263,Russia
+264,United States
+265,United States
+266,Greenland
+267,Russia
+268,Iceland
+269,Iceland
+270,Iceland
+271,Iceland
+272,Iceland
+273,Iceland
+274,Sweden
+275,Greenland
+276,Sweden
+277,Greenland
+278,Russia
+279,Russia
+280,United States
+281,United States
+282,United States
+283,United States
+284,United States
+285,United States
+286,Canada
+287,Canada
+288,Canada
+289,Canada
+290,Canada
+291,Canada
+292,Canada
+293,Canada
+294,Canada
+295,Canada
+296,Canada
+297,Canada
+298,Canada
+299,Canada
+300,Canada
+301,Canada
+302,Greenland
+303,Greenland
+304,Greenland
+305,Greenland
+306,Iceland
+307,Iceland
+308,Iceland
+309,Iceland
+310,Norway
+311,Norway
+312,Sweden
+313,Finland
+314,Finland
+315,Finland
+316,Russia
+317,Russia
+318,Russia
+319,Russia
+320,Russia
+321,Russia
+322,Russia
+323,Russia
+324,Russia
+325,Russia
+326,Russia
+327,Russia
+328,Russia
+329,Russia
+330,Russia
+331,Russia
+332,Russia
+333,Russia
+334,Russia
+335,Russia
+336,Russia
+337,Russia
+338,Russia
+339,Russia
+340,Canada
+341,Sweden
+342,Norway
+343,Faeroe Is.
+344,Faeroe Is.
+345,Norway
+346,Russia
+347,Russia
+348,United States
+349,United States
+350,United States
+351,United States
+352,United States
+353,United States
+354,Canada
+355,Canada
+356,Canada
+357,Canada
+358,Canada
+359,Canada
+360,Canada
+361,Canada
+362,Canada
+363,Canada
+364,Canada
+365,Canada
+366,Canada
+367,Greenland
+368,Greenland
+369,Norway
+370,Norway
+371,Norway
+372,Sweden
+373,Sweden
+374,Finland
+375,Finland
+376,Russia
+377,Russia
+378,Russia
+379,Russia
+380,Russia
+381,Russia
+382,Russia
+383,Russia
+384,Russia
+385,Russia
+386,Russia
+387,Russia
+388,Russia
+389,Russia
+390,Russia
+391,Russia
+392,Russia
+393,Russia
+394,Russia
+395,Russia
+396,Russia
+397,Russia
+398,Russia
+399,Russia
+400,Russia
+401,Russia
+402,Russia
+403,Russia
+404,United States
+405,Canada
+406,United Kingdom
+407,United States
+408,United States
+409,Canada
+410,Finland
+411,Russia
+412,United States
+413,United States
+414,United States
+415,Canada
+416,Norway
+417,Russia
+418,Russia
+419,United States
+420,United States
+421,United States
+422,United States
+423,United States
+424,United States
+425,Canada
+426,Canada
+427,Canada
+428,Canada
+429,Canada
+430,Canada
+431,Canada
+432,Canada
+433,Canada
+434,Canada
+435,Canada
+436,Canada
+437,Canada
+438,Canada
+439,United Kingdom
+440,United Kingdom
+441,United Kingdom
+442,Denmark
+443,Denmark
+444,Sweden
+445,Sweden
+446,Latvia
+447,Sweden
+448,Estonia
+449,Latvia
+450,Russia
+451,Russia
+452,Russia
+453,Russia
+454,Russia
+455,Russia
+456,Russia
+457,Russia
+458,Russia
+459,Russia
+460,Russia
+461,Russia
+462,Russia
+463,Russia
+464,Russia
+465,Russia
+466,Russia
+467,Russia
+468,Russia
+469,Russia
+470,Russia
+471,Russia
+472,Russia
+473,Russia
+474,Russia
+475,Canada
+476,Russia
+477,United States
+478,United Kingdom
+479,Canada
+480,Canada
+481,Russia
+482,United States
+483,United States
+484,United States
+485,Canada
+486,Canada
+487,United States
+488,United States
+489,United States
+490,Canada
+491,Canada
+492,Canada
+493,Canada
+494,Canada
+495,Canada
+496,Canada
+497,Canada
+498,Canada
+499,Canada
+500,Canada
+501,Canada
+502,Canada
+503,Canada
+504,Canada
+505,Canada
+506,Canada
+507,Canada
+508,Canada
+509,United Kingdom
+510,Ireland
+511,United Kingdom
+512,Germany
+513,Germany
+514,Germany
+515,Denmark
+516,Poland
+517,Belarus
+518,Russia
+519,Russia
+520,Russia
+521,Russia
+522,Russia
+523,Russia
+524,Kazakhstan
+525,Kazakhstan
+526,Russia
+527,Russia
+528,Russia
+529,Russia
+530,Russia
+531,Russia
+532,Russia
+533,Russia
+534,Russia
+535,Russia
+536,Russia
+537,Russia
+538,Russia
+539,Russia
+540,Russia
+541,Russia
+542,Russia
+543,United States
+544,United Kingdom
+545,Poland
+546,Poland
+547,Russia
+548,Russia
+549,Russia
+550,Russia
+551,Canada
+552,Canada
+553,United Kingdom
+554,United Kingdom
+555,United States
+556,United States
+557,United States
+558,United States
+559,Canada
+560,Canada
+561,Canada
+562,Canada
+563,Canada
+564,Canada
+565,Canada
+566,Canada
+567,Canada
+568,Canada
+569,Canada
+570,Canada
+571,Canada
+572,Canada
+573,Canada
+574,Canada
+575,Canada
+576,Canada
+577,Canada
+578,Ireland
+579,Ireland
+580,Ireland
+581,Ireland
+582,United Kingdom
+583,United Kingdom
+584,Belgium
+585,United Kingdom
+586,Germany
+587,Germany
+588,Poland
+589,Poland
+590,Ukraine
+591,Ukraine
+592,Russia
+593,Russia
+594,Russia
+595,Kazakhstan
+596,Russia
+597,Russia
+598,Kazakhstan
+599,Kazakhstan
+600,Kazakhstan
+601,Kazakhstan
+602,Russia
+603,Russia
+604,Russia
+605,Mongolia
+606,Russia
+607,Russia
+608,Russia
+609,Russia
+610,China
+611,Russia
+612,Russia
+613,Russia
+614,Russia
+615,Russia
+616,Russia
+617,Russia
+618,United States
+619,United Kingdom
+620,Canada
+621,Canada
+622,Canada
+623,Russia
+624,Canada
+625,United States
+626,Canada
+627,United States
+628,United States
+629,United States
+630,United States
+631,United States
+632,United States
+633,United States
+634,Canada
+635,Canada
+636,Canada
+637,Canada
+638,Canada
+639,Canada
+640,Canada
+641,Canada
+642,Canada
+643,Canada
+644,Canada
+645,Canada
+646,France
+647,France
+648,France
+649,France
+650,Germany
+651,Austria
+652,Hungary
+653,Ukraine
+654,Ukraine
+655,Ukraine
+656,Ukraine
+657,Russia
+658,Kazakhstan
+659,Kazakhstan
+660,Kazakhstan
+661,Kazakhstan
+662,Kazakhstan
+663,Kazakhstan
+664,Kazakhstan
+665,Kazakhstan
+666,Kazakhstan
+667,China
+668,Mongolia
+669,Mongolia
+670,Mongolia
+671,Mongolia
+672,Mongolia
+673,Mongolia
+674,China
+675,China
+676,China
+677,Russia
+678,Russia
+679,Russia
+680,Russia
+681,Russia
+682,Russia
+683,Canada
+684,Canada
+685,France
+686,Russia
+687,Ukraine
+688,United States
+689,United States
+690,United States
+691,United States
+692,United States
+693,United States
+694,United States
+695,United States
+696,United States
+697,United States
+698,Canada
+699,Canada
+700,United States
+701,Canada
+702,Canada
+703,Canada
+704,Canada
+705,France
+706,France
+707,France
+708,France
+709,Italy
+710,Croatia
+711,Serbia
+712,Romania
+713,Romania
+714,Russia
+715,Russia
+716,Russia
+717,Russia
+718,Russia
+719,Russia
+720,Russia
+721,Kazakhstan
+722,Uzbekistan
+723,Kazakhstan
+724,Kazakhstan
+725,Kazakhstan
+726,Kazakhstan
+727,Kazakhstan
+728,China
+729,China
+730,China
+731,Mongolia
+732,Mongolia
+733,Mongolia
+734,Mongolia
+735,Mongolia
+736,China
+737,China
+738,China
+739,China
+740,Russia
+741,Russia
+742,Russia
+743,Japan
+744,Japan
+745,Russia
+746,Russia
+747,Canada
+748,Romania
+749,United States
+750,Croatia
+751,United States
+752,Italy
+753,Russia
+754,Spain
+755,Italy
+756,United States
+757,United States
+758,United States
+759,United States
+760,United States
+761,United States
+762,United States
+763,United States
+764,United States
+765,United States
+766,United States
+767,United States
+768,United States
+769,United States
+770,United States
+771,Portugal
+772,Spain
+773,Spain
+774,Spain
+775,Spain
+776,Spain
+777,France
+778,France
+779,France
+780,Italy
+781,Italy
+782,Croatia
+783,Montenegro
+784,Macedonia
+785,Bulgaria
+786,Greece
+787,Turkey
+788,Georgia
+789,Georgia
+790,Azerbaijan
+791,Kazakhstan
+792,Turkmenistan
+793,Uzbekistan
+794,Kazakhstan
+795,Kyrgyzstan
+796,Kyrgyzstan
+797,Kyrgyzstan
+798,China
+799,China
+800,China
+801,China
+802,China
+803,China
+804,China
+805,China
+806,China
+807,China
+808,China
+809,China
+810,China
+811,Russia
+812,Russia
+813,Japan
+814,Japan
+815,Japan
+816,Italy
+817,Georgia
+818,North Korea
+819,Japan
+820,Japan
+821,United States
+822,Turkey
+823,Turkey
+824,Turkey
+825,Turkey
+826,Turkey
+827,United States
+828,Greece
+829,China
+830,China
+831,United States
+832,United States
+833,United States
+834,United States
+835,United States
+836,United States
+837,United States
+838,United States
+839,United States
+840,United States
+841,United States
+842,United States
+843,United States
+844,United States
+845,Portugal
+846,Spain
+847,Spain
+848,Spain
+849,Italy
+850,Italy
+851,Italy
+852,Italy
+853,Italy
+854,Greece
+855,Greece
+856,Greece
+857,Greece
+858,Turkey
+859,Turkey
+860,Turkey
+861,Turkey
+862,Iran
+863,Iran
+864,Turkmenistan
+865,Turkmenistan
+866,Turkmenistan
+867,Turkmenistan
+868,Tajikistan
+869,Tajikistan
+870,China
+871,China
+872,China
+873,China
+874,China
+875,China
+876,China
+877,China
+878,China
+879,China
+880,China
+881,China
+882,China
+883,China
+884,North Korea
+885,North Korea
+886,North Korea
+887,Japan
+888,Japan
+889,Portugal
+890,Spain
+891,Spain
+892,China
+893,North Korea
+894,Portugal
+895,United States
+896,United States
+897,Portugal
+898,Spain
+899,Italy
+900,Japan
+901,Portugal
+902,Japan
+903,United States
+904,United States
+905,United States
+906,United States
+907,United States
+908,United States
+909,United States
+910,United States
+911,United States
+912,United States
+913,United States
+914,United States
+915,United States
+916,United States
+917,Portugal
+918,Spain
+919,Algeria
+920,Algeria
+921,Tunisia
+922,Tunisia
+923,Italy
+924,Italy
+925,Italy
+926,Greece
+927,Greece
+928,Greece
+929,Greece
+930,Turkey
+931,Turkey
+932,Turkey
+933,Syria
+934,Iraq
+935,Iran
+936,Iran
+937,Iran
+938,Iran
+939,Turkmenistan
+940,Afghanistan
+941,Afghanistan
+942,Pakistan
+943,China
+944,China
+945,China
+946,China
+947,China
+948,China
+949,China
+950,China
+951,China
+952,China
+953,China
+954,China
+955,China
+956,China
+957,China
+958,South Korea
+959,South Korea
+960,Japan
+961,Japan
+962,Japan
+963,Algeria
+964,Algeria
+965,Algeria
+966,Algeria
+967,Greece
+968,Cyprus
+969,N. Cyprus
+970,Japan
+971,Morocco
+972,Japan
+973,Japan
+974,United States
+975,United States
+976,United States
+977,United States
+978,United States
+979,United States
+980,United States
+981,United States
+982,United States
+983,United States
+984,United States
+985,United States
+986,United States
+987,United States
+988,United States
+989,Morocco
+990,Morocco
+991,Morocco
+992,Algeria
+993,Algeria
+994,Tunisia
+995,Tunisia
+996,Palestine
+997,Syria
+998,Iraq
+999,Iraq
+1000,Iran
+1001,Iran
+1002,Iran
+1003,Iran
+1004,Afghanistan
+1005,Afghanistan
+1006,Pakistan
+1007,Pakistan
+1008,India
+1009,China
+1010,China
+1011,China
+1012,China
+1013,China
+1014,China
+1015,China
+1016,China
+1017,China
+1018,China
+1019,China
+1020,China
+1021,China
+1022,South Korea
+1023,Japan
+1024,Japan
+1025,Japan
+1026,Japan
+1027,United States
+1028,United States
+1029,Morocco
+1030,Morocco
+1031,Libya
+1032,Palestine
+1033,Libya
+1034,United States
+1035,Portugal
+1036,Libya
+1037,Libya
+1038,Libya
+1039,Libya
+1040,Libya
+1041,Libya
+1042,Egypt
+1043,Egypt
+1044,Mexico
+1045,Mexico
+1046,Mexico
+1047,Mexico
+1048,Mexico
+1049,United States
+1050,United States
+1051,United States
+1052,United States
+1053,United States
+1054,United States
+1055,United States
+1056,United States
+1057,Morocco
+1058,Algeria
+1059,Algeria
+1060,Algeria
+1061,Algeria
+1062,Algeria
+1063,Libya
+1064,Libya
+1065,Libya
+1066,Libya
+1067,Libya
+1068,Egypt
+1069,Egypt
+1070,Egypt
+1071,Egypt
+1072,Egypt
+1073,Egypt
+1074,Jordan
+1075,Saudi Arabia
+1076,Iraq
+1077,Iraq
+1078,Iran
+1079,Iran
+1080,Iran
+1081,Afghanistan
+1082,Afghanistan
+1083,Pakistan
+1084,Pakistan
+1085,India
+1086,India
+1087,Nepal
+1088,China
+1089,China
+1090,China
+1091,China
+1092,China
+1093,China
+1094,China
+1095,China
+1096,China
+1097,China
+1098,China
+1099,China
+1100,Japan
+1101,Mexico
+1102,Libya
+1103,United States
+1104,United States
+1105,Morocco
+1106,United States
+1107,Kuwait
+1108,Iran
+1109,United States
+1110,Spain
+1111,Spain
+1112,Spain
+1113,Morocco
+1114,Mexico
+1115,Mexico
+1116,Mexico
+1117,Mexico
+1118,Mexico
+1119,Mexico
+1120,Mexico
+1121,United States
+1122,United States
+1123,United States
+1124,United States
+1125,United States
+1126,Spain
+1127,Spain
+1128,Morocco
+1129,Morocco
+1130,Mauritania
+1131,Algeria
+1132,Algeria
+1133,Algeria
+1134,Algeria
+1135,Algeria
+1136,Libya
+1137,Libya
+1138,Libya
+1139,Libya
+1140,Egypt
+1141,Egypt
+1142,Egypt
+1143,Egypt
+1144,Saudi Arabia
+1145,Saudi Arabia
+1146,Saudi Arabia
+1147,Saudi Arabia
+1148,Saudi Arabia
+1149,Saudi Arabia
+1150,Iran
+1151,Iran
+1152,Iran
+1153,Iran
+1154,Pakistan
+1155,India
+1156,India
+1157,India
+1158,India
+1159,India
+1160,Nepal
+1161,Bhutan
+1162,India
+1163,Myanmar
+1164,China
+1165,China
+1166,China
+1167,China
+1168,China
+1169,China
+1170,China
+1171,China
+1172,Japan
+1173,Bahamas
+1174,Saudi Arabia
+1175,Iran
+1176,Japan
+1177,Bahamas
+1178,Oman
+1179,Morocco
+1180,Mexico
+1181,Mexico
+1182,Mexico
+1183,Mexico
+1184,Mexico
+1185,Mexico
+1186,Mexico
+1187,Mexico
+1188,Cuba
+1189,Cuba
+1190,Bahamas
+1191,Morocco
+1192,Mauritania
+1193,Mauritania
+1194,Mali
+1195,Algeria
+1196,Algeria
+1197,Algeria
+1198,Algeria
+1199,Algeria
+1200,Libya
+1201,Libya
+1202,Libya
+1203,Libya
+1204,Egypt
+1205,Egypt
+1206,Egypt
+1207,Saudi Arabia
+1208,Saudi Arabia
+1209,Saudi Arabia
+1210,Saudi Arabia
+1211,Saudi Arabia
+1212,United Arab Emirates
+1213,United Arab Emirates
+1214,United Arab Emirates
+1215,Oman
+1216,Oman
+1217,Iran
+1218,Pakistan
+1219,Pakistan
+1220,Pakistan
+1221,Pakistan
+1222,Pakistan
+1223,Pakistan
+1224,India
+1225,India
+1226,India
+1227,India
+1228,India
+1229,India
+1230,Bangladesh
+1231,Myanmar
+1232,Myanmar
+1233,China
+1234,China
+1235,China
+1236,China
+1237,China
+1238,China
+1239,Taiwan
+1240,Egypt
+1241,Saudi Arabia
+1242,China
+1243,Taiwan
+1244,Japan
+1245,Bahamas
+1246,Cuba
+1247,Morocco
+1248,Cuba
+1249,India
+1250,China
+1251,United States
+1252,Mexico
+1253,Mexico
+1254,Mexico
+1255,Mexico
+1256,Mexico
+1257,Cuba
+1258,Cuba
+1259,Cuba
+1260,Cuba
+1261,Cuba
+1262,Cuba
+1263,Morocco
+1264,Mauritania
+1265,Mauritania
+1266,Mauritania
+1267,Mauritania
+1268,Mali
+1269,Mali
+1270,Algeria
+1271,Algeria
+1272,Niger
+1273,Niger
+1274,Niger
+1275,Chad
+1276,Libya
+1277,Libya
+1278,Sudan
+1279,Sudan
+1280,Sudan
+1281,Sudan
+1282,Sudan
+1283,Saudi Arabia
+1284,Saudi Arabia
+1285,Saudi Arabia
+1286,Saudi Arabia
+1287,Saudi Arabia
+1288,Oman
+1289,Oman
+1290,India
+1291,India
+1292,India
+1293,India
+1294,India
+1295,India
+1296,India
+1297,Bangladesh
+1298,Bangladesh
+1299,Myanmar
+1300,Myanmar
+1301,Laos
+1302,Vietnam
+1303,China
+1304,China
+1305,China
+1306,China
+1307,Taiwan
+1308,Mexico
+1309,Mexico
+1310,Bahamas
+1311,Oman
+1312,India
+1313,Bangladesh
+1314,China
+1315,United States
+1316,Mexico
+1317,Mexico
+1318,Cuba
+1319,India
+1320,Vietnam
+1321,Mexico
+1322,Saudi Arabia
+1323,India
+1324,Mexico
+1325,Dominican Republic
+1326,Dominican Republic
+1327,Oman
+1328,Myanmar
+1329,United States
+1330,Mexico
+1331,Mexico
+1332,Mexico
+1333,Mexico
+1334,Mexico
+1335,Mexico
+1336,Cayman Is.
+1337,Haiti
+1338,Dominican Republic
+1339,Puerto Rico
+1340,Mauritania
+1341,Mauritania
+1342,Mauritania
+1343,Mauritania
+1344,Mali
+1345,Mali
+1346,Mali
+1347,Niger
+1348,Niger
+1349,Niger
+1350,Niger
+1351,Chad
+1352,Chad
+1353,Chad
+1354,Sudan
+1355,Sudan
+1356,Sudan
+1357,Sudan
+1358,Saudi Arabia
+1359,Saudi Arabia
+1360,Yemen
+1361,Yemen
+1362,Oman
+1363,Oman
+1364,India
+1365,India
+1366,India
+1367,India
+1368,India
+1369,India
+1370,Myanmar
+1371,Myanmar
+1372,Thailand
+1373,Laos
+1374,Laos
+1375,China
+1376,China
+1377,Philippines
+1378,Mexico
+1379,Mexico
+1380,Haiti
+1381,Dominican Republic
+1382,Mauritania
+1383,Sudan
+1384,Oman
+1385,Myanmar
+1386,Mexico
+1387,Belize
+1388,Jamaica
+1389,Dominican Republic
+1390,Puerto Rico
+1391,Eritrea
+1392,Oman
+1393,Vietnam
+1394,China
+1395,Philippines
+1396,Mexico
+1397,Eritrea
+1398,Saudi Arabia
+1399,St. Kitts and Nevis
+1400,Cabo Verde
+1401,Mexico
+1402,Myanmar
+1403,Mexico
+1404,Mexico
+1405,Mexico
+1406,Mexico
+1407,Guatemala
+1408,Dominica
+1409,Cabo Verde
+1410,Senegal
+1411,Senegal
+1412,Mali
+1413,Mali
+1414,Mali
+1415,Mali
+1416,Niger
+1417,Niger
+1418,Niger
+1419,Niger
+1420,Chad
+1421,Chad
+1422,Chad
+1423,Sudan
+1424,Sudan
+1425,Sudan
+1426,Sudan
+1427,Sudan
+1428,Eritrea
+1429,Eritrea
+1430,Yemen
+1431,Yemen
+1432,Yemen
+1433,Yemen
+1434,Yemen
+1435,India
+1436,India
+1437,India
+1438,India
+1439,India
+1440,Myanmar
+1441,Myanmar
+1442,Thailand
+1443,Thailand
+1444,Thailand
+1445,Vietnam
+1446,Vietnam
+1447,Philippines
+1448,Philippines
+1449,Philippines
+1450,Mexico
+1451,Mexico
+1452,Honduras
+1453,Nicaragua
+1454,Senegal
+1455,Yemen
+1456,India
+1457,Nicaragua
+1458,Myanmar
+1459,N. Mariana Is.
+1460,Yemen
+1461,Philippines
+1462,Guatemala
+1463,El Salvador
+1464,El Salvador
+1465,Nicaragua
+1466,Nicaragua
+1467,St. Vin. and Gren.
+1468,Guinea-Bissau
+1469,Senegal
+1470,Guinea-Bissau
+1471,Mali
+1472,Mali
+1473,Burkina Faso
+1474,Burkina Faso
+1475,Burkina Faso
+1476,Nigeria
+1477,Nigeria
+1478,Nigeria
+1479,Nigeria
+1480,Chad
+1481,Chad
+1482,Sudan
+1483,Sudan
+1484,Sudan
+1485,South Sudan
+1486,Ethiopia
+1487,Ethiopia
+1488,Ethiopia
+1489,Eritrea
+1490,Yemen
+1491,Yemen
+1492,Somaliland
+1493,India
+1494,India
+1495,India
+1496,India
+1497,Myanmar
+1498,Myanmar
+1499,Thailand
+1500,Cambodia
+1501,Cambodia
+1502,Vietnam
+1503,Philippines
+1504,Philippines
+1505,Philippines
+1506,Philippines
+1507,Guam
+1508,Yemen
+1509,India
+1510,India
+1511,Colombia
+1512,Colombia
+1513,Venezuela
+1514,Venezuela
+1515,Thailand
+1516,Vietnam
+1517,Philippines
+1518,Somalia
+1519,Somalia
+1520,Nicaragua
+1521,Colombia
+1522,Venezuela
+1523,Somaliland
+1524,Colombia
+1525,Venezuela
+1526,Trinidad and Tobago
+1527,Guinea
+1528,India
+1529,Costa Rica
+1530,Costa Rica
+1531,Costa Rica
+1532,Colombia
+1533,Colombia
+1534,Venezuela
+1535,Venezuela
+1536,Venezuela
+1537,Venezuela
+1538,Venezuela
+1539,Venezuela
+1540,Venezuela
+1541,Sierra Leone
+1542,Guinea
+1543,Côte d'Ivoire
+1544,Côte d'Ivoire
+1545,Ghana
+1546,Togo
+1547,Nigeria
+1548,Nigeria
+1549,Nigeria
+1550,Cameroon
+1551,Chad
+1552,Central African Republic
+1553,Central African Republic
+1554,South Sudan
+1555,South Sudan
+1556,South Sudan
+1557,Ethiopia
+1558,Ethiopia
+1559,Ethiopia
+1560,Somaliland
+1561,Somaliland
+1562,Somalia
+1563,Somalia
+1564,India
+1565,India
+1566,Sri Lanka
+1567,Thailand
+1568,Thailand
+1569,Vietnam
+1570,Vietnam
+1571,Vietnam
+1572,Philippines
+1573,Philippines
+1574,Philippines
+1575,Philippines
+1576,Philippines
+1577,Costa Rica
+1578,Panama
+1579,Panama
+1580,Guinea
+1581,India
+1582,India
+1583,Panama
+1584,Panama
+1585,Guyana
+1586,Sri Lanka
+1587,Philippines
+1588,Venezuela
+1589,Palau
+1590,Panama
+1591,Panama
+1592,Colombia
+1593,Colombia
+1594,Colombia
+1595,Colombia
+1596,Venezuela
+1597,Venezuela
+1598,Guyana
+1599,Sierra Leone
+1600,Liberia
+1601,Côte d'Ivoire
+1602,Côte d'Ivoire
+1603,Ghana
+1604,Togo
+1605,Nigeria
+1606,Nigeria
+1607,Cameroon
+1608,Cameroon
+1609,Central African Republic
+1610,Central African Republic
+1611,Central African Republic
+1612,Central African Republic
+1613,South Sudan
+1614,South Sudan
+1615,Ethiopia
+1616,Ethiopia
+1617,Ethiopia
+1618,Ethiopia
+1619,Somalia
+1620,Somalia
+1621,Somalia
+1622,Sri Lanka
+1623,Sri Lanka
+1624,Sri Lanka
+1625,India
+1626,Malaysia
+1627,Indonesia
+1628,Malaysia
+1629,Thailand
+1630,Malaysia
+1631,Philippines
+1632,Philippines
+1633,Philippines
+1634,Philippines
+1635,Palau
+1636,Colombia
+1637,Guyana
+1638,Malaysia
+1639,Micronesia
+1640,Guyana
+1641,Liberia
+1642,Benin
+1643,Nigeria
+1644,Sri Lanka
+1645,Philippines
+1646,Suriname
+1647,France
+1648,France
+1649,Indonesia
+1650,Malaysia
+1651,Ghana
+1652,Indonesia
+1653,Malaysia
+1654,Liberia
+1655,Somalia
+1656,Malaysia
+1657,Brunei
+1658,Brunei
+1659,Colombia
+1660,Colombia
+1661,Colombia
+1662,Colombia
+1663,Venezuela
+1664,Brazil
+1665,Guyana
+1666,Suriname
+1667,France
+1668,Brazil
+1669,Liberia
+1670,Nigeria
+1671,Nigeria
+1672,Cameroon
+1673,Cameroon
+1674,Congo
+1675,DR Congo
+1676,DR Congo
+1677,DR Congo
+1678,DR Congo
+1679,Uganda
+1680,Kenya
+1681,Kenya
+1682,Kenya
+1683,Somalia
+1684,Somalia
+1685,Indonesia
+1686,Indonesia
+1687,Indonesia
+1688,Malaysia
+1689,Malaysia
+1690,Indonesia
+1691,Malaysia
+1692,Malaysia
+1693,Indonesia
+1694,Indonesia
+1695,Indonesia
+1696,Colombia
+1697,Brazil
+1698,Cameroon
+1699,Indonesia
+1700,Malaysia
+1701,Indonesia
+1702,Malaysia
+1703,Malaysia
+1704,Malaysia
+1705,Indonesia
+1706,Colombia
+1707,Somalia
+1708,Kiribati
+1709,Colombia
+1710,Somalia
+1711,Ecuador
+1712,Ecuador
+1713,Ecuador
+1714,Colombia
+1715,Colombia
+1716,Brazil
+1717,Brazil
+1718,Brazil
+1719,Brazil
+1720,Brazil
+1721,Brazil
+1722,Brazil
+1723,Brazil
+1724,Gabon
+1725,Gabon
+1726,Gabon
+1727,Congo
+1728,DR Congo
+1729,DR Congo
+1730,DR Congo
+1731,DR Congo
+1732,Uganda
+1733,Kenya
+1734,Kenya
+1735,Kenya
+1736,Somalia
+1737,Somalia
+1738,Indonesia
+1739,Indonesia
+1740,Indonesia
+1741,Indonesia
+1742,Indonesia
+1743,Indonesia
+1744,Indonesia
+1745,Indonesia
+1746,Indonesia
+1747,Indonesia
+1748,Indonesia
+1749,Indonesia
+1750,Indonesia
+1751,Indonesia
+1752,Indonesia
+1753,Indonesia
+1754,Ecuador
+1755,Gabon
+1756,Indonesia
+1757,Indonesia
+1758,Ecuador
+1759,Brazil
+1760,Indonesia
+1761,Brazil
+1762,Somalia
+1763,Indonesia
+1764,Indonesia
+1765,Indonesia
+1766,Indonesia
+1767,Indonesia
+1768,Brazil
+1769,Papua New Guinea
+1770,Ecuador
+1771,Peru
+1772,Peru
+1773,Peru
+1774,Brazil
+1775,Brazil
+1776,Brazil
+1777,Brazil
+1778,Brazil
+1779,Brazil
+1780,Brazil
+1781,Brazil
+1782,Brazil
+1783,Gabon
+1784,Gabon
+1785,Congo
+1786,DR Congo
+1787,DR Congo
+1788,DR Congo
+1789,DR Congo
+1790,DR Congo
+1791,Tanzania
+1792,Tanzania
+1793,Kenya
+1794,Kenya
+1795,Kenya
+1796,Indonesia
+1797,Indonesia
+1798,Indonesia
+1799,Indonesia
+1800,Indonesia
+1801,Indonesia
+1802,Indonesia
+1803,Indonesia
+1804,Indonesia
+1805,Indonesia
+1806,Indonesia
+1807,Indonesia
+1808,Indonesia
+1809,Indonesia
+1810,Indonesia
+1811,Indonesia
+1812,Indonesia
+1813,Indonesia
+1814,Indonesia
+1815,Indonesia
+1816,Brazil
+1817,Indonesia
+1818,Indonesia
+1819,Indonesia
+1820,Indonesia
+1821,Papua New Guinea
+1822,Papua New Guinea
+1823,Peru
+1824,Brazil
+1825,Brazil
+1826,Indonesia
+1827,Indonesia
+1828,Papua New Guinea
+1829,Brazil
+1830,Indonesia
+1831,Papua New Guinea
+1832,Papua New Guinea
+1833,Brazil
+1834,Papua New Guinea
+1835,Peru
+1836,Peru
+1837,Peru
+1838,Peru
+1839,Brazil
+1840,Brazil
+1841,Brazil
+1842,Brazil
+1843,Brazil
+1844,Brazil
+1845,Brazil
+1846,Brazil
+1847,Brazil
+1848,Brazil
+1849,Brazil
+1850,Brazil
+1851,Brazil
+1852,Congo
+1853,Angola
+1854,Angola
+1855,DR Congo
+1856,DR Congo
+1857,DR Congo
+1858,DR Congo
+1859,Tanzania
+1860,Tanzania
+1861,Tanzania
+1862,Tanzania
+1863,Indonesia
+1864,Indonesia
+1865,Indonesia
+1866,Indonesia
+1867,Indonesia
+1868,Indonesia
+1869,Indonesia
+1870,Indonesia
+1871,Papua New Guinea
+1872,Papua New Guinea
+1873,Papua New Guinea
+1874,Papua New Guinea
+1875,Papua New Guinea
+1876,Papua New Guinea
+1877,Brazil
+1878,Brazil
+1879,Tanzania
+1880,Indonesia
+1881,Indonesia
+1882,Indonesia
+1883,Papua New Guinea
+1884,Papua New Guinea
+1885,Indonesia
+1886,Indonesia
+1887,Angola
+1888,Indonesia
+1889,Indonesia
+1890,Indonesia
+1891,Indonesia
+1892,Indonesia
+1893,Indonesia
+1894,Indonesia
+1895,Solomon Islands
+1896,Peru
+1897,Peru
+1898,Brazil
+1899,Brazil
+1900,Brazil
+1901,Brazil
+1902,Brazil
+1903,Brazil
+1904,Brazil
+1905,Brazil
+1906,Brazil
+1907,Brazil
+1908,Brazil
+1909,Brazil
+1910,Brazil
+1911,Brazil
+1912,Angola
+1913,Angola
+1914,Angola
+1915,DR Congo
+1916,DR Congo
+1917,Zambia
+1918,Zambia
+1919,Tanzania
+1920,Tanzania
+1921,Tanzania
+1922,Indonesia
+1923,Indonesia
+1924,Indonesia
+1925,Indonesia
+1926,Indonesia
+1927,Indonesia
+1928,Indonesia
+1929,Indonesia
+1930,Indonesia
+1931,Papua New Guinea
+1932,Papua New Guinea
+1933,Papua New Guinea
+1934,Papua New Guinea
+1935,Papua New Guinea
+1936,Solomon Islands
+1937,Solomon Islands
+1938,Peru
+1939,Angola
+1940,Indonesia
+1941,Indonesia
+1942,Indonesia
+1943,Indonesia
+1944,Indonesia
+1945,Fr. Polynesia
+1946,Timor-Leste
+1947,Papua New Guinea
+1948,Indonesia
+1949,Papua New Guinea
+1950,Papua New Guinea
+1951,Papua New Guinea
+1952,Solomon Islands
+1953,Tanzania
+1954,Peru
+1955,Peru
+1956,Peru
+1957,Peru
+1958,Bolivia
+1959,Brazil
+1960,Brazil
+1961,Brazil
+1962,Brazil
+1963,Brazil
+1964,Brazil
+1965,Brazil
+1966,Brazil
+1967,Brazil
+1968,Brazil
+1969,Angola
+1970,Angola
+1971,Angola
+1972,Angola
+1973,Angola
+1974,Zambia
+1975,Zambia
+1976,Zambia
+1977,Mozambique
+1978,Mozambique
+1979,Mozambique
+1980,Mozambique
+1981,Indonesia
+1982,Indonesia
+1983,Australia
+1984,Papua New Guinea
+1985,Papua New Guinea
+1986,Solomon Islands
+1987,Solomon Islands
+1988,Solomon Islands
+1989,Peru
+1990,Comoros
+1991,Australia
+1992,Australia
+1993,Australia
+1994,Australia
+1995,Papua New Guinea
+1996,Australia
+1997,Australia
+1998,Brazil
+1999,Madagascar
+2000,Madagascar
+2001,Australia
+2002,Peru
+2003,Madagascar
+2004,Samoa
+2005,Samoa
+2006,Peru
+2007,Peru
+2008,Peru
+2009,Bolivia
+2010,Bolivia
+2011,Bolivia
+2012,Brazil
+2013,Brazil
+2014,Brazil
+2015,Brazil
+2016,Brazil
+2017,Brazil
+2018,Brazil
+2019,Brazil
+2020,Angola
+2021,Angola
+2022,Angola
+2023,Zambia
+2024,Zambia
+2025,Zambia
+2026,Mozambique
+2027,Mozambique
+2028,Mozambique
+2029,Mozambique
+2030,Madagascar
+2031,Madagascar
+2032,Madagascar
+2033,Australia
+2034,Australia
+2035,Australia
+2036,Australia
+2037,Australia
+2038,Australia
+2039,Australia
+2040,Australia
+2041,Vanuatu
+2042,Peru
+2043,Angola
+2044,Australia
+2045,Australia
+2046,Mozambique
+2047,Australia
+2048,Angola
+2049,Madagascar
+2050,Madagascar
+2051,Australia
+2052,Peru
+2053,Madagascar
+2054,Australia
+2055,Mozambique
+2056,Australia
+2057,Fiji
+2058,Fiji
+2059,Fr. Polynesia
+2060,Peru
+2061,Peru
+2062,Bolivia
+2063,Bolivia
+2064,Bolivia
+2065,Bolivia
+2066,Brazil
+2067,Brazil
+2068,Brazil
+2069,Brazil
+2070,Brazil
+2071,Brazil
+2072,Namibia
+2073,Namibia
+2074,Namibia
+2075,Namibia
+2076,Namibia
+2077,Namibia
+2078,Zimbabwe
+2079,Zimbabwe
+2080,Mozambique
+2081,Mozambique
+2082,Mozambique
+2083,Mozambique
+2084,Madagascar
+2085,Madagascar
+2086,Madagascar
+2087,Australia
+2088,Australia
+2089,Australia
+2090,Australia
+2091,Australia
+2092,Australia
+2093,Australia
+2094,Australia
+2095,Australia
+2096,Australia
+2097,Australia
+2098,Australia
+2099,Vanuatu
+2100,Fiji
+2101,Peru
+2102,Australia
+2103,Brazil
+2104,Mozambique
+2105,Madagascar
+2106,Niue
+2107,Australia
+2108,Chile
+2109,Chile
+2110,Bolivia
+2111,Bolivia
+2112,Paraguay
+2113,Brazil
+2114,Brazil
+2115,Brazil
+2116,Brazil
+2117,Brazil
+2118,Brazil
+2119,Brazil
+2120,Namibia
+2121,Namibia
+2122,Namibia
+2123,Botswana
+2124,Botswana
+2125,Botswana
+2126,Zimbabwe
+2127,Mozambique
+2128,Mozambique
+2129,Madagascar
+2130,Madagascar
+2131,Madagascar
+2132,Madagascar
+2133,Australia
+2134,Australia
+2135,Australia
+2136,Australia
+2137,Australia
+2138,Australia
+2139,Australia
+2140,Australia
+2141,Australia
+2142,Australia
+2143,Australia
+2144,Australia
+2145,New Caledonia
+2146,Madagascar
+2147,France
+2148,Australia
+2149,Australia
+2150,New Caledonia
+2151,Namibia
+2152,Australia
+2153,Australia
+2154,Tonga
+2155,Australia
+2156,Chile
+2157,Chile
+2158,Argentina
+2159,Argentina
+2160,Paraguay
+2161,Paraguay
+2162,Brazil
+2163,Brazil
+2164,Brazil
+2165,Brazil
+2166,Brazil
+2167,Namibia
+2168,Namibia
+2169,Botswana
+2170,Botswana
+2171,South Africa
+2172,South Africa
+2173,Mozambique
+2174,Mozambique
+2175,Madagascar
+2176,Madagascar
+2177,Madagascar
+2178,Australia
+2179,Australia
+2180,Australia
+2181,Australia
+2182,Australia
+2183,Australia
+2184,Australia
+2185,Australia
+2186,Australia
+2187,Australia
+2188,Australia
+2189,Australia
+2190,Chile
+2191,Brazil
+2192,Namibia
+2193,Madagascar
+2194,Australia
+2195,Brazil
+2196,Australia
+2197,Australia
+2198,Chile
+2199,Chile
+2200,Argentina
+2201,Argentina
+2202,Argentina
+2203,Paraguay
+2204,Brazil
+2205,Brazil
+2206,Brazil
+2207,Namibia
+2208,Namibia
+2209,Namibia
+2210,South Africa
+2211,South Africa
+2212,South Africa
+2213,eSwatini
+2214,Mozambique
+2215,Madagascar
+2216,Australia
+2217,Australia
+2218,Australia
+2219,Australia
+2220,Australia
+2221,Australia
+2222,Australia
+2223,Australia
+2224,Australia
+2225,Australia
+2226,Australia
+2227,Australia
+2228,Australia
+2229,Australia
+2230,Chile
+2231,Australia
+2232,Chile
+2233,Argentina
+2234,Argentina
+2235,Argentina
+2236,Argentina
+2237,Brazil
+2238,Brazil
+2239,Brazil
+2240,South Africa
+2241,South Africa
+2242,South Africa
+2243,South Africa
+2244,South Africa
+2245,South Africa
+2246,South Africa
+2247,South Africa
+2248,Australia
+2249,Australia
+2250,Australia
+2251,Australia
+2252,Australia
+2253,Australia
+2254,Australia
+2255,Australia
+2256,Australia
+2257,Australia
+2258,Australia
+2259,Australia
+2260,Australia
+2261,Australia
+2262,South Africa
+2263,Chile
+2264,Brazil
+2265,South Africa
+2266,Chile
+2267,Argentina
+2268,Argentina
+2269,Argentina
+2270,Argentina
+2271,Uruguay
+2272,Brazil
+2273,Brazil
+2274,South Africa
+2275,South Africa
+2276,South Africa
+2277,South Africa
+2278,South Africa
+2279,Australia
+2280,Australia
+2281,Australia
+2282,Australia
+2283,Australia
+2284,Australia
+2285,Australia
+2286,Australia
+2287,Australia
+2288,Australia
+2289,Australia
+2290,Australia
+2291,Australia
+2292,South Africa
+2293,Australia
+2294,South Africa
+2295,Australia
+2296,Australia
+2297,South Africa
+2298,Australia
+2299,Uruguay
+2300,South Africa
+2301,Australia
+2302,New Zealand
+2303,Chile
+2304,Chile
+2305,Argentina
+2306,Argentina
+2307,Argentina
+2308,Argentina
+2309,Argentina
+2310,Uruguay
+2311,Uruguay
+2312,South Africa
+2313,South Africa
+2314,Australia
+2315,Australia
+2316,Australia
+2317,Australia
+2318,Australia
+2319,Australia
+2320,Australia
+2321,Australia
+2322,Australia
+2323,New Zealand
+2324,Australia
+2325,New Zealand
+2326,New Zealand
+2327,New Zealand
+2328,Chile
+2329,Chile
+2330,Argentina
+2331,Argentina
+2332,Argentina
+2333,Argentina
+2334,Argentina
+2335,Australia
+2336,Australia
+2337,Australia
+2338,Australia
+2339,Australia
+2340,New Zealand
+2341,New Zealand
+2342,New Zealand
+2343,Australia
+2344,Argentina
+2345,New Zealand
+2346,Chile
+2347,New Zealand
+2348,Argentina
+2349,Chile
+2350,Argentina
+2351,Argentina
+2352,Argentina
+2353,Argentina
+2354,Australia
+2355,Australia
+2356,New Zealand
+2357,New Zealand
+2358,New Zealand
+2359,Australia
+2360,Australia
+2361,New Zealand
+2362,Chile
+2363,Chile
+2364,Argentina
+2365,New Zealand
+2366,New Zealand
+2367,Chile
+2368,Argentina
+2369,Argentina
+2370,Argentina
+2371,Australia
+2372,New Zealand
+2373,New Zealand
+2374,New Zealand
+2375,New Zealand
+2376,Chile
+2377,New Zealand
+2378,New Zealand
+2379,
+2380,Chile
+2381,Chile
+2382,Argentina
+2383,Argentina
+2384,Argentina
+2385,South Africa
+2386,New Zealand
+2387,
+2388,Chile
+2389,Chile
+2390,Argentina
+2391,
+2392,Argentina
+2393,New Zealand
+2394,Falkland Islands
+2395,Chile
+2396,Chile
+2397,Chile
+2398,Chile
+2399,Heard I. and McDonald Is.
+2400,Argentina
+2401,S. Geo. and the Is.
+2402,Argentina
+2403,S. Geo. and the Is.
+2404,Australia
+2405,Chile
+2406,S. Geo. and the Is.

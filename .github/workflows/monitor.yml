@@ -25,15 +25,29 @@ jobs:
           workload_identity_provider: projects/1048539666205/locations/global/workloadIdentityPools/github/providers/github-provider
           service_account: drought-monthly-update@mena-drought-risk-mapping.iam.gserviceaccount.com
       - run: |
-          pip install earthengine-api numpy pandas pyarrow scikit-learn scipy matplotlib
+          pip install earthengine-api numpy pandas pyarrow scikit-learn scipy matplotlib earthaccess xarray netCDF4
           pip install torch --index-url https://download.pytorch.org/whl/cpu
-      - name: Latest inputs from Earth Engine
+      - name: ERA5-Land and the static layers from Earth Engine
         env:
           EE_PROJECT: mena-drought-risk-mapping
           PYTHONPATH: scripts
         run: |
           python scripts/export_global.py
           git show origin/inputs:units_pretrain.parquet > data/units_pretrain.parquet
+      - name: TerraClimate from its producer, with any newly released year
+        env: {DATA: data, MODE: append, DELETE_AFTER: "1"}
+        run: |
+          git show origin/inputs_v2:units_climate_tc.parquet > data/units_climate_tc.parquet
+          YEARS="$(( $(date -u +%Y) - 1 )) $(date -u +%Y)" python scripts/inputs_terraclimate.py
+      - name: GRACE/GRACE-FO from NASA's archive (PO.DAAC)
+        env:
+          DATA: data
+          NASA_RECORD: "1"
+          EARTHDATA_USERNAME: ${{ secrets.EARTHDATA_USERNAME }}
+          EARTHDATA_PASSWORD: ${{ secrets.EARTHDATA_PASSWORD }}
+        run: |
+          python scripts/inputs_grace_podaac.py
+          mkdir -p outputs/monitor && cp data/podaac_check.json outputs/monitor/
       - name: Baseline and attribution at human-affected places
         env: {DATA: data, OUT: outputs/monitor}
         run: python scripts/attribute.py monitor > outputs/monitor.log 2>&1 || (cat outputs/monitor.log; exit 1)
@@ -43,6 +57,17 @@ jobs:
           python scripts/catalogue.py > outputs/monitor/catalogue.log 2>&1
           python scripts/dashboard.py >> outputs/monitor/catalogue.log 2>&1
           mv outputs/monitor.log outputs/monitor/
+      - name: Keep a newly released TerraClimate year with the version 1.1 inputs
+        run: |
+          git config user.name "Inesgas"
+          git config user.email "gasmi-ines@hotmail.fr"
+          git worktree add -q ../iv2 origin/inputs_v2
+          cp data/units_climate_tc.parquet ../iv2/
+          cd ../iv2
+          if ! git diff --quiet; then
+            git commit -qam "TerraClimate from the producer: newly released year added"
+            git push -q origin HEAD:inputs_v2
+          fi
       - name: Save
         run: |
           git config user.name "Inesgas"

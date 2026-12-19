@@ -9,6 +9,10 @@ Check: the year CHECK_YEAR is processed too and compared with the stored Earth E
 are appended only if the median absolute difference is below 2% of each variable's typical size.
 
 Environment: DATA (unit_grid.npy, units_climate_tc.parquet), YEARS (e.g. "2025"), CHECK_YEAR (e.g. "2024").
+
+MODE=append is for the record rebuilt from the producer (version 1.1 on): each year in YEARS that the record
+does not yet hold is added if the producer has released it, with no comparison against Earth Engine. Years
+not yet released are skipped.
 """
 import json, os, urllib.request
 import numpy as np, pandas as pd
@@ -144,9 +148,34 @@ def main():
     print("TerraClimate now runs to", new.ym.max())
 
 
+def append():
+    grid = np.load(os.path.join(DATA, "unit_grid.npy"))
+    old = pd.read_parquet(os.path.join(DATA, "units_climate_tc.parquet"))
+    have = set(old.ym.str[:4])
+    todo = []
+    for y in os.environ.get("YEARS", "").split():
+        if y in have:
+            continue
+        try:
+            urllib.request.urlopen(urllib.request.Request(URL.format(v="ppt", y=y), method="HEAD"), timeout=60)
+            todo.append(y)
+        except Exception:
+            print("TerraClimate", y, "not released yet")
+    if not todo:
+        print("TerraClimate record unchanged, runs to", old.ym.max())
+        return
+    new = pd.concat([year_table(y, grid) for y in todo], ignore_index=True)
+    new = new[new.unit.isin(old.unit.unique())].dropna(subset=list(VARS.values()), how="all")
+    pd.concat([old[~old.ym.isin(new.ym)], new], ignore_index=True).sort_values(["unit", "ym"]).to_parquet(
+        os.path.join(DATA, "units_climate_tc.parquet"), index=False)
+    print("TerraClimate now runs to", new.ym.max())
+
+
 if __name__ == "__main__":
     mode = os.environ.get("MODE")
-    if mode == "rebuild":
+    if mode == "append":
+        append()
+    elif mode == "rebuild":
         rebuild()
     elif mode == "merge":
         finish(*merge_parts())
