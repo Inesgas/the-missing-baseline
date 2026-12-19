@@ -52,9 +52,10 @@ chance.
    passes five of seven calibration tests on the locked regions. Of 548 droughts at human-affected places,
    10.6% fell significantly deeper, against 2.3% in the placebo (+8.2 points, 90% range +4.1 to +12.5).
    Across 100 places with open well records (62,099 wells), water tables follow the human-caused storage
-   trend (Spearman 0.25, 90% range 0.10 to 0.42). In north-east Jordan, 34 wells of the Ministry of Water
-   and Irrigation fall by a median 0.41 m a year where the baseline attributes 0.54 cm a year of storage
-   loss to water use.
+   trend (Spearman 0.25, 90% range 0.10 to 0.42), but not more closely than raw storage does, and droughts
+   flagged as deepened do not show clearly larger well declines. At the place spanning southern Syria and
+   north-east Jordan, 34 wells of Jordan's Ministry of Water and Irrigation fall by a median 0.41 m a year
+   where the baseline attributes 0.54 cm a year of storage loss to water use.
 
 ## What is estimated
 
@@ -440,13 +441,17 @@ this was computed after the registered tests and is reported as exploratory. One
 sign of wells recorded as levels above sea level, was found after the first run and corrected; that run
 gave the same verdicts (W1: 0.27) and is kept in `outputs/well_check/results_first_run.json`.
 
-**Jordan, reported separately.** At place 997, which covers north-east Jordan and extends into southern
-Syria, 34 wells of Jordan's Ministry of Water and Irrigation have at least eight annual values. The water
+**Jordan, reported separately.** Place 997 is centred in southern Syria (33.0° N, 37.75° E) and includes
+north-east Jordan; all open records there are Jordanian, and 34 wells of Jordan's Ministry of Water and
+Irrigation have at least eight annual values. The water
 table fell by a median 0.41 m a year (90% range 0.20 to 0.87, resampling wells), about 7 m from 2003 to
 2024. The baseline puts the human-caused storage trend at −0.54 cm a year and the raw trend at −1.02 cm a
 year: the place it marks as drawn down by water use is one where independent wells show a steady fall.
+The storage trend covers the whole place, Syrian side included, while the wells sample only the Jordanian
+part, so the two agree in direction but are not the same quantity. The one drought at this place
+(minimum December 2021) was not significantly deepened, and the well index rose 0.67 m over it.
 
-![Annual well index, place 997, Jordan](outputs/well_check/jordan_997_well_index.png)
+![Annual well index, Jordanian wells at place 997](outputs/well_check/jordan_997_well_index.png)
 
 Results: `outputs/well_check/`. Well records: GROW (Bäthge et al., 2026) and the Global Groundwater
 Monitoring Network dataset (IGRAC, 2026), both under CC BY 4.0.
@@ -670,10 +675,10 @@ modified Copernicus Climate Change Service information.
 - UNFCCC. Decision 2/CMA.5, Global goal on adaptation; Belém Adaptation Indicators (CMA 7, 2025).
 - Van Loon, A. F. and Van Lanen, H. A. J. (2013). Making the distinction between water scarcity and
   drought using an observation-modeling framework. *Water Resources Research*.
-- Van Loon, A. F. et al. (2022). Streamflow droughts aggravated by human activities despite management.
-  *Environmental Research Letters*.
 - Van Loon, A. F. et al. (2019). Using paired catchments to quantify the human influence on hydrological
   droughts. *Hydrology and Earth System Sciences*.
+- Van Loon, A. F. et al. (2022). Streamflow droughts aggravated by human activities despite management.
+  *Environmental Research Letters*.
 - Wada, Y. et al. (2013). Human water consumption intensifies hydrological drought worldwide.
   *Environmental Research Letters* 8, 034036.
 - Weatherhead, E. C. et al. (1998). Factors affecting the detection of trends: statistical considerations
