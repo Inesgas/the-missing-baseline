@@ -1,5 +1,5 @@
-"""Self-contained HTML page for the catalogue: where water use has deepened droughts, the state of storage
-now, the record of each place against its natural range, and the largest deepened droughts."""
+"""Self-contained HTML page for the catalogue: where droughts went deeper than the weather explains, the state
+of storage now, the record of each place against its natural range, and the largest such droughts."""
 import json, os, sys
 import numpy as np, pandas as pd
 
@@ -48,6 +48,17 @@ def box(b):
     x, y = equal_earth(lo.ravel(), la.ravel())
     return [round(float(x.min()) * 1000), round(float(-y.max()) * 1000), round(float(x.max() - x.min()) * 1000),
             round(float(y.max() - y.min()) * 1000)]
+
+
+def volume(sig):
+    """90% range of the total, from the natural histories (volume_range.py); without them, the sum of each
+    drought's own bounds, labelled as such."""
+    f = os.path.join(SRC, "volume_range.json")
+    if os.path.exists(f):
+        v = json.load(open(f))
+        return {"km3_lo": round(v["total_km3_90"][0]), "km3_hi": round(v["total_km3_90"][1]), "km3_range": "90% range"}
+    return {"km3_lo": round(float(-sig.human_km3_hi.sum())), "km3_hi": round(float(-sig.human_km3_lo.sum())),
+            "km3_range": "sum of each drought's 90% bounds"}
 
 
 def main():
@@ -107,8 +118,7 @@ def main():
             "first": month(str(env.ym.min())), "last": month(str(env.ym.max())),
             "n_places": int(len(S)), "n_events": int(len(C)), "n_sig": int(len(sig)),
             "n_sig_places": int(sig.mascon.nunique()),
-            "km3_sig": round(float(-sig.human_km3.sum())), "km3_lo": round(float(-sig.human_km3_hi.sum())),
-            "km3_hi": round(float(-sig.human_km3_lo.sum())),
+            "km3_sig": round(float(-sig.human_km3.sum())), **volume(sig),
             "n_below": int((S.state == "below natural range").sum()),
             "km3_below": round(float(-S.below_natural_low_km3.sum()))}
     land = open(f"{HERE}/basemap_land.txt").read()
@@ -129,8 +139,8 @@ def main():
 
 TEMPLATE = r"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Where water use has deepened droughts</title>
-<meta name="description" content="Droughts made deeper by pumping, diversions and reservoir operation, measured from satellite gravity against a natural baseline. Dr. Ines Gasmi.">
+<title>Where droughts went deeper than the weather explains</title>
+<meta name="description" content="Droughts on farmed and irrigated land that went deeper than the weather explains, measured from satellite gravity against a natural baseline. Dr. Ines Gasmi.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -236,10 +246,11 @@ a{color:var(--above)}
 </style></head><body>
 <div class="wrap">
 <header>
-<h1>Where water use has deepened droughts</h1>
-<p class="lede">Satellites weigh the water stored on land. A baseline learned from places with little water use shows
-how far storage would have fallen in the same weather. Where a drought went deeper than that, the extra loss is water
-taken by people: pumping, diversions and reservoir operation.</p>
+<h1>Where droughts went deeper than the weather explains</h1>
+<p class="lede">Satellites weigh the water stored on land. A baseline learned from land that people barely use shows
+how far storage would have fallen in the same weather. On farmed and irrigated land, some droughts went deeper than
+that. The extra loss is human influence: water taken by pumping, diversions and reservoirs, and, the evidence
+shows, the way farmland itself holds and loses water.</p>
 </header>
 
 <section aria-labelledby="h-ex">
@@ -259,13 +270,13 @@ taken by people: pumping, diversions and reservoir operation.</p>
 <h2 class="sec" id="h-map">Every place, worldwide</h2>
 <p class="sub" id="summary"></p>
 <div class="views" role="group" aria-label="Map view">
-<button class="pill" type="button" data-view="loss" aria-pressed="true">Droughts deepened by water use</button>
+<button class="pill" type="button" data-view="loss" aria-pressed="true">Droughts deeper than the weather explains</button>
 <button class="pill" type="button" data-view="time" aria-pressed="false">Storage over time</button>
 </div>
 <div class="stage">
 <div class="card mapcard">
 <div class="zooms" id="zooms" role="group" aria-label="Zoom to a region"></div>
-<svg id="map" role="img" aria-label="World map of places with heavy water use"><path class="land" d="<!--LAND-->"/><g id="marks"></g></svg>
+<svg id="map" role="img" aria-label="World map of farmed and irrigated places"><path class="land" d="<!--LAND-->"/><g id="marks"></g></svg>
 <div id="tip"></div>
 <div class="timebar" id="timebar"><button class="play" id="play" type="button" aria-label="Play">▶</button>
 <input type="range" id="slider" min="0" max="1" value="1" aria-label="Month"><span class="when" id="when"></span></div>
@@ -280,7 +291,7 @@ taken by people: pumping, diversions and reservoir operation.</p>
 <div class="chartkey">
 <span><svg width="22" height="10"><rect width="22" height="10" rx="2" fill="var(--band)"/></svg>Natural range</span>
 <span><svg width="22" height="10"><line x1="0" y1="5" x2="22" y2="5" stroke="var(--obs)" stroke-width="2.2"/></svg>Measured</span>
-<span><svg width="22" height="10"><rect width="22" height="10" rx="2" fill="var(--loss-soft)"/></svg>Taken in a deepened drought</span>
+<span><svg width="22" height="10"><rect width="22" height="10" rx="2" fill="var(--loss-soft)"/></svg>Lost beyond the natural fall</span>
 </div>
 <ul class="dlist" id="dlist"></ul>
 </div>
@@ -288,9 +299,9 @@ taken by people: pumping, diversions and reservoir operation.</p>
 </section>
 
 <section aria-labelledby="h-rank">
-<h2 class="sec" id="h-rank">The largest droughts deepened by water use</h2>
-<p class="sub">Extra water lost because of water use, beyond the natural fall for the same weather. The thin line is
-the 90% range. Select a drought to see its place.</p>
+<h2 class="sec" id="h-rank">The largest droughts deeper than the weather explains</h2>
+<p class="sub">Water lost beyond the natural fall for the same weather. The thin line is the 90% range. Select a
+drought to see its place.</p>
 <div class="rankhead"><span>Place</span><span>Lowest point</span><span class="bh">Extra water lost</span><span>km³</span></div>
 <ul class="rank pre" id="rank"></ul>
 <button class="more" id="more" type="button"></button>
@@ -303,9 +314,11 @@ water the land holds, in blocks about 300 km across. The record shown runs from 
 <div><h4>How the natural range is found</h4><p>A model learned only on near-natural land gives the range of storage
 each place would show under its observed weather. It was accepted only after passing tests on regions locked away
 before it was built.</p></div>
-<div><h4>What counts as deepened</h4><p>A drought counts only if even the low end of the uncertainty range shows a
-deeper fall than natural. In a placebo test on near-natural places, 2% of droughts were flagged, against 11% at
-places with heavy water use.</p></div>
+<div><h4>What a flag means, and what it does not</h4><p>A drought is flagged only if even the low end of its
+uncertainty range is deeper than natural. Near-natural places are flagged 2% of the time; farmed and irrigated
+places 11%. Rain-fed farmland without irrigation is flagged as often, so a flag shows human influence, not water
+use alone. Most flags are on mid-latitude farmland, where no natural land is left to learn from; the clearest
+cases are where heavy irrigation is documented, as in Iran and the Tigris–Euphrates.</p></div>
 </section>
 
 <footer>
@@ -378,15 +391,15 @@ function chart(sv,i,o){sv.innerHTML="";const S=D.series[i];if(!S)return;
 // worked example
 const E=D.example;let step=0;
 const STEPS=E?[
- ()=>`This is one place in <b>${P[E.id].name}</b> (${P[E.id].at}), where water use is heavy. The dark line is the water stored there,
+ ()=>`This is one place in <b>${P[E.id].name}</b> (${P[E.id].at}), where irrigation draws heavily on rivers and groundwater. The dark line is the water stored there,
   as measured by the satellites: twelve-month averages, in centimetres of water spread over about ${(Math.round(P[E.id].area/1000)*1000).toLocaleString("en")} km².`,
- ()=>`The blue band is the <b>natural range</b>: where storage would have moved under the same rain, heat and snow, without water use.
+ ()=>`The blue band is the <b>natural range</b>: where storage would have moved under the same rain, heat and snow, without people.
   It comes from a model that learned only from places where people use little water.`,
  ()=>`Then came a drought, at its worst around <b>${E.month}</b>. Under that weather alone, storage would have fallen about <b>${fmt(E.nat)} cm</b>.
   It actually fell <b>${fmt(E.obs)} cm</b>.`,
- ()=>`The difference, <b>${fmt(E.cm)} cm</b>, is water taken by people. Over this place that is about <b>${fmt(E.km3)} km³</b>
+ ()=>`The difference, <b>${fmt(E.cm)} cm</b>, is the part the weather does not explain: here, most likely water taken for irrigation. Over this place that is about <b>${fmt(E.km3)} km³</b>
   (90% range ${fmt(E.lo)} to ${fmt(E.hi)}), the volume of some ${Math.round(E.km3*0.4).toLocaleString("en")} million Olympic swimming pools.`,
- ()=>`Every circle on the map below is a place like this one, tested the same way. ${D.n_sig} of ${D.n_events} droughts at places with heavy water use were deepened like this.`
+ ()=>`Every circle on the map below is a place like this one, tested the same way. ${D.n_sig} of ${D.n_events} droughts on farmed and irrigated land went deeper than the weather explains.`
 ]:[];
 function showStep(prev){const sv=$("#ex"),i=E.id,S=D.series[i],t=S[0],T0=t[0],T1=t[t.length-1];
  const z0=Math.max(T0,E.t-4),z1=Math.min(T1,E.t+3);
@@ -399,7 +412,7 @@ function showStep(prev){const sv=$("#ex"),i=E.id,S=D.series[i],t=S[0],T0=t[0],T1
  else if(step===2){const from=prev===1?[T0,T1]:[z0,z1];
   tween(900,k=>chart(sv,i,{...base,x0:from[0]+(z0-from[0])*k,x1:from[1]+(z1-from[1])*k}),
    ()=>chart(sv,i,{...base,x0:z0,x1:z1,labels:[[`Drought at its worst, ${E.month}`,E.t,S[1],"",28]],dotAt:E.t}))}
- else if(step===3)chart(sv,i,{...base,x0:z0,x1:z1,shade:[E.t],fadeShade:true,labels:[[`${fmt(E.cm)} cm taken by water use`,E.t,S[1],"loss",28]],dotAt:E.t});
+ else if(step===3)chart(sv,i,{...base,x0:z0,x1:z1,shade:[E.t],fadeShade:true,labels:[[`${fmt(E.cm)} cm beyond the natural fall`,E.t,S[1],"loss",28]],dotAt:E.t});
  else{tween(900,k=>chart(sv,i,{...base,x0:z0+(T0-z0)*k,x1:z1+(T1-z1)*k,shade:true}),()=>chart(sv,i,{...base,shade:true,dots:true}))}}
 if(E){$("#next").onclick=()=>{if(step<STEPS.length-1){const p=step;step++;showStep(p)}else{pick(E.id);$("#h-map").scrollIntoView({behavior:RM?"auto":"smooth"})}};
  $("#back").onclick=()=>{if(step>0){const p=step;step--;showStep(p)}};}
@@ -440,11 +453,11 @@ function build(){const g=$("#marks");g.innerHTML="";
   c.addEventListener("click",()=>pick(i));c.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();pick(i)}});
   c.addEventListener("mousemove",e=>tip(e,i));c.addEventListener("mouseleave",()=>$("#tip").style.opacity=0);g.appendChild(c);dots[i]=c}}
 function legend(){$("#key").innerHTML=view==="loss"
- ?`<span><i style="width:16px;height:16px;background:var(--loss)"></i>At least one drought deepened; size shows the extra water lost</span>
-   <span><i style="width:10px;height:10px;background:var(--use)"></i>Heavy water use, no drought clearly deepened</span>`
+ ?`<span><i style="width:16px;height:16px;background:var(--loss)"></i>At least one drought deeper than the weather explains; size shows the extra water lost</span>
+   <span><i style="width:10px;height:10px;background:var(--use)"></i>Farmed or irrigated, no drought clearly deeper</span>`
  :`<span><i style="width:16px;height:16px;background:var(--loss)"></i>Below natural range; size shows the shortfall</span>
    <span><i style="width:10px;height:10px;background:var(--within)"></i>Within</span><span><i style="width:10px;height:10px;background:var(--above)"></i>Above</span>`;
- $("#keynote").textContent=view==="loss"?`${D.n_places} places with heavy water use; ${D.n_sig_places} had at least one drought deepened by water use. Select a circle for its story.`
+ $("#keynote").textContent=view==="loss"?`${D.n_places} farmed or irrigated places; ${D.n_sig_places} had at least one drought deeper than the weather explains. Select a circle for its story.`
  :"Twelve-month average storage against the natural range for the same weather. Press play to watch the record.";
  $("#timebar").classList.toggle("on",view==="time");tally()}
 function tally(){if(view!=="time"){$("#tally").textContent="";return}let n=0,v=0;const k=effK(tk);
@@ -453,7 +466,7 @@ function tally(){if(view!=="time"){$("#tally").textContent="";return}let n=0,v=0
  $("#tally").innerHTML=(k!==tk?`No satellite measurement for ${mlabel(TL[tk])}; showing ${mlabel(TL[k])}. `:"")+
   `<b>${n}</b> places below their natural range, together <b>${fmt(v)} km³</b> short.`}
 function tip(e,i){const p=P[i],t=$("#tip"),box=$(".mapcard").getBoundingClientRect();let s;
- if(view==="loss")s=p.nd?`${p.nd} of ${p.n} droughts deepened; ${fmt(p.km3)} km³ extra lost`:`${p.n} droughts, none clearly deepened`;
+ if(view==="loss")s=p.nd?`${p.nd} of ${p.n} droughts deeper than natural; ${fmt(p.km3)} km³ extra lost`:`${p.n} droughts, none clearly deeper`;
  else{const kk=effK(tk),st=stateAt(i,kk);s=!st?"No value this month":st.s==="below"?`${fmt(st.km3)} km³ below natural range in ${mlabel(TL[kk])}`:st.s==="above"?"Above natural range":"Within natural range"}
  t.innerHTML=`<b>${p.name}</b><br>${s}`;t.style.opacity=1;
  t.style.left=Math.min(e.clientX-box.left+14,box.width-260)+"px";t.style.top=(e.clientY-box.top+14)+"px"}
@@ -477,12 +490,12 @@ function pick(i){sel=i;Object.values(dots).forEach(c=>c.classList.remove("sel"))
  const p=P[i];$("#pname").textContent=p.name;$("#pat").textContent=p.at+(p.region&&p.region!==p.name?`, ${p.region}`:"");
  const ev=deepOf(i).sort((a,b)=>b[7]-a[7]);
  let s=p.n===0?"No drought in the record.":p.nd===0?`${p.n} drought${p.n>1?"s":""} since ${D.first.slice(-4)}; none fell clearly deeper than the weather explains.`
-  :`${p.n} drought${p.n>1?"s":""} since ${D.first.slice(-4)}, ${p.nd} deepened by water use, which took about <b>${fmt(p.km3)} km³</b> of extra water.`;
+  :`${p.n} drought${p.n>1?"s":""} since ${D.first.slice(-4)}, ${p.nd} deeper than the weather explains, losing about <b>${fmt(p.km3)} km³</b> beyond the natural fall.`;
  if(p.state==="below")s+=` In ${D.as_of}, storage was ${fmt(p.gap_cm)} cm below the natural range.`;
  else if(p.state==="above")s+=` In ${D.as_of}, storage was above the natural range.`;else if(p.state)s+=` In ${D.as_of}, storage was within the natural range.`;
  $("#pstory").innerHTML=s;chart($("#chart"),i,{band:true,shade:true,dots:true,hover:true});
  const all=D.events.filter(e=>e[0]===i).sort((a,b)=>a[1]-b[1]);
- $("#dlist").innerHTML=all.length?all.map(e=>`<li><span class="d">${e[2]}</span><span class="tag ${e[3]?"deep":""}">${e[3]?"Deepened by water use":"Within natural variation"}</span>
+ $("#dlist").innerHTML=all.length?all.map(e=>`<li><span class="d">${e[2]}</span><span class="tag ${e[3]?"deep":""}">${e[3]?"Deeper than natural":"Within natural variation"}</span>
   <span class="v">${e[3]?fmt(e[7])+" km³":e[4]>=0?fmt(e[4])+" cm extra":fmt(-e[4])+" cm less"}</span></li>`).join(""):"";
  document.querySelectorAll(".rank button").forEach(b=>b.classList.toggle("sel",+b.dataset.id===i))}
 
@@ -499,9 +512,9 @@ function rank(){const ul=$("#rank");ul.innerHTML="";
 $("#more").addEventListener("click",()=>{shown=shown<RANKED.length?RANKED.length:12;rank();$("#rank").classList.remove("pre")});
 new IntersectionObserver((en,ob)=>{if(en[0].isIntersecting){$("#rank").classList.remove("pre");ob.disconnect()}},{threshold:.2}).observe($("#rank"));
 
-$("#summary").innerHTML=`From ${D.first} to ${D.last}, <b>${D.n_sig} of ${D.n_events} droughts</b> at places with heavy water use fell
-significantly deeper than the weather explains. Water use took about <b>${D.km3_sig.toLocaleString("en")} km³</b> of extra water in those
-droughts (90% range ${D.km3_lo} to ${D.km3_hi.toLocaleString("en")} km³).`;
+$("#summary").innerHTML=`From ${D.first} to ${D.last}, <b>${D.n_sig} of ${D.n_events} droughts</b> on farmed and irrigated land fell
+significantly deeper than the weather explains, losing about <b>${D.km3_sig.toLocaleString("en")} km³</b> beyond the natural fall
+(${D.km3_range} ${D.km3_lo} to ${D.km3_hi.toLocaleString("en")} km³).`;
 $("#first").textContent=D.first;$("#last").textContent=D.last;
 build();legend();rank();pick(E?E.id:(RANKED.length?RANKED[0][0]:ids[0]));if(E)showStep(-1);
 let rs;addEventListener("resize",()=>{clearTimeout(rs);rs=setTimeout(()=>{sel!=null&&pick(sel);E&&showStep(step)},200)});

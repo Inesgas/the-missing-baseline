@@ -261,6 +261,7 @@ def monitor():
     pd.DataFrame(rows).merge(U2[["lat", "lon", "use"]], left_on="unit", right_index=True).to_csv(
         f"{out}/human_events.csv", index=False)
     pd.concat(env).to_parquet(f"{out}/human_envelopes.parquet")
+    save_members(f"{out}/human_members.npz")
     print("monitor:", len(target), "places", flush=True)
 
 

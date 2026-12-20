@@ -1,10 +1,10 @@
 """Figures for the project page, drawn from the saved outputs.
 
-1. Where: near-natural places that train the baseline, and human-affected places shaded by the share of
-   their droughts that water use made significantly deeper.
+1. Where: near-natural places that train the baseline, and farmed and irrigated places shaded by the share
+   of their droughts that went significantly deeper than the weather explains.
 2. Calibration: share of places inside the natural range, by property, on development and locked regions.
-3. Droughts: observed storage against the natural range at three human-affected places.
-4. Human-affected against placebo, by aridity class.
+3. Droughts: observed storage against the natural range at three farmed and irrigated places.
+4. Farmed and irrigated places against the placebo, by aridity class.
 """
 import os, sys
 import numpy as np, pandas as pd
@@ -33,7 +33,7 @@ def fig_map(U, H):
     share = H.groupby("unit").apply(lambda g: (g.human_drop_hi < 0).mean(), include_groups=False)
     fig, ax = plt.subplots(figsize=(10, 4.6))
     land = U[U.land >= 0.5]
-    ax.scatter(land.lon, land.lat, s=9, marker="s", c=LAND, linewidths=0, label="Other land: neither near-natural nor human-affected")
+    ax.scatter(land.lon, land.lat, s=9, marker="s", c=LAND, linewidths=0, label="Other land: neither near-natural nor farmed and irrigated")
     nat = U[U.natural]
     ax.scatter(nat.lon, nat.lat, s=9, marker="s", c=NATURAL, linewidths=0, label="Near-natural (trains the baseline)")
     cmap = LinearSegmentedColormap.from_list("seq", ["#fde3cf", "#f6a46b", "#e0601f", "#9c3307"])
@@ -42,7 +42,7 @@ def fig_map(U, H):
     ax.set_xlim(-180, 180); ax.set_ylim(-58, 80); ax.set_aspect("equal")
     ax.set_xticks([]); ax.set_yticks([]); [s.set_visible(False) for s in ax.spines.values()]
     cb = fig.colorbar(sc, ax=ax, orientation="horizontal", fraction=0.04, pad=0.02, aspect=40)
-    cb.set_label("Human-affected places: share of droughts made significantly deeper by water use", color=INK)
+    cb.set_label("Farmed and irrigated places: share of droughts significantly deeper than the weather explains", color=INK)
     cb.outline.set_visible(False)
     ax.legend(loc="lower left", frameon=False, handletextpad=0.3, markerscale=1.6)
     fig.savefig(f"{FIG}/map.png", dpi=200, bbox_inches="tight"); plt.close(fig)
@@ -87,7 +87,7 @@ def fig_events(H, env):
         ax.plot(t, sm(e.obs), color=INK, lw=2, label="Observed (GRACE)")
         tm = pd.Timestamp(ev.event_min + "-01")
         ax.axvspan(tm - pd.DateOffset(months=24), tm + pd.DateOffset(months=24), color=HUMAN, alpha=0.08, lw=0)
-        ax.set_title(f"{region}: drought minimum {tm:%B %Y}; water use added {-ev.human_drop:.1f} cm to a natural "
+        ax.set_title(f"{region}: drought minimum {tm:%B %Y}; {-ev.human_drop:.1f} cm beyond a natural "
                      f"fall of {-ev.drop_nat:.1f} cm", loc="left", fontsize=9, color=INK)
         ax.set_ylabel("Storage anomaly, cm\n(12-month mean)"); ax.grid(axis="y", color=GRID, lw=0.8)
     h, l = axes[0].get_legend_handles_labels()
@@ -102,7 +102,7 @@ def fig_climate(H, P, ar):
     H["c"], P["c"] = cls(H.unit), cls(P.unit)
     fig, ax = plt.subplots(figsize=(7, 2.8))
     x = np.arange(len(labels))
-    for D, col, off, lab in [(P, NATURAL, -0.12, "Placebo: near-natural places"), (H, HUMAN, 0.12, "Human-affected places")]:
+    for D, col, off, lab in [(P, NATURAL, -0.12, "Placebo: near-natural places"), (H, HUMAN, 0.12, "Farmed and irrigated places")]:
         first = True
         for i, c in enumerate(labels):
             d = D[D.c == c]; n = len(d); k = int((d.human_drop_hi < 0).sum())

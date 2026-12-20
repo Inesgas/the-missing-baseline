@@ -1,6 +1,6 @@
 """How long must a groundwater policy be observed from space before its effect on storage can be seen?
 
-For every human-affected place that passes the attribution screen (the places of
+For every farmed and irrigated place that passes the attribution screen (the places of
 catalogue/current_state.csv), the departure of observed 12-month storage from its natural median for
 the same weather (outputs/results/human_envelopes.parquet) is the noise that a policy effect has to rise
 above. Two measures:
@@ -118,7 +118,7 @@ def figure(Y):
               title="Years of observation needed (places)", title_fontsize=8.5, alignment="left")
     ax.set_title("How long a groundwater policy must be observed from space before ending depletion is detectable",
                  loc="left", fontsize=11, pad=8)
-    ax.text(0.0, -0.02, f"{len(Y)} places where water use is depleting storage (about 300 km each). Median "
+    ax.text(0.0, -0.02, f"{len(Y)} places where storage is falling faster than natural (about 300 km each). Median "
             f"{Y.years_to_see_end_of_depletion.median():.1f} years. Noise: departure of observed storage from its "
             "natural range for the same weather.", fontsize=7.5, color="#555", transform=ax.transAxes, va="top")
     fig.savefig(f"{RES}/figures/detectability.png", bbox_inches="tight", facecolor="white")

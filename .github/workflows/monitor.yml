@@ -50,11 +50,12 @@ jobs:
           mkdir -p outputs/monitor && cp data/podaac_check.json outputs/monitor/
       - name: Baseline and attribution at human-affected places
         env: {DATA: data, OUT: outputs/monitor}
-        run: python scripts/attribute.py monitor > outputs/monitor.log 2>&1 || (cat outputs/monitor.log; exit 1)
+        run: SAVE_MEMBERS=1 python scripts/attribute.py monitor > outputs/monitor.log 2>&1 || (cat outputs/monitor.log; exit 1)
       - name: Catalogue and dashboard
         env: {DATA: data, OUT: outputs/monitor, WEB: docs}
         run: |
           python scripts/catalogue.py > outputs/monitor/catalogue.log 2>&1
+          python scripts/volume_range.py outputs/monitor >> outputs/monitor/catalogue.log 2>&1 || echo "volume range not computed" >> outputs/monitor/catalogue.log
           python scripts/dashboard.py >> outputs/monitor/catalogue.log 2>&1
           mv outputs/monitor.log outputs/monitor/
       - name: Keep a newly released TerraClimate year with the version 1.1 inputs
