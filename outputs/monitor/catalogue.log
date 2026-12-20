@@ -1,16 +1,29 @@
-catalogue: 481 droughts at 273 places; 38 significantly deeper
-human contribution where significant: total -317.7 km3 (90% range -107.3 to -532.6)
-current state (2024-08): {'within natural range': 242, 'above natural range': 39, 'below natural range': 27}
+catalogue: 535 droughts at 284 places; 59 significantly deeper
+human contribution where significant: total -459.8 km3 (90% range -150.3 to -793.3)
+current state (2025-10): {'within natural range': 242, 'below natural range': 31, 'above natural range': 31}
 region
-Iran                             -82.02
-Northwest India and Pakistan     -71.82
-                                 -24.05
-Arabian Peninsula                 -7.52
-Central Asia (Aral basin)         -4.57
-North China Plain                 -3.53
-High Plains (Ogallala)            -2.44
-Tigris–Euphrates (Iraq, Syria)    -2.31
-Indo-Gangetic plain (east)        -1.78
-Maghreb                           -0.82
+Iran                             -93.69
+Northwest India and Pakistan     -59.79
+                                 -49.28
+Arabian Peninsula                 -9.56
+Tigris–Euphrates (Iraq, Syria)    -9.34
+Central Asia (Aral basin)         -2.39
+California Central Valley         -1.68
+High Plains (Ogallala)            -1.56
+Maghreb                           -0.38
 Name: below_natural_low_km3, dtype: float64
-dashboard: outputs/monitor/dashboard/index.html 0.95 MB
+{
+ "droughts": 59,
+ "places": 46,
+ "total_km3_sum_of_medians": 459.9,
+ "total_km3_median": 463.5,
+ "total_km3_90": [
+  415.5,
+  512.2
+ ],
+ "total_km3_90_sum_of_bounds": [
+  150.3,
+  793.3
+ ]
+}
+dashboard: outputs/monitor/dashboard/index.html 1.45 MB

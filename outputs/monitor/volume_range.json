@@ -1,0 +1,14 @@
+{
+ "droughts": 59,
+ "places": 46,
+ "total_km3_sum_of_medians": 459.9,
+ "total_km3_median": 463.5,
+ "total_km3_90": [
+  415.5,
+  512.2
+ ],
+ "total_km3_90_sum_of_bounds": [
+  150.3,
+  793.3
+ ]
+}
