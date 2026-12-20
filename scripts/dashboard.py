@@ -13,8 +13,7 @@ SRC = os.environ.get("OUT", "outputs/results")
 CAT = os.path.join(SRC, "catalogue")
 DST = os.path.join(SRC, "dashboard"); os.makedirs(DST, exist_ok=True)
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
-MENA = {"Morocco", "Western Sahara", "Algeria", "Tunisia", "Libya", "Egypt", "Sudan", "Palestine", "Jordan", "Lebanon",
-        "Syria", "Iraq", "Iran", "Saudi Arabia", "Yemen", "Oman", "United Arab Emirates", "Qatar", "Kuwait", "Bahrain"}
+EXAMPLE_REGION, EXAMPLE_LABEL = "California Central Valley", "California's Central Valley"
 # map regions for the zoom buttons: lon_min, lon_max, lat_min, lat_max
 ZOOMS = [("World", None), ("Middle East and North Africa", (-18, 64, 10, 43)), ("South and Central Asia", (44, 98, 5, 56)),
          ("Europe and Russia", (-12, 100, 40, 72)), ("North America", (-128, -62, 14, 58)), ("South America", (-82, -34, -56, 13)),
@@ -67,7 +66,9 @@ def main():
     C = pd.read_csv(f"{CAT}/human_deepened_droughts.csv")
     S = pd.read_csv(f"{CAT}/current_state.csv").set_index("mascon")
     env = pd.read_parquet(f"{SRC}/human_envelopes.parquet")
-    names = pd.read_csv(f"{HERE}/place_names.csv").set_index("mascon").country.fillna("")
+    pn = pd.read_csv(f"{HERE}/place_names.csv").set_index("mascon").fillna("")
+    # in the United States, the state as well, since many places there are flagged
+    names = pn.apply(lambda r: f"{r.state}, {r.country}" if r.get("state", "") else r.country, axis=1)
     sig = C[C.significantly_deeper]
     places = {}
     for u in sorted(set(S.index) | set(C.mascon)):
@@ -103,12 +104,14 @@ def main():
                        r1(-e.human_cm), r1(-e.human_cm_hi), r1(-e.human_cm_lo),
                        r2(-e.human_km3), r2(-e.human_km3_hi), r2(-e.human_km3_lo)])
     as_of = str(S.as_of.max())
-    # the worked example: the largest deepened drought in the Middle East and North Africa, else anywhere
-    sig2 = sig.assign(country=sig.mascon.map(lambda m: places[int(m)]["name"]))
-    pool = sig2[sig2.country.isin(MENA)] if sig2.country.isin(MENA).any() else sig2
+    # the worked example: the largest flagged drought in California's Central Valley, the best-known case
+    # of groundwater depletion seen from space; anywhere else only if the current data flag none there
+    reg = sig.mascon.map(lambda m: places[int(m)]["region"])
+    pool = sig[reg == EXAMPLE_REGION] if (reg == EXAMPLE_REGION).any() else sig
     ex = pool.sort_values("human_km3").iloc[0] if len(pool) else None
     example = None if ex is None else {
-        "id": int(ex.mascon), "month": month(ex.drought_minimum),
+        "id": int(ex.mascon),
+        "label": EXAMPLE_LABEL if places[int(ex.mascon)]["region"] == EXAMPLE_REGION else places[int(ex.mascon)]["name"], "month": month(ex.drought_minimum),
         "t": float(str(ex.drought_minimum)[:4]) + (int(str(ex.drought_minimum)[5:7]) - 0.5) / 12,
         "obs": r1(-ex.fall_observed_cm), "nat": r1(-ex.fall_natural_cm), "cm": r1(-ex.human_cm),
         "km3": r1(-ex.human_km3), "lo": r1(-ex.human_km3_hi), "hi": r1(-ex.human_km3_lo)}
@@ -391,7 +394,7 @@ function chart(sv,i,o){sv.innerHTML="";const S=D.series[i];if(!S)return;
 // worked example
 const E=D.example;let step=0;
 const STEPS=E?[
- ()=>`This is one place in <b>${P[E.id].name}</b> (${P[E.id].at}), where irrigation draws heavily on rivers and groundwater. The dark line is the water stored there,
+ ()=>`This is one place in <b>${E.label}</b> (${P[E.id].at}), where irrigation draws heavily on rivers and groundwater. The dark line is the water stored there,
   as measured by the satellites: twelve-month averages, in centimetres of water spread over about ${(Math.round(P[E.id].area/1000)*1000).toLocaleString("en")} km².`,
  ()=>`The blue band is the <b>natural range</b>: where storage would have moved under the same rain, heat and snow, without people.
   It comes from a model that learned only from places where people use little water.`,

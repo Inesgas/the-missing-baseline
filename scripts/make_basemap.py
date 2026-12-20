@@ -1,6 +1,7 @@
 """Basemap and place names for the dashboard, built once from Natural Earth (public domain, via the
 world-atlas package): the land outline in the Equal Earth projection as an SVG path, and the country at the
-centre of every mascon. Usage: python scripts/make_basemap.py <world-atlas folder>"""
+centre of every mascon, with the state for places in the United States (US Census Bureau boundaries, via the
+us-atlas package). Usage: python scripts/make_basemap.py <world-atlas folder> [<us-atlas folder>]"""
 import json, os, sys
 import numpy as np, pandas as pd
 
@@ -70,7 +71,7 @@ def svg_path(geom, scale=1000.0):
     return "".join(parts)
 
 
-def main(src):
+def main(src, us=None):
     from shapely.geometry import Point, MultiPolygon
     import null_model as nm
     # the land parts are drawn as they come, not merged: merging joins the two halves of Chukotka across the
@@ -99,9 +100,17 @@ def main(src):
             d = sorted((g.distance(pt), n) for n, g in countries)
             hit = [d[0][1]] if d[0][0] < 3 else [""]
         rows.append((int(u), hit[0]))
-    pd.DataFrame(rows, columns=["mascon", "country"]).to_csv(f"{here}/place_names.csv", index=False)
+    out = pd.DataFrame(rows, columns=["mascon", "country"])
+    out["state"] = ""
+    if us:
+        states = decode(json.load(open(f"{us}/states-10m.json")), "states")
+        for i, r in out[out.country == "United States"].iterrows():
+            pt = Point(U.loc[r.mascon, "lon"], U.loc[r.mascon, "lat"])
+            d = sorted((g.distance(pt), n) for n, g in states)
+            out.loc[i, "state"] = d[0][1] if d[0][0] < 3 else ""
+    out.to_csv(f"{here}/place_names.csv", index=False)
     print("basemap:", os.path.getsize(f"{here}/basemap_land.txt"), "bytes;", len(rows), "places named")
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None)
