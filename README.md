@@ -382,7 +382,10 @@ water nor human water use (Herbert and Döll, 2025).
 | Places below their natural range, October 2025 | 38 |
 | Largest gaps below the natural range, October 2025 | Iran, about 84 km³; northwest India and Pakistan, about 63 km³ |
 
-The catalogue is rebuilt every month with the latest GRACE/GRACE-FO data from NASA. Because the baseline
+The catalogue is rebuilt every month with the latest GRACE/GRACE-FO data from NASA, and the
+dashboard shows the latest rebuild. Each rebuild trains the baseline again, and that training is not
+exactly repeatable, so its counts can differ from the figures on this page by a drought or two and a
+few km³. Because the baseline
 also needs TerraClimate, which its producer releases once a year, the record extends by a year when that
 release appears; until then the monthly rebuild changes nothing. Volumes are the human contribution in cm
 multiplied by each mascon's land area. GRACE spreads signal between neighbouring mascons, so regional sums
