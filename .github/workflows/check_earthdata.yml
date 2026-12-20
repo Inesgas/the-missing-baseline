@@ -1,0 +1,28 @@
+name: Earthdata login check
+
+on:
+  workflow_dispatch:
+
+jobs:
+  login:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q earthaccess
+      - name: Sign in to NASA Earthdata and find the GRACE mascon collection
+        env:
+          EARTHDATA_USERNAME: ${{ secrets.EARTHDATA_USERNAME }}
+          EARTHDATA_PASSWORD: ${{ secrets.EARTHDATA_PASSWORD }}
+        run: |
+          python - <<'PY'
+          import os, earthaccess
+          u = os.environ.get("EARTHDATA_USERNAME", ""); p = os.environ.get("EARTHDATA_PASSWORD", "")
+          print("username set:", bool(u), "| looks like an email:", "@" in u,
+                "| spaces or line breaks at the ends:", u != u.strip() or p != p.strip())
+          earthaccess.login(strategy="environment")
+          r = earthaccess.search_data(short_name="TELLUS_GRAC-GRFO_MASCON_CRI_GRID_RL06.3_V4", count=1)
+          print("login ok; granules found:", len(r))
+          PY
